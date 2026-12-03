@@ -277,3 +277,9 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 - Narration 150,9 s ; 3D globules rouges ; B-roll Pixabay 314346 (neurones animés, boucle) ; miniature icône nerf. Créneau prévu : 10/12 08:00 AST.
 - État Omnisocials (27/11) : 10 publiés (VID-015, 019 à 026, ...), 0 échec ; programmations à jour jusqu'au 09/12 21:30Z.
 - VID-050 : programmée Omnisocials 100153938 le 10/12 12:00Z (08:00 AST), média 285158, miniature 285159. Prochain créneau libre : 10/12 17:30 AST.
+
+## 2026-12-03 — Nouveau compte Omnisocials (changement de workspace)
+- Demande utilisateur : « nouvo Omnisocials, fè menm travay lan ». Le MCP Omnisocials est désormais relié à un NOUVEAU workspace « academy » (canaux : Facebook @Medessentiel `1001610_facebook`, YouTube @medessentiel `1001610_youtube`) : vide (0 média, 0 publication, 0 programmation). L'ancien workspace « wanky academy » n'est plus accessible depuis cette session (une seule clé) ; il contient VID-001→050 (publiés/programmés jusqu'au 10/12 08:00 AST).
+- Décisions utilisateur (questionnaire) : (1) uniquement les NOUVELLES vidéos (VID-051 et suivantes) dans le nouveau compte ; (2) mêmes pages Facebook et chaîne YouTube que l'ancien compte → éviter tout créneau déjà occupé par l'ancien compte (dernier créneau ancien : 10/12 08:00 AST).
+- Règle de planification : nouveau compte à partir du 10/12 17:30 AST (21:30Z), puis 11/12 08:00, 11/12 17:30, etc. Les identifiants Omnisocials des VID ≥ 051 dans brouillons_omnisocials.json se rapportent au NOUVEAU workspace. Les posts VID-038→050 restent dans l'ancien compte (non dupliqués).
+- Rappel : l'utilisateur doit conserver l'ancien compte actif jusqu'au 10/12 pour que les publications déjà programmées partent.
