@@ -289,3 +289,9 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 - État du compte ElevenLabs (account_get_usage) : tier `payg`, limite 10 000 caractères/mois (≈ 4 vidéos), 0 utilisé ; la voix clonée « wanky33 » (voice_id Yr7Y7HxREJ381O9n1Gbq) n'apparaît plus dans la liste des voix (25 voix : premades + voix « professionnelles » partagées). Le compte/plan semble avoir changé (nouveau compte ou abonnement rétrogradé).
 - Je ne fais NI achat/abonnement NI remplacement/clonage de voix sans accord (consigne : conserver la voix existante, aucune dépense non autorisée). En attente de la décision de l'utilisateur : (1) mettre à niveau le plan ElevenLabs (clonage instantané) et fournir/restaurer la voix, ou (2) autoriser une autre voix française de la liste (ex. Bastien 69ujSsYIBOGW4duCBBSW, Sophia g8Df8xsOA7LEfODjjIiL).
 - Travail restant sans voix : scripts, recherches, fiches, miniatures, registre.
+
+## 2026-12-06 — Reprogrammation dans le nouvel espace Omnisocials « academy » (VID-044 à 050)
+- Constat : l'ancien espace ne publiait plus après le 03/12 (dernier publié : VID-036) ; get_recent_platform_posts confirme rien après cette date sur la Page/chaîne.
+- Programmés (vérifiés par list_posts, Facebook + YouTube) : VID-044 → post 100169457 (06/12 12:00Z) ; VID-045 → 100169458 (06/12 21:30Z) ; VID-046 → 100169459 (07/12 12:00Z) ; VID-047 → 100169460 (07/12 21:30Z) ; VID-048 → 100169461 (08/12 12:00Z) ; VID-049 → 100169462 (08/12 21:30Z) ; VID-050 → 100169463 (09/12 12:00Z). Médias 302103–302116.
+- Les anciens IDs (espace précédent) pour VID-037→050 sont obsolètes. Reste à reprogrammer : VID-037 à 043 (fichiers mp4 perdus, re-rendu nécessaire), créneaux à partir du 09/12 21:30Z.
+- Blocage inchangé : VID-051+ (narration ElevenLabs, plan sans clonage vocal).
