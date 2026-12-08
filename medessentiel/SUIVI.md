@@ -301,3 +301,7 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 ## 2026-12-08 — Décision utilisateur : durée des vidéos
 - Nouvelle règle (demande de l'utilisateur) : durée minimale 3 min, maximale 10 min, adaptée au sujet (au lieu de ~3 min fixes). S'applique aux NOUVELLES vidéos (VID-051+) ; les vidéos déjà prêtes/programmées (2 min 15 à 2 min 50) restent inchangées.
 - Points techniques à gérer : > 3 min vertical = pas un YouTube Short (vidéo YouTube normale) → vérifier le comportement d'Omnisocials (type reel/vidéo) au premier cas ; narration ElevenLabs ≈ 900 caractères/min (3–10 min ≈ 2 700–9 000 caractères), à mettre en regard du quota du plan ; render plus long.
+
+## 2026-12-08 — VID-052 Terminologie médicale (script prêt, narration bloquée) — idée soumise par l'utilisateur (capture tierce non reprise)
+- Liste complétée au-delà de l'exemple : 6 familles de préfixes, ~12 suffixes (dont gestes chirurgicaux), 3 paires de confusions (parésie/plégie, hémoptysie/hématémèse, mélæna/rectorragie), + prurit, céphalée, émèse, asthénie, paresthésie, syncope, cyanose, ictère. Fiche : idees/terminologie_medicale.md ; script : episodes/ep52/p1–p3.txt (~4 400 caractères, ≈ 5 min, respecte la règle 3–10 min).
+- Statut : narration non lancée (même blocage ElevenLabs que VID-051 : voix wanky33 / quota 10 000 caractères). Niveau B/NL, D4 à faire.

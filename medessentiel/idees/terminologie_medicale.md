@@ -1,0 +1,6 @@
+# Terminologie médicale — VID-052 (idée soumise le 2026-12-08, capture tierce « Términos médicos que debes conocer » non reprise)
+- Idée de l'utilisateur : compléter la liste (la capture n'est qu'un exemple) → vidéo originale « décoder la langue médicale » (préfixes, suffixes, termes de salle, confusions fréquentes), en français, 3–10 min.
+- Capture analysée (9 termes : prurito, cefalea, émesis, astenia, brady-, taqui-, parestesia, paresia, plejia) : tous exacts ; repris dans le script avec explications et compléments. Aucun visuel, extrait audio ni cadrage tiers repris.
+- Niveau de preuve : vocabulaire médical classique (racines grecques/latines), niveau B/NL — aucune référence bibliographique inventée ; relecture D4 à faire (notamment : nuances ose/ite, définition du mélæna, de l'hématémèse et de la rectorragie).
+- Durée ≈ 5 min (≈ 4 400 caractères de narration). Visuels prévus : briques « préfixe + racine + suffixe » animées, tableau des paires confondues (parésie/plégie, hémoptysie/hématémèse, mélæna/rectorragie), 3D (three.js) : brique assemblée/molécule.
+- Statut : script prêt (episodes/ep52/p1–p3.txt) ; narration bloquée (ElevenLabs : voix wanky33 indisponible sur le plan actuel, ~4 400 caractères nécessaires).
