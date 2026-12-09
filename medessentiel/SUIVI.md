@@ -314,3 +314,9 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 
 ## 2026-12-09 — VID-053 Perte de connaissance : que faire ? (script prêt) — idée soumise par l'utilisateur (vidéo tierce non reprise)
 - L'utilisateur a demandé d'enlever la voix/audio de la vidéo reçue et d'en reprendre les premières parties. Décision : NON pour la réutilisation des images/audio (contenu protégé, personnes identifiables dont une scène réelle de malaise, promotion commerciale de l'auteur) ; sujet repris avec visuels et narration originaux. Fiche : idees/malaise_perte_de_connaissance.md ; script : episodes/ep53/p1–p3.txt.
+
+## 2026-12-09 — VID-053 Perte de connaissance : que faire ? (produite et programmée)
+- Narration voix Bastien (provisoire, autorisée) 4 304 caractères, 250,5 s ; montage HyperFrames + 3D (goutte) + miniature ; rendu 1080×1920 vérifié (vidéo+audio).
+- Programmée sur Facebook seul (> 3 min) : Omnisocials academy post 100175909, média 308463, vignette 308464, 13/12/2026 21:30Z (17:30 AST). YouTube : non programmé (limite Shorts ≤ 3 min).
+- D4 : sources ERC 2025 (résumé lu = A ; chapitres BLS/Premiers secours via synthèses = B) ; liste des erreurs/syncope = pratique courante (NL) à valider par relecture médicale. Caractères ElevenLabs restants ≈ 1 250 / 10 000 ce mois.
+- Prochain créneau libre : 14/12 12:00Z.
