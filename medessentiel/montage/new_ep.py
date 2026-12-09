@@ -19,7 +19,7 @@ p = f'{M}/build_hf_all.sh'; s = open(p).read()
 s = re.sub(r' \)\n', f' [{nn}]={dur} )\n', s, count=1) if f'[{nn}]=' not in s else s
 ph = "PH[%s]='%s'\n" % (nn, cfg['ph'].replace("'", "'\"'\"'"))
 if f'PH[{nn}]=' not in s:
-    i = s.index('PH[%d]=' % (int(nn) - 1)); j = s.index('\n', i) + 1; s = s[:j] + ph + s[j:]
+    prev = max(int(m) for m in re.findall(r'^PH\[(\d+)\]=', s, re.M)); i = s.index('PH[%02d]=' % prev); j = s.index('\n', i) + 1; s = s[:j] + ph + s[j:]
 open(p, 'w').write(s)
 env = dict(os.environ, BUILDER='hf_build_light.mjs', PROJ='hyperframes_cenit')
 subprocess.run([f'{M}/build_hf_all.sh', S, nn], check=True, env=env)

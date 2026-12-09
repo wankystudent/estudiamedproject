@@ -305,3 +305,8 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 ## 2026-12-08 — VID-052 Terminologie médicale (script prêt, narration bloquée) — idée soumise par l'utilisateur (capture tierce non reprise)
 - Liste complétée au-delà de l'exemple : 6 familles de préfixes, ~12 suffixes (dont gestes chirurgicaux), 3 paires de confusions (parésie/plégie, hémoptysie/hématémèse, mélæna/rectorragie), + prurit, céphalée, émèse, asthénie, paresthésie, syncope, cyanose, ictère. Fiche : idees/terminologie_medicale.md ; script : episodes/ep52/p1–p3.txt (~4 400 caractères, ≈ 5 min, respecte la règle 3–10 min).
 - Statut : narration non lancée (même blocage ElevenLabs que VID-051 : voix wanky33 / quota 10 000 caractères). Niveau B/NL, D4 à faire.
+
+## 2026-12-09 — VID-052 Terminologie médicale : narration (voix provisoire) + montage (en rendu)
+- Décision utilisateur : voix française masculine provisoire en attendant une autre voix. Voix choisie : Bastien « Calm & Clear French Teacher » (69ujSsYIBOGW4duCBBSW, déjà présente dans le compte), modèle eleven_multilingual_v2, 1 génération/partie, flow QkOYalG9tiwIOd4kmCBe ; coût 4 442 caractères (quota 10 000/mois). Les voix des vidéos précédentes (wanky33) ne sont pas modifiées.
+- Narration 280,6 s (4 min 41, règle 3–10 min). 16 scènes (briques, préfixes, suffixes, gestes chirurgicaux, confusions) ; B-roll Pixabay 30096 (statue antique, illustratif, en boucle) ; 3D globules rouges (scène -rragie). Miniature : nouvelle icône « livre » (thumbs.mjs). Créneau prévu : 13/12 12:00Z.
+- Note : new_ep.py corrigé (insertion PH après la dernière entrée existante). > 3 min en vertical : vérifier le comportement YouTube (vidéo normale, pas Short) au moment de la programmation.

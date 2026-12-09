@@ -1148,5 +1148,28 @@
   "statut_miniature": "Miniature finalisée",
   "statut_fb": "Programmée (Omnisocials academy 100169463)",
   "statut_yt": "Programmée (Omnisocials academy 100169463)"
+ },
+ {
+  "vid": "VID-052",
+  "ep": 52,
+  "titre": "Termes médicaux : décoder la langue médicale",
+  "specialite": "Culture médicale",
+  "categorie_yt": "Éducation",
+  "duree_s": 280.6,
+  "icone": "book",
+  "miniature": "TERMES MÉDICAUX|décodez le vocabulaire",
+  "accroche": "Hémoptysie, mélæna, asthénie, parésie : ces mots semblent compliqués, mais ils se décodent.",
+  "description": "Préfixes, suffixes, termes de salle et confusions fréquentes (parésie/plégie, hémoptysie/hématémèse, mélæna/rectorragie). Narration : voix française provisoire. Plans de coupe : Pixabay (illustratif).",
+  "hashtags": "#TermesMédicaux #Médecine #Étudiants #Santé #MedEssentiel",
+  "date": "2026-12-13",
+  "heure_AST": "08:00",
+  "scheduled_at_utc": "2026-12-13T12:00:00Z",
+  "vitesse": 1.0,
+  "plateformes": "FB+YT",
+  "lien": "",
+  "statut_production": "Rendu en cours",
+  "statut_miniature": "À créer",
+  "statut_fb": "Non programmée",
+  "statut_yt": "Non programmée"
  }
 ]
