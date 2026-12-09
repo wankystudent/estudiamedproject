@@ -1171,5 +1171,28 @@
   "statut_miniature": "Miniature finalisée",
   "statut_fb": "Programmée (Omnisocials academy 100175798)",
   "statut_yt": "Non programmée : > 3 min (OmniSocials = Shorts ≤ 3 min) ; upload manuel YouTube Studio possible"
+ },
+ {
+  "vid": "VID-053",
+  "ep": 53,
+  "titre": "Perte de connaissance : que faire ?",
+  "specialite": "Urgences",
+  "categorie_yt": "Éducation",
+  "duree_s": 250.5,
+  "icone": "heart",
+  "miniature": "PERTE DE CONNAISSANCE|que faire ?",
+  "accroche": "Quelqu'un s'effondre et ne répond plus : que faire dans les premières secondes ?",
+  "description": "Sécurité, réponse, appel, respiration, action : conduite à tenir devant une personne qui ne répond pas (recommandations ERC 2025), position latérale de sécurité, syncope et erreurs à éviter. Éducatif, ne remplace pas une formation aux premiers secours. Narration : voix française provisoire. Plans de coupe : Pixabay.",
+  "hashtags": "#PremiersSecours #Urgences #Médecine #Santé #MedEssentiel",
+  "plateformes": "FB",
+  "vitesse": 1.0,
+  "date": "",
+  "heure_AST": "",
+  "scheduled_at_utc": "",
+  "lien": "",
+  "statut_production": "Rendu en cours",
+  "statut_miniature": "À créer",
+  "statut_fb": "Non programmée",
+  "statut_yt": "Non programmée"
  }
 ]

@@ -1,0 +1,556 @@
+1
+00:00:00,000 --> 00:00:01,559
+Quelqu'un s'effondre devant vous.
+
+2
+00:00:02,026 --> 00:00:02,777
+Il ne répond plus.
+
+3
+00:00:03,301 --> 00:00:04,955
+Que faites-vous dans les premières secondes ?
+
+4
+00:00:05,319 --> 00:00:07,212
+Bienvenue sur MedEssentiel :
+
+5
+00:00:07,629 --> 00:00:09,517
+la médecine, clairement expliquée.
+
+6
+00:00:09,988 --> 00:00:10,530
+Aujourd'hui :
+
+7
+00:00:10,873 --> 00:00:12,869
+comment réagir face à une personne qui
+
+8
+00:00:12,828 --> 00:00:14,427
+vient de perdre connaissance.
+
+9
+00:00:14,902 --> 00:00:16,824
+Ce qui compte, c'est de suivre toujours
+
+10
+00:00:16,797 --> 00:00:17,519
+le même ordre.
+
+11
+00:00:18,023 --> 00:00:19,267
+Il tient en cinq mots :
+
+12
+00:00:19,737 --> 00:00:21,885
+sécurité, réponse, appel, respiration,
+
+13
+00:00:21,871 --> 00:00:22,327
+action.
+
+14
+00:00:22,607 --> 00:00:23,447
+Première étape :
+
+15
+00:00:23,769 --> 00:00:24,187
+la sécurité.
+
+16
+00:00:24,829 --> 00:00:25,843
+Avant de toucher quelqu'un,
+
+17
+00:00:25,814 --> 00:00:26,723
+regardez autour de vous :
+
+18
+00:00:27,298 --> 00:00:29,912
+circulation, fil électrique, fumée,
+
+19
+00:00:29,886 --> 00:00:30,870
+sol glissant.
+
+20
+00:00:31,082 --> 00:00:32,130
+Si vous vous blessez,
+
+21
+00:00:32,102 --> 00:00:33,657
+vous ne pourrez aider personne.
+
+22
+00:00:34,160 --> 00:00:35,825
+Si le danger est trop grand,
+
+23
+00:00:35,796 --> 00:00:38,304
+appelez les secours et restez à distance.
+
+24
+00:00:38,561 --> 00:00:40,845
+Deuxième étape :
+
+25
+00:00:41,220 --> 00:00:42,019
+vérifier la réponse.
+
+26
+00:00:42,463 --> 00:00:44,211
+Approchez-vous, secouez doucement les épaules,
+
+27
+00:00:44,177 --> 00:00:44,756
+et parlez fort :
+
+28
+00:00:45,065 --> 00:00:46,432
+« Vous m'entendez ?
+
+29
+00:00:46,652 --> 00:00:47,391
+Ouvrez les yeux !
+
+30
+00:00:47,751 --> 00:00:48,962
+» Une personne qui répond,
+
+31
+00:00:48,931 --> 00:00:50,312
+qui bouge ou qui ouvre les yeux
+
+32
+00:00:50,272 --> 00:00:51,808
+n'est pas dans le même état qu'une
+
+33
+00:00:51,775 --> 00:00:53,147
+personne totalement inerte.
+
+34
+00:00:53,368 --> 00:00:56,167
+Troisième étape :
+
+35
+00:00:56,534 --> 00:00:57,331
+appeler les secours.
+
+36
+00:00:57,719 --> 00:00:58,555
+Les recommandations européennes de 2025 sont claires
+
+37
+00:00:58,511 --> 00:00:58,578
+:
+
+38
+00:00:59,182 --> 00:01:01,746
+devant une personne qui ne répond pas,
+
+39
+00:01:01,712 --> 00:01:04,257
+on appelle les secours sans attendre.
+
+40
+00:01:04,470 --> 00:01:07,575
+Mettez le téléphone en haut-parleur pour garder
+
+41
+00:01:07,547 --> 00:01:10,420
+les mains libres, donnez l'adresse précise,
+
+42
+00:01:10,400 --> 00:01:13,182
+et suivez les instructions de l'opérateur.
+
+43
+00:01:13,752 --> 00:01:14,733
+S'il y a du monde,
+
+44
+00:01:14,703 --> 00:01:18,032
+demandez à quelqu'un d'aller chercher un défibrillateur
+
+45
+00:01:18,029 --> 00:01:19,569
+automatisé, s'il y en a un à
+
+46
+00:01:19,523 --> 00:01:20,218
+proximité.
+
+47
+00:01:20,652 --> 00:01:21,612
+Quatrième étape :
+
+48
+00:01:21,854 --> 00:01:23,092
+vérifier la respiration.
+
+49
+00:01:23,701 --> 00:01:25,291
+Placez la personne sur le dos,
+
+50
+00:01:25,254 --> 00:01:27,410
+basculez doucement sa tête en arrière et
+
+51
+00:01:27,366 --> 00:01:29,512
+relevez le menton, pour ouvrir les voies
+
+52
+00:01:29,478 --> 00:01:30,118
+aériennes.
+
+53
+00:01:30,562 --> 00:01:31,739
+Puis regardez la poitrine,
+
+54
+00:01:31,712 --> 00:01:32,942
+écoutez, sentez le souffle,
+
+55
+00:01:32,912 --> 00:01:34,341
+pendant dix secondes au maximum.
+
+56
+00:01:34,652 --> 00:01:36,569
+Attention à un piège.
+
+57
+00:01:37,036 --> 00:01:39,337
+Certaines personnes font des halètements rares,
+
+58
+00:01:39,303 --> 00:01:40,681
+bruyants, comme des hoquets.
+
+59
+00:01:40,814 --> 00:01:44,267
+C'est ce que l'on appelle une respiration
+
+60
+00:01:44,271 --> 00:01:45,166
+agonique.
+
+61
+00:01:45,525 --> 00:01:47,367
+Ce n'est pas une respiration normale :
+
+62
+00:01:47,654 --> 00:01:49,084
+cela peut se voir au début d'un
+
+63
+00:01:49,045 --> 00:01:49,902
+arrêt cardiaque.
+
+64
+00:01:50,216 --> 00:01:52,428
+Si la personne ne respire pas normalement,
+
+65
+00:01:52,415 --> 00:01:53,790
+il faut agir tout de suite.
+
+66
+00:01:54,141 --> 00:01:55,708
+Placez le talon d'une main au centre
+
+67
+00:01:55,673 --> 00:01:57,483
+de la poitrine, l'autre main par-dessus,
+
+68
+00:01:57,461 --> 00:01:58,055
+bras tendus.
+
+69
+00:01:58,226 --> 00:01:58,899
+Appuyez fort et vite :
+
+70
+00:01:59,213 --> 00:02:01,946
+cent à cent vingt compressions par minute,
+
+71
+00:02:01,922 --> 00:02:04,075
+en enfonçant la poitrine de cinq à
+
+72
+00:02:04,029 --> 00:02:06,076
+six centimètres chez l'adulte,
+
+73
+00:02:06,060 --> 00:02:09,402
+en laissant la poitrine revenir complètement entre
+
+74
+00:02:09,370 --> 00:02:10,730
+chaque compression.
+
+75
+00:02:11,376 --> 00:02:13,661
+Le rythme de certaines chansons connues peut
+
+76
+00:02:13,623 --> 00:02:14,950
+aider à garder la cadence.
+
+77
+00:02:15,412 --> 00:02:16,346
+Si vous n'êtes pas formé,
+
+78
+00:02:16,308 --> 00:02:17,696
+faites uniquement les compressions,
+
+79
+00:02:17,674 --> 00:02:18,422
+sans interruption.
+
+80
+00:02:18,602 --> 00:02:19,841
+Si vous êtes formé,
+
+81
+00:02:19,814 --> 00:02:23,031
+vous pouvez alterner trente compressions et deux
+
+82
+00:02:22,997 --> 00:02:24,054
+insufflations.
+
+83
+00:02:24,510 --> 00:02:26,304
+Dès que le défibrillateur arrive,
+
+84
+00:02:26,276 --> 00:02:28,819
+allumez-le et suivez ses instructions vocales :
+
+85
+00:02:29,238 --> 00:02:30,767
+il analyse le rythme et dit ce
+
+86
+00:02:30,723 --> 00:02:31,683
+qu'il faut faire.
+
+87
+00:02:32,144 --> 00:02:34,298
+Continuez jusqu'à l'arrivée des secours,
+
+88
+00:02:34,272 --> 00:02:36,190
+ou jusqu'à ce que la personne reprenne
+
+89
+00:02:36,163 --> 00:02:37,490
+une respiration normale.
+
+90
+00:02:37,913 --> 00:02:39,661
+Maintenant, l'autre situation :
+
+91
+00:02:40,089 --> 00:02:41,474
+la personne ne répond pas,
+
+92
+00:02:41,436 --> 00:02:43,102
+mais elle respire normalement.
+
+93
+00:02:43,529 --> 00:02:45,608
+Dans ce cas, et seulement si elle
+
+94
+00:02:45,573 --> 00:02:47,356
+n'a pas de blessure liée à un
+
+95
+00:02:47,314 --> 00:02:50,285
+traumatisme, on la place en position latérale
+
+96
+00:02:50,266 --> 00:02:51,144
+de sécurité :
+
+97
+00:02:51,418 --> 00:02:53,192
+sur le côté, la tête légèrement en
+
+98
+00:02:53,148 --> 00:02:54,793
+arrière, la bouche vers le sol,
+
+99
+00:02:54,755 --> 00:02:57,209
+pour que les sécrétions puissent s'écouler et
+
+100
+00:02:57,165 --> 00:02:58,692
+que la langue ne bouche pas la
+
+101
+00:02:58,648 --> 00:02:59,051
+gorge.
+
+102
+00:02:59,687 --> 00:03:02,985
+Les recommandations de 2025 insistent sur ce
+
+103
+00:03:02,944 --> 00:03:03,482
+geste.
+
+104
+00:03:03,848 --> 00:03:06,681
+Restez auprès d'elle, surveillez sa respiration,
+
+105
+00:03:06,670 --> 00:03:08,338
+et si elle s'arrête ou change,
+
+106
+00:03:08,311 --> 00:03:09,828
+revenez aux compressions.
+
+107
+00:03:10,473 --> 00:03:12,834
+Une syncope, c'est une perte de connaissance
+
+108
+00:03:12,821 --> 00:03:15,070
+brève, avec un retour spontané en quelques
+
+109
+00:03:15,045 --> 00:03:17,968
+instants, souvent après une station debout prolongée,
+
+110
+00:03:17,949 --> 00:03:19,785
+une émotion forte, de la chaleur ou
+
+111
+00:03:19,741 --> 00:03:20,446
+une douleur.
+
+112
+00:03:20,708 --> 00:03:22,468
+Si la personne revient à elle,
+
+113
+00:03:22,436 --> 00:03:25,288
+allongez-la, surélevez ses jambes si possible,
+
+114
+00:03:25,269 --> 00:03:27,220
+et conseillez-lui de consulter,
+
+115
+00:03:27,204 --> 00:03:29,421
+surtout si elle a eu des palpitations,
+
+116
+00:03:29,416 --> 00:03:31,460
+une douleur dans la poitrine ou une
+
+117
+00:03:31,420 --> 00:03:32,683
+chute sans prodrome.
+
+118
+00:03:33,192 --> 00:03:34,384
+Les erreurs à éviter.
+
+119
+00:03:35,353 --> 00:03:37,107
+Ne relevez pas et n'asseyez pas une
+
+120
+00:03:37,066 --> 00:03:38,318
+personne inconsciente.
+
+121
+00:03:38,751 --> 00:03:40,290
+Ne lui donnez ni à boire ni
+
+122
+00:03:40,247 --> 00:03:41,933
+à manger, pas même du sucre :
+
+123
+00:03:42,305 --> 00:03:43,214
+elle pourrait s'étouffer.
+
+124
+00:03:43,695 --> 00:03:45,272
+Ne lui jetez pas d'eau au visage.
+
+125
+00:03:45,646 --> 00:03:47,015
+Ne mettez rien dans sa bouche.
+
+126
+00:03:47,358 --> 00:03:48,826
+Et ne vous arrêtez pas de comprimer
+
+127
+00:03:48,799 --> 00:03:49,236
+trop tôt.
+
+128
+00:03:49,583 --> 00:03:50,759
+Retenez les cinq mots :
+
+129
+00:03:51,089 --> 00:03:53,321
+sécurité, réponse, appel, respiration,
+
+130
+00:03:53,309 --> 00:03:53,781
+action.
+
+131
+00:03:54,094 --> 00:03:56,295
+Ce que vous faites dans les premières
+
+132
+00:03:56,277 --> 00:03:58,002
+minutes peut sauver une vie.
+
+133
+00:03:58,145 --> 00:04:01,065
+Cette vidéo est éducative et ne remplace
+
+134
+00:04:01,049 --> 00:04:03,538
+ni un avis médical ni une formation
+
+135
+00:04:03,527 --> 00:04:04,341
+pratique :
+
+136
+00:04:04,725 --> 00:04:07,386
+inscrivez-vous à une formation aux premiers secours
+
+137
+00:04:07,356 --> 00:04:08,269
+près de chez vous,
+
+138
+00:04:08,233 --> 00:04:10,257
+et appelez toujours les secours de votre
+
+139
+00:04:10,222 --> 00:04:10,550
+pays.
+

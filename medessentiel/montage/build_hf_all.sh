@@ -4,7 +4,7 @@
 set -euo pipefail
 S=$1; shift
 M=$(cd "$(dirname "$0")" && pwd); D=$S/dl; P=$S/speech; ROOT=$(dirname "$M")
-declare -A DUR=( [01]=130.64 [02]=109.85 [03]=209.84 [04]=106.15 [05]=192.42 [06]=104.09 [07]=187.90 [08]=189.99 [09]=203.34 [10]=191.51 [11]=205.81 [12]=183.71 [13]=190.34 [14]=174.49 [15]=168.24 [16]=169.73 [17]=548.69 [18]=193.29 [19]=168.46 [20]=163.25 [21]=151.69 [22]=143.98 [23]=133.53 [24]=146.34 [25]=145.04 [26]=159.26 [27]=159.39 [28]=157.58 [29]=177.27 [30]=167.75 [31]=171.38 [32]=162.83 [33]=153.45 [34]=142.35 [35]=142.21 [36]=136.13 [37]=140.49 [38]=140.45 [39]=137.24 [40]=148.81 [41]=146.25 [42]=135.11 [43]=136.82 [44]=151.92 [45]=139.56 [46]=159.30 [47]=170.31 [48]=148.43 [49]=135.20 [50]=151.78 [52]=280.56 )
+declare -A DUR=( [01]=130.64 [02]=109.85 [03]=209.84 [04]=106.15 [05]=192.42 [06]=104.09 [07]=187.90 [08]=189.99 [09]=203.34 [10]=191.51 [11]=205.81 [12]=183.71 [13]=190.34 [14]=174.49 [15]=168.24 [16]=169.73 [17]=548.69 [18]=193.29 [19]=168.46 [20]=163.25 [21]=151.69 [22]=143.98 [23]=133.53 [24]=146.34 [25]=145.04 [26]=159.26 [27]=159.39 [28]=157.58 [29]=177.27 [30]=167.75 [31]=171.38 [32]=162.83 [33]=153.45 [34]=142.35 [35]=142.21 [36]=136.13 [37]=140.49 [38]=140.45 [39]=137.24 [40]=148.81 [41]=146.25 [42]=135.11 [43]=136.82 [44]=151.92 [45]=139.56 [46]=159.30 [47]=170.31 [48]=148.43 [49]=135.20 [50]=151.78 [52]=280.56 [53]=250.51 )
 declare -A PH
 PH[01]='s01=x s02=Bonjour s03=D'"'"'abord s04=Premier_signe s05=Deuxième_signe s06=Troisième_signe s07=Quatrième_signe s08=Cinquième_signe s09=Certaines_situations s10=Que_faire s11=Cette_vidéo_est'
 PH[02]='c01=x c02=Bonjour c03=Le_cœur_est_une_pompe c04=On_peut_le_voir c05=Suivons_une_goutte c06=Comment_le_sang_évite c07=Et_le_cœur_lui-même c08=Cette_vidéo_est_éducative'
@@ -57,6 +57,7 @@ PH[48]='x01=x x02=Bienvenue_sur_MedEssentiel x03=Imhotep_a_vécu x04=On_lui_attr
 PH[49]='x01=x x02=Bienvenue_sur_MedEssentiel x03=Hippocrate_est_considéré x04=Son_nom_est x05=Qui_a_écrit x06=Que_contient-elle x07=Un_exemple_précis x08=Et_le_serment x09=Alors,_qui_était x10=Retenez'
 PH[50]='x01=x x02=Bienvenue_sur_MedEssentiel x03=La_plupart_des_maux x04=La_migraine_est x05=Un_troisième_type x06=À_côté_de_ces x07=Parmi_ces_signaux x08=Et_aussi x09=Le_signal_le_plus_urgent x10=Retenez'
 PH[52]='x01=x x02=Bienvenue_sur_MedEssentiel x03=Le_secret x04=Commençons_par_les_débuts x05=Brady_veut_dire x06=Passons_maintenant_aux_fins x07=Pathie_veut_dire x08=Il_y_a_aussi x09=Deux_fins_de_mots x10=Et_attention_aux_paires x11=Voyons_maintenant_des_termes x12=Première_confusion x13=Deuxième_confusion x14=Troisième_confusion x15=Enfin,_trois_mots x16=Retenez_la_méthode'
+PH[53]='x01=x x02=Bienvenue_sur_MedEssentiel x03=Ce_qui_compte x04=Première_étape x05=Deuxième_étape x06=Troisième_étape x07=Quatrième_étape x08=Attention_à_un_piège x09=Si_la_personne_ne_respire x10=Si_vous_n'"'"'êtes x11=Maintenant,_l'"'"'autre x12=Une_syncope x13=Les_erreurs x14=Retenez_les x15=Cette_vidéo_est'
 for ep in "$@"; do
   if [[ 10#$ep -ge 10 ]]; then SRT=$P/ep$ep.srt; WAV=$P/ep$ep.wav; WORDS=$P/ep${ep}_words.json
   else SRT=$D/ep$ep.srt; WAV=$S/hf_audio_$ep.wav; ffmpeg -v error -y -i $D/ep${ep}_raw.mp4 -vn -ac 1 -ar 44100 $WAV; WORDS=$S/hf_words_$ep.json; python3 $M/srt_words.py $SRT $WORDS >/dev/null; fi
