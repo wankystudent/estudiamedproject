@@ -1,7 +1,7 @@
 // Fonds de scène de l'épisode 53 (perte de connaissance : que faire ?). Contenu original (vidéo tierce non reprise). Usage: THEME=brand node scenes_ep53.mjs <outDir>
 import { TEAL, RED, GREEN, brand, ico, I, item, hookScene, introScene, outroScene, render } from '../lib.mjs';
 const OR = '#E8912D';
-const pr = (a, b, ex, c = TEAL) => `<div class="row" style="margin:12px 0;align-items:center"><div style="font-size:50px;font-weight:900;color:${c};min-width:250px">${a}</div><div><div style="font-size:36px;font-weight:800">${b}</div><div style="font-size:28px;font-weight:500;opacity:.8">${ex}</div></div></div>`;
+const pr = (a, b, ex, c = TEAL) => `<div class="row" style="margin:16px 0;align-items:center"><div style="font-size:58px;font-weight:900;color:${c};min-width:290px">${a}</div><div style="font-size:44px;font-weight:800">${b}</div></div>`;
 const card = (chip, title, body, red = false) => `${brand}<div class="card"${red ? ' style="background:#FFF3F3"' : ''}><span class="chip${red ? ' red' : ''}">${chip}</span><h1${red ? ' style="color:#8f1d22"' : ''}>${title}</h1>${body}</div>`;
 const scenes = {
 x01: hookScene(`Quelqu'un<br>s'effondre.<br>Il ne répond plus.`, `Que faire<div style="color:#13A8A8;margin-top:12px">dans les premières secondes ?</div>`),

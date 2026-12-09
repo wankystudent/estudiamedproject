@@ -40,6 +40,17 @@ function scene3(kind){
     const g=new THREE.LatheGeometry(prof,64);
     for(let i=0;i<5;i++){const m=new THREE.Mesh(g,mk(0xE5484D,.28,0x5a0a12));m.userData.i=i;m.scale.setScalar(i===0?1.5:.95);hero.add(m);parts.push(m)}
   }
+  if(kind==='faller'){
+    const body=new THREE.Group();hero.add(body);
+    const mt=mk(0x19D3C5,.35,0x0a6a66),mr=mk(0xffffff,.4,0x223355);
+    const cap=(r,l,m,x,y,z,rz=0)=>{const g=new THREE.Mesh(new THREE.CapsuleGeometry(r,l,8,24),m);g.position.set(x,y,z);g.rotation.z=rz;body.add(g);return g};
+    cap(.42,.9,mt,0,1.75,0);                       // torse
+    const hd=new THREE.Mesh(new THREE.SphereGeometry(.38,32,24),mr);hd.position.set(0,2.85,0);body.add(hd);
+    cap(.14,.8,mt,-.62,1.9,0,.18);cap(.14,.8,mt,.62,1.9,0,-.18); // bras
+    cap(.17,1.0,mt,-.22,.55,0);cap(.17,1.0,mt,.22,.55,0);        // jambes
+    const gd=new THREE.Mesh(new THREE.CircleGeometry(2.6,64),new THREE.MeshBasicMaterial({color:0x0a2a55,transparent:true,opacity:.55}));gd.rotation.x=-Math.PI/2;gd.position.y=-.02;S.add(gd);
+    parts.push(body);hero.position.set(0,-1.5,0);
+  }
   return {S,hero,parts};
 }
 const R=INST.map(s=>{
@@ -54,6 +65,11 @@ function draw(o,t){
   const {s,cv,r,C,S,hero,parts}=o;const rg=inRange(s.ranges,t);
   if(!rg){cv.style.opacity=0;return}
   const f=Math.min(1,(t-rg[0])/.6),op=Math.min(f,Math.min(1,(rg[1]-t)/.5));cv.style.opacity=Math.max(0,op);
+  if(s.kind==='faller'){const T=9,u=(t-rg[0])%T,ease=x=>x*x*(3-2*x);
+    const a=u<3?0:u<4.3?ease((u-3)/1.3):1;const body=parts[0];
+    hero.rotation.set(0,.45,0);hero.position.set(-1.3,-1.5,0);body.rotation.z=-a*Math.PI/2*0.96;body.position.x=a*1.35*0+0;
+    body.rotation.x=0;body.position.y=a*.0;if(u<3)body.rotation.z=Math.sin(u*1.6)*.03*(u/3);
+    r.render(S,C);return}
   hero.rotation.y=t*.7;hero.rotation.z=Math.sin(t*.9)*.08;hero.position.y=Math.sin(t*1.3)*.12;
   const prog=(t-rg[0])/(rg[1]-rg[0]);
   if(s.kind==='drop'||s.kind==='glucose'){
