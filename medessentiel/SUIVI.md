@@ -320,3 +320,7 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 - Programmée sur Facebook seul (> 3 min) : Omnisocials academy post 100175909, média 308463, vignette 308464, 13/12/2026 21:30Z (17:30 AST). YouTube : non programmé (limite Shorts ≤ 3 min).
 - D4 : sources ERC 2025 (résumé lu = A ; chapitres BLS/Premiers secours via synthèses = B) ; liste des erreurs/syncope = pratique courante (NL) à valider par relecture médicale. Caractères ElevenLabs restants ≈ 1 250 / 10 000 ce mois.
 - Prochain créneau libre : 14/12 12:00Z.
+
+## 2026-12-10 — VID-054 Instruments chirurgicaux de base (script prêt, narration bloquée)
+- Idée soumise par l'utilisateur via 2 captures d'une vidéo tierce ; thème repris, contenu original. Script episodes/ep54/p1–p3.txt (≈ 4 200 caractères) ; fiche idees/instruments_chirurgicaux.md (B/NL, D4).
+- Blocage : quota ElevenLabs (≈ 1 365 caractères restants). Besoin : crédits supplémentaires (décision de l'utilisateur) ou attendre la réinitialisation. VID-053 v2 (mannequin 3D) en attente de validation.
