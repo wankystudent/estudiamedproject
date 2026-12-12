@@ -1,0 +1,6 @@
+# Codes d'urgence hospitaliers — VID-056 (idée soumise le 2026-12-12 via affiche bilingue d'un hôpital canadien)
+- Affiche reçue : liste de codes (vert évacuation, jaune patient manquant, orange désastre externe, mauve prise d'otage, argent personne armée, gris infrastructure, gris « button down » exclusion d'air externe, bleu urgence médicale, ambre enfant manquant, rouge feu, blanc personne violente, brun déversement chimique, noir alerte à la bombe, rose urgence médicale nourrisson/enfant). Affiche NON reprise (mise en page, logo, texte) ; les codes servent d'exemple d'un seul hôpital, cité en description (pas en narration).
+- Vérification (B) : aucun système mondial unique ; l'Ontario a des codes de couleur uniformisés (OHA) avec de petites variations selon l'hôpital ; la liste complète/officielle OHA n'a pas pu être consultée → signalé dans le script (« exemples d'un hôpital canadien »). Autres régions (ex. Manitoba) ont des codes différents.
+- Sources : pages d'hôpitaux ontariens (nygh.on.ca, lakeridgehealth.on.ca, stevensonhospital.ca), Campus Safety Magazine « History of Uniform Emergency Codes in Ontario Hospitals », Wikipedia « Hospital emergency codes ».
+- Conduite à tenir visiteurs/étudiants = pratique courante (NL), D4.
+- Durée ≈ 3 min 50 (≈ 3 700 caractères) → Facebook seul. Narration BLOQUÉE (quota ElevenLabs).

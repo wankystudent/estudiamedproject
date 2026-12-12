@@ -1,0 +1,7 @@
+Deuxième groupe : les situations de sécurité. Le code blanc signale une personne violente. Le code argent désigne une personne armée. Le code mauve correspond à une prise d'otage. Et le code noir, à une alerte à la bombe. Dans ces situations, le personnel suit des procédures précises, souvent avec la sécurité de l'hôpital et la police.
+
+Troisième groupe : l'environnement et les infrastructures. Le code rouge signifie incendie. Le code vert, évacuation. Le code brun, un déversement de produit dangereux. Le code gris signale un problème d'infrastructure, par exemple une panne importante, et le code gris « button down » désigne l'exclusion de l'air extérieur, c'est-à-dire fermer l'hôpital à l'air du dehors, par exemple en cas de fumée ou de contamination à l'extérieur. Enfin, le code orange correspond à un désastre externe : un accident majeur ou une catastrophe qui envoie de nombreux blessés à l'hôpital.
+
+Dernier groupe : les personnes manquantes. Le code jaune signale un patient manquant. Le code ambre, un enfant manquant. Dans ces situations, le personnel surveille les sorties et fouille l'établissement.
+
+Ces couleurs ne sont pas choisies au hasard : elles sont faciles à retenir et à annoncer, et elles évitent de mentionner des détails qui pourraient inquiéter ou aider un agresseur.

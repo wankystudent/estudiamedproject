@@ -328,3 +328,7 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 ## 2026-12-12 — VID-055 Kolff et le premier rein artificiel (script prêt, narration bloquée)
 - Idée soumise par l'utilisateur (texte + capture d'un contenu tiers) ; thème repris, texte réécrit, détails non confirmés écartés. Script episodes/ep55/p1–p3.txt ; fiche idees/kolff_dialyse.md (B, D4).
 - Même blocage que VID-054 : quota ElevenLabs (8 635 / 10 000). VID-053 v2 (mannequin 3D) non encore validée : le post 100175909 (13/12 21:30Z) garde l'ancienne vidéo.
+
+## 2026-12-12 — VID-056 Codes d'urgence hospitaliers (script prêt, narration bloquée)
+- Idée soumise par l'utilisateur (affiche d'hôpital canadien) ; script episodes/ep56/p1–p3.txt ; fiche idees/codes_urgence_hopital.md (B/NL, D4). Insistance sur la variabilité locale des codes.
+- Scripts en attente de narration : VID-054 (instruments), VID-055 (Kolff), VID-056 (codes d'urgence), VID-051 (col de l'utérus, à rallonger) — total ≈ 14 500 caractères ; quota restant ≈ 1 365.
