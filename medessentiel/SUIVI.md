@@ -324,3 +324,7 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 ## 2026-12-10 — VID-054 Instruments chirurgicaux de base (script prêt, narration bloquée)
 - Idée soumise par l'utilisateur via 2 captures d'une vidéo tierce ; thème repris, contenu original. Script episodes/ep54/p1–p3.txt (≈ 4 200 caractères) ; fiche idees/instruments_chirurgicaux.md (B/NL, D4).
 - Blocage : quota ElevenLabs (≈ 1 365 caractères restants). Besoin : crédits supplémentaires (décision de l'utilisateur) ou attendre la réinitialisation. VID-053 v2 (mannequin 3D) en attente de validation.
+
+## 2026-12-12 — VID-055 Kolff et le premier rein artificiel (script prêt, narration bloquée)
+- Idée soumise par l'utilisateur (texte + capture d'un contenu tiers) ; thème repris, texte réécrit, détails non confirmés écartés. Script episodes/ep55/p1–p3.txt ; fiche idees/kolff_dialyse.md (B, D4).
+- Même blocage que VID-054 : quota ElevenLabs (8 635 / 10 000). VID-053 v2 (mannequin 3D) non encore validée : le post 100175909 (13/12 21:30Z) garde l'ancienne vidéo.

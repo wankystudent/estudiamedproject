@@ -1,0 +1,7 @@
+# Willem Kolff et le premier rein artificiel — VID-055 (idée soumise le 2026-12-12 via texte/capture d'un contenu tiers « Pasión Médica Pro »)
+- Contenu tiers (texte espagnol narratif + photos d'archives) : NON repris (ni texte, ni photos). Script réécrit uniquement à partir des faits recoupés ; visuels originaux (schéma animé du tambour, 3D).
+- Faits retenus (B, sources multiples) : Kampen, Pays-Bas occupés, ~1943 ; tambour rotatif + cellophane (boyaux artificiels pour saucisses) ; ingénieur Hendrik Berk ; matériaux de fortune ; 1ers patients décédés (version la plus rapportée : 15, puis le 16e survit) ; 1945 : femme ~67 ans, insuffisance rénale aiguë d'origine septique, 11 h de dialyse, récupération.
+- Détails du texte tiers NON retenus car non confirmés : jeune patient de 22 ans à l'origine de la vocation, moteur grillé et épouse tournant la manivelle, coma, arrestation pour collaboration, « jamais breveté », « 20 g d'urée/jour », « latas de jugo de naranja » (une source mentionne des boîtes de jus d'orange : formulé « boîtes de conserve »).
+- Conflits de sources signalés dans le script : nombre exact de patients, numéro du premier succès (Kolff 2002 : 17e), identité/détails de la patiente.
+- Sources : PMC11466315 ; Wikipedia « Willem Johan Kolff » ; Rijksmuseum Boerhaave « Kolff's artificial kidney » ; Lasker Foundation 2002 ; National WWII Museum. Niveau B → D4 (relecture médicale).
+- Durée ≈ 4 min 20 (≈ 4 000 caractères) → Facebook seul. BLOQUÉ narration (quota ElevenLabs ≈ 1 365 car. restants).
