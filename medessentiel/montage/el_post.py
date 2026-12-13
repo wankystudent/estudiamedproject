@@ -17,17 +17,34 @@ try:
     if len(st)>len(en): tail=st[-1]
 except: pass
 tot=sum(len(s) for s in sents)
-cum=0; bounds=[]
-used=-1
-for s in sents[:-1]:
-    cum+=len(s); exp=lead+(tail-lead)*cum/tot
-    best=None;bd=9e9
-    for i,(a,b) in enumerate(sil):
-        if i<=used: continue
-        d=abs((a+b)/2-exp)
-        if d<bd and d<3.0: best=i;bd=d
-    if best is None: bounds.append((exp-0.05,exp+0.05))
-    else: bounds.append(sil[best]); used=best
+cum=0; exps=[]
+for s_ in sents[:-1]:
+    cum+=len(s_); exps.append(lead+(tail-lead)*cum/tot)
+# alignement monotone par programmation dynamique : chaque borne de phrase -> un silence distinct, dans l'ordre
+n=len(exps); m=len(sil); NONE=25.0; INF=1e18
+mids=[(a+b)/2 for a,b in sil]
+dp=[[INF]*(m+1) for _ in range(n+1)]   # dp[i][j] : i bornes placées, dernier silence utilisé j-1 (j=0 : aucun)
+back=[[None]*(m+1) for _ in range(n+1)]
+dp[0][0]=0
+for i in range(n):
+    for j in range(m+1):
+        if dp[i][j]>=INF: continue
+        c=dp[i][j]+NONE
+        if c<dp[i+1][j]: dp[i+1][j]=c; back[i+1][j]=(j,None)
+        for k in range(j,m):
+            c=dp[i][j]+(mids[k]-exps[i])**2
+            if c<dp[i+1][k+1]: dp[i+1][k+1]=c; back[i+1][k+1]=(j,k)
+j=min(range(m+1),key=lambda x:dp[n][x]); choice=[None]*n
+for i in range(n,0,-1):
+    pj,k=back[i][j]; choice[i-1]=k; j=pj
+bounds=[]; prev_end=lead
+for i in range(n):
+    if choice[i] is None:
+        a_=max(exps[i]-0.05,prev_end+0.3); bounds.append((a_,a_+0.1)); prev_end=a_+0.1
+    else:
+        a_,b_=sil[choice[i]]
+        if a_<prev_end+0.2: a_=prev_end+0.2; b_=max(b_,a_+0.05)
+        bounds.append((a_,b_)); prev_end=b_
 words=[]; start=lead
 for k,s in enumerate(sents):
     end=bounds[k][0] if k<len(bounds) else tail

@@ -1,0 +1,464 @@
+1
+00:00:00,000 --> 00:00:00,435
+Vous êtes à l'hôpital,
+
+2
+00:00:00,395 --> 00:00:01,026
+et soudain une annonce retentit :
+
+3
+00:00:01,157 --> 00:00:04,083
+« Code bleu, deuxième étage.
+
+4
+00:00:04,355 --> 00:00:05,707
+» Les soignants se mettent à courir.
+
+5
+00:00:05,836 --> 00:00:06,572
+Que se passe-t-il ?
+
+6
+00:00:07,010 --> 00:00:08,844
+Bienvenue sur MedEssentiel :
+
+7
+00:00:08,897 --> 00:00:09,892
+la médecine, clairement expliquée.
+
+8
+00:00:10,167 --> 00:00:11,332
+Aujourd'hui :
+
+9
+00:00:11,387 --> 00:00:12,045
+les codes d'urgence hospitaliers.
+
+10
+00:00:12,872 --> 00:00:13,736
+Pourquoi des codes ?
+
+11
+00:00:13,997 --> 00:00:15,221
+D'abord pour agir vite :
+
+12
+00:00:15,358 --> 00:00:17,324
+un mot court déclenche immédiatement un plan
+
+13
+00:00:17,284 --> 00:00:18,376
+connu de toute l'équipe.
+
+14
+00:00:18,772 --> 00:00:20,212
+Ensuite pour éviter la panique :
+
+15
+00:00:20,456 --> 00:00:21,881
+annoncer « incendie » ou « personne
+
+16
+00:00:21,851 --> 00:00:24,231
+armée » dans les haut-parleurs inquiéterait inutilement
+
+17
+00:00:24,208 --> 00:00:25,484
+les patients et les visiteurs.
+
+18
+00:00:26,053 --> 00:00:27,880
+Un code permet de prévenir le personnel
+
+19
+00:00:27,855 --> 00:00:29,144
+sans alarmer tout le monde.
+
+20
+00:00:29,952 --> 00:00:33,954
+Mais attention à un point essentiel :
+
+21
+00:00:34,256 --> 00:00:35,791
+il n'existe pas de système mondial unique.
+
+22
+00:00:35,973 --> 00:00:36,819
+Les codes varient selon les pays,
+
+23
+00:00:36,777 --> 00:00:37,781
+les régions et même les établissements.
+
+24
+00:00:38,140 --> 00:00:39,767
+Dans certaines régions du Canada,
+
+25
+00:00:39,736 --> 00:00:41,589
+les hôpitaux suivent une liste de codes
+
+26
+00:00:41,553 --> 00:00:42,685
+de couleur très proche,
+
+27
+00:00:42,654 --> 00:00:44,826
+mais même là, de petites variations existent.
+
+28
+00:00:45,414 --> 00:00:46,766
+Un même code peut donc avoir un
+
+29
+00:00:46,721 --> 00:00:48,477
+sens différent d'un hôpital à l'autre.
+
+30
+00:00:48,825 --> 00:00:51,346
+Les exemples de cette vidéo viennent de
+
+31
+00:00:51,303 --> 00:00:53,952
+la liste affichée par un hôpital canadien
+
+32
+00:00:53,932 --> 00:00:54,053
+:
+
+33
+00:00:54,513 --> 00:00:56,537
+ils servent à comprendre le principe,
+
+34
+00:00:56,515 --> 00:00:58,185
+et ne remplacent pas la liste de
+
+35
+00:00:58,141 --> 00:00:59,336
+votre établissement.
+
+36
+00:00:59,846 --> 00:01:01,921
+Commençons par les urgences médicales.
+
+37
+00:01:02,102 --> 00:01:03,648
+Le code bleu désigne une urgence médicale,
+
+38
+00:01:03,617 --> 00:01:04,824
+typiquement un arrêt cardiaque,
+
+39
+00:01:04,795 --> 00:01:06,755
+qui déclenche l'arrivée d'une équipe de réanimation.
+
+40
+00:01:06,948 --> 00:01:08,326
+Le code rose, dans cette liste,
+
+41
+00:01:08,291 --> 00:01:10,743
+désigne une urgence médicale concernant un nourrisson
+
+42
+00:01:10,719 --> 00:01:11,319
+ou un enfant.
+
+43
+00:01:12,145 --> 00:01:13,027
+Deuxième groupe :
+
+44
+00:01:13,183 --> 00:01:14,529
+les situations de sécurité.
+
+45
+00:01:14,945 --> 00:01:17,062
+Le code blanc signale une personne violente.
+
+46
+00:01:17,444 --> 00:01:19,225
+Le code argent désigne une personne armée.
+
+47
+00:01:19,737 --> 00:01:21,508
+Le code mauve correspond à une prise
+
+48
+00:01:21,473 --> 00:01:21,962
+d'otage.
+
+49
+00:01:22,195 --> 00:01:23,034
+Et le code noir,
+
+50
+00:01:22,999 --> 00:01:24,206
+à une alerte à la bombe.
+
+51
+00:01:24,588 --> 00:01:25,749
+Dans ces situations, le personnel suit des
+
+52
+00:01:25,703 --> 00:01:27,052
+procédures précises, souvent avec la sécurité de
+
+53
+00:01:27,005 --> 00:01:27,664
+l'hôpital et la police.
+
+54
+00:01:27,850 --> 00:01:30,365
+Troisième groupe :
+
+55
+00:01:31,177 --> 00:01:33,564
+l'environnement et les infrastructures.
+
+56
+00:01:33,728 --> 00:01:35,515
+Le code rouge signifie incendie.
+
+57
+00:01:35,811 --> 00:01:37,243
+Le code vert, évacuation.
+
+58
+00:01:37,767 --> 00:01:39,606
+Le code brun, un déversement de produit
+
+59
+00:01:39,575 --> 00:01:40,146
+dangereux.
+
+60
+00:01:40,535 --> 00:01:42,552
+Le code gris signale un problème d'infrastructure,
+
+61
+00:01:42,541 --> 00:01:43,888
+par exemple une panne importante,
+
+62
+00:01:43,863 --> 00:01:44,952
+et le code gris « button down
+
+63
+00:01:44,911 --> 00:01:46,579
+» désigne l'exclusion de l'air extérieur,
+
+64
+00:01:46,552 --> 00:01:48,501
+c'est-à-dire fermer l'hôpital à l'air du dehors,
+
+65
+00:01:48,467 --> 00:01:49,606
+par exemple en cas de fumée ou
+
+66
+00:01:49,561 --> 00:01:50,860
+de contamination à l'extérieur.
+
+67
+00:01:51,208 --> 00:01:53,123
+Enfin, le code orange correspond à un
+
+68
+00:01:53,079 --> 00:01:54,091
+désastre externe :
+
+69
+00:01:54,593 --> 00:01:58,085
+un accident majeur ou une catastrophe qui
+
+70
+00:01:58,050 --> 00:02:01,409
+envoie de nombreux blessés à l'hôpital.
+
+71
+00:02:02,239 --> 00:02:03,973
+Dernier groupe :
+
+72
+00:02:04,248 --> 00:02:05,931
+les personnes manquantes.
+
+73
+00:02:06,149 --> 00:02:07,613
+Le code jaune signale un patient manquant.
+
+74
+00:02:08,186 --> 00:02:09,209
+Le code ambre, un enfant manquant.
+
+75
+00:02:09,361 --> 00:02:10,375
+Dans ces situations, le personnel surveille les
+
+76
+00:02:10,329 --> 00:02:11,115
+sorties et fouille l'établissement.
+
+77
+00:02:11,316 --> 00:02:12,137
+Ces couleurs ne sont pas choisies au
+
+78
+00:02:12,090 --> 00:02:12,319
+hasard :
+
+79
+00:02:13,132 --> 00:02:15,110
+elles sont faciles à retenir et à
+
+80
+00:02:15,064 --> 00:02:17,823
+annoncer, et elles évitent de mentionner des
+
+81
+00:02:17,783 --> 00:02:20,545
+détails qui pourraient inquiéter ou aider un
+
+82
+00:02:20,502 --> 00:02:21,232
+agresseur.
+
+83
+00:02:22,049 --> 00:02:23,863
+Alors, en tant que patient ou visiteur,
+
+84
+00:02:23,837 --> 00:02:25,293
+que faire en entendant un code ?
+
+85
+00:02:25,443 --> 00:02:26,649
+D'abord, rester calme.
+
+86
+00:02:26,821 --> 00:02:28,547
+Ensuite, suivre les instructions du personnel :
+
+87
+00:02:28,599 --> 00:02:29,469
+il sait quoi faire.
+
+88
+00:02:29,939 --> 00:02:31,225
+Ne pas bloquer les couloirs,
+
+89
+00:02:31,199 --> 00:02:32,532
+les portes et les ascenseurs,
+
+90
+00:02:32,511 --> 00:02:34,280
+car les équipes doivent circuler vite.
+
+91
+00:02:34,652 --> 00:02:35,141
+En cas d'incendie, on n'utilise pas l'ascenseur
+
+92
+00:02:35,097 --> 00:02:35,498
+et on suit les consignes d'évacuation.
+
+93
+00:02:35,709 --> 00:02:38,649
+Pas de curiosité :
+
+94
+00:02:39,192 --> 00:02:40,229
+on ne filme pas,
+
+95
+00:02:40,194 --> 00:02:42,303
+on ne s'approche pas de la scène.
+
+96
+00:02:42,685 --> 00:02:44,659
+Et si vous voyez vous-même une urgence,
+
+97
+00:02:44,633 --> 00:02:47,333
+avertissez immédiatement un soignant ou utilisez le
+
+98
+00:02:47,289 --> 00:02:48,442
+moyen d'alerte prévu.
+
+99
+00:02:49,279 --> 00:02:52,281
+Pour les étudiants et le personnel,
+
+100
+00:02:52,281 --> 00:02:54,027
+une habitude utile :
+
+101
+00:02:54,269 --> 00:02:55,201
+au début de chaque stage ou de
+
+102
+00:02:55,154 --> 00:02:56,487
+chaque poste, demandez la liste des codes
+
+103
+00:02:56,446 --> 00:02:57,929
+de l'établissement, repérez les issues et les
+
+104
+00:02:57,885 --> 00:02:59,366
+points de rassemblement, et apprenez qui fait
+
+105
+00:02:59,324 --> 00:02:59,549
+quoi.
+
+106
+00:03:00,367 --> 00:03:01,437
+Retenons quatre idées.
+
+107
+00:03:01,644 --> 00:03:02,977
+Un code est un message court qui
+
+108
+00:03:02,935 --> 00:03:03,767
+déclenche un plan.
+
+109
+00:03:03,911 --> 00:03:04,862
+Il évite la panique.
+
+110
+00:03:05,366 --> 00:03:07,483
+Il varie d'un hôpital à l'autre :
+
+111
+00:03:07,537 --> 00:03:08,513
+vérifiez toujours la liste locale.
+
+112
+00:03:08,797 --> 00:03:09,645
+Et en cas de doute,
+
+113
+00:03:09,612 --> 00:03:10,612
+suivez le personnel.
+
+114
+00:03:11,420 --> 00:03:12,835
+Cette vidéo est éducative :
+
+115
+00:03:12,888 --> 00:03:14,911
+elle ne remplace pas les procédures de
+
+116
+00:03:14,867 --> 00:03:16,995
+votre établissement ni un avis médical.
+
