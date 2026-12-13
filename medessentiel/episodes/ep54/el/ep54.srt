@@ -1,0 +1,528 @@
+1
+00:00:00,000 --> 00:00:02,182
+Une table d'instruments, en salle d'opération.
+
+2
+00:00:02,370 --> 00:00:03,118
+Des dizaines de pièces métalliques,
+
+3
+00:00:03,082 --> 00:00:03,835
+et pourtant chacune a un rôle précis.
+
+4
+00:00:04,033 --> 00:00:05,757
+Bienvenue sur MedEssentiel :
+
+5
+00:00:06,300 --> 00:00:09,180
+la médecine, clairement expliquée.
+
+6
+00:00:09,526 --> 00:00:11,611
+Aujourd'hui :
+
+7
+00:00:12,444 --> 00:00:13,345
+les instruments chirurgicaux de base.
+
+8
+00:00:13,496 --> 00:00:15,925
+Pour s'y retrouver, il faut retenir une
+
+9
+00:00:15,886 --> 00:00:16,729
+idée simple :
+
+10
+00:00:17,070 --> 00:00:19,152
+on classe les instruments selon ce qu'ils
+
+11
+00:00:19,119 --> 00:00:19,448
+font.
+
+12
+00:00:19,617 --> 00:00:20,059
+Couper, saisir, clamper, écarter,
+
+13
+00:00:20,014 --> 00:00:20,271
+suturer, aspirer.
+
+14
+00:00:20,426 --> 00:00:22,453
+Six fonctions, six familles.
+
+15
+00:00:23,295 --> 00:00:23,644
+Première famille :
+
+16
+00:00:23,695 --> 00:00:25,653
+couper, ce qu'on appelle la diérèse.
+
+17
+00:00:26,049 --> 00:00:27,981
+Le bistouri est composé d'un manche et
+
+18
+00:00:27,937 --> 00:00:30,213
+d'une lame jetable, numérotée selon sa forme
+
+19
+00:00:30,178 --> 00:00:30,284
+:
+
+20
+00:00:30,419 --> 00:00:31,532
+la lame numéro dix,
+
+21
+00:00:31,496 --> 00:00:33,827
+large et arrondie, sert aux incisions de
+
+22
+00:00:33,784 --> 00:00:34,302
+la peau ;
+
+23
+00:00:34,255 --> 00:00:35,849
+la numéro onze est pointue ;
+
+24
+00:00:35,803 --> 00:00:37,310
+la numéro quinze, petite,
+
+25
+00:00:37,283 --> 00:00:38,797
+convient aux gestes fins.
+
+26
+00:00:39,553 --> 00:00:40,633
+Viennent ensuite les ciseaux.
+
+27
+00:00:40,778 --> 00:00:41,752
+Les ciseaux de Mayo,
+
+28
+00:00:41,715 --> 00:00:44,271
+solides, servent à couper des structures résistantes
+
+29
+00:00:44,251 --> 00:00:45,549
+comme les fils ou le fascia.
+
+30
+00:00:45,922 --> 00:00:47,343
+Les ciseaux de Metzenbaum,
+
+31
+00:00:47,326 --> 00:00:48,582
+plus longs et plus fins,
+
+32
+00:00:48,548 --> 00:00:50,787
+sont réservés à la dissection délicate des
+
+33
+00:00:50,746 --> 00:00:51,220
+tissus :
+
+34
+00:00:51,750 --> 00:00:53,387
+on ne les utilise pas pour couper
+
+35
+00:00:53,355 --> 00:00:55,468
+des fils, car cela abîmerait leurs lames.
+
+36
+00:00:55,724 --> 00:00:57,775
+Leur nom rend hommage à Myron Metzenbaum,
+
+37
+00:00:57,757 --> 00:00:58,939
+chirurgien américain.
+
+38
+00:00:59,764 --> 00:01:01,522
+Deuxième famille :
+
+39
+00:01:01,751 --> 00:01:03,789
+saisir les tissus.
+
+40
+00:01:04,053 --> 00:01:04,535
+La pince à disséquer existe en deux
+
+41
+00:01:04,488 --> 00:01:04,666
+versions.
+
+42
+00:01:04,850 --> 00:01:06,767
+Avec griffes, elle tient fermement la peau
+
+43
+00:01:06,728 --> 00:01:06,827
+;
+
+44
+00:01:06,780 --> 00:01:08,308
+sans griffes, dite atraumatique,
+
+45
+00:01:08,292 --> 00:01:09,883
+elle manipule les tissus fragiles,
+
+46
+00:01:09,857 --> 00:01:11,445
+comme l'intestin ou les vaisseaux,
+
+47
+00:01:11,421 --> 00:01:12,441
+avec moins de lésions.
+
+48
+00:01:13,282 --> 00:01:16,680
+Troisième famille :
+
+49
+00:01:16,861 --> 00:01:18,165
+clamper, c'est-à-dire pincer pour arrêter un saignement.
+
+50
+00:01:18,716 --> 00:01:20,704
+Ce sont les pinces hémostatiques.
+
+51
+00:01:21,034 --> 00:01:21,619
+La pince de Kelly,
+
+52
+00:01:21,580 --> 00:01:22,608
+courte et courbe, porte le nom du
+
+53
+00:01:22,562 --> 00:01:23,766
+gynécologue américain Howard Kelly.
+
+54
+00:01:24,133 --> 00:01:26,075
+Elle se verrouille grâce à une crémaillère,
+
+55
+00:01:26,057 --> 00:01:27,497
+qui permet de la laisser en place
+
+56
+00:01:27,460 --> 00:01:28,119
+sans la tenir.
+
+57
+00:01:28,635 --> 00:01:30,147
+La version plus petite et plus fine
+
+58
+00:01:30,107 --> 00:01:31,574
+s'appelle la pince « moustique »,
+
+59
+00:01:31,529 --> 00:01:32,874
+adaptée aux petits vaisseaux.
+
+60
+00:01:33,723 --> 00:01:35,885
+La pince de Kocher ressemble à celle
+
+61
+00:01:35,852 --> 00:01:38,084
+de Kelly, mais elle possède des dents
+
+62
+00:01:38,052 --> 00:01:39,092
+à son extrémité :
+
+63
+00:01:39,206 --> 00:01:39,888
+elle tient plus fermement,
+
+64
+00:01:39,852 --> 00:01:40,790
+mais elle abîme davantage les tissus.
+
+65
+00:01:41,332 --> 00:01:43,107
+Elle sert surtout à tenir les structures
+
+66
+00:01:43,082 --> 00:01:44,401
+résistantes comme le fascia,
+
+67
+00:01:44,369 --> 00:01:45,735
+et non les vaisseaux fragiles.
+
+68
+00:01:46,560 --> 00:01:50,401
+D'autres pinces ont un rôle de préhension
+
+69
+00:01:50,406 --> 00:01:50,561
+:
+
+70
+00:01:50,728 --> 00:01:52,151
+la pince d'Allis, à petites dents,
+
+71
+00:01:52,115 --> 00:01:53,631
+saisit les tissus que l'on va retirer
+
+72
+00:01:53,597 --> 00:01:53,693
+;
+
+73
+00:01:53,645 --> 00:01:54,489
+la pince de Babcock,
+
+74
+00:01:54,458 --> 00:01:56,971
+aux extrémités arrondies, tient l'intestin sans l'écraser.
+
+75
+00:01:57,779 --> 00:01:58,690
+Quatrième famille :
+
+76
+00:01:58,907 --> 00:02:00,394
+exposer le champ opératoire,
+
+77
+00:02:00,376 --> 00:02:01,396
+avec les écarteurs.
+
+78
+00:02:01,671 --> 00:02:02,714
+Il y en a deux grands types.
+
+79
+00:02:03,090 --> 00:02:05,770
+Les écarteurs manuels, que tient un aide,
+
+80
+00:02:05,738 --> 00:02:08,127
+comme les écarteurs de Farabeuf ou de
+
+81
+00:02:08,084 --> 00:02:10,461
+Deaver, selon la profondeur du site.
+
+82
+00:02:10,687 --> 00:02:12,079
+Et les écarteurs autostatiques,
+
+83
+00:02:12,064 --> 00:02:13,879
+qui tiennent seuls, comme les écarteurs de
+
+84
+00:02:13,834 --> 00:02:14,796
+Gosset ou de Beckmann,
+
+85
+00:02:14,769 --> 00:02:17,147
+très utilisés en chirurgie abdominale ou orthopédique.
+
+86
+00:02:17,969 --> 00:02:21,316
+Un bon écarteur ne fait pas qu'ouvrir
+
+87
+00:02:21,314 --> 00:02:21,467
+:
+
+88
+00:02:21,957 --> 00:02:22,689
+il protège aussi les tissus voisins.
+
+89
+00:02:22,748 --> 00:02:23,969
+Placé trop longtemps ou avec trop de
+
+90
+00:02:23,923 --> 00:02:25,263
+force, il peut provoquer des lésions de
+
+91
+00:02:25,217 --> 00:02:25,713
+compression.
+
+92
+00:02:26,547 --> 00:02:28,021
+Cinquième famille :
+
+93
+00:02:28,661 --> 00:02:30,714
+suturer.
+
+94
+00:02:31,002 --> 00:02:32,596
+Le porte-aiguille, de Mayo-Hegar par exemple,
+
+95
+00:02:32,562 --> 00:02:34,002
+tient l'aiguille courbe et la fait avancer
+
+96
+00:02:33,965 --> 00:02:34,547
+dans les tissus.
+
+97
+00:02:34,750 --> 00:02:35,997
+Il possède, lui aussi,
+
+98
+00:02:35,966 --> 00:02:37,831
+une crémaillère de verrouillage.
+
+99
+00:02:38,075 --> 00:02:39,696
+Les fils, eux, se divisent en deux
+
+100
+00:02:39,657 --> 00:02:40,495
+grands groupes :
+
+101
+00:02:40,692 --> 00:02:43,253
+résorbables, que le corps élimine progressivement,
+
+102
+00:02:43,248 --> 00:02:45,215
+et non résorbables, qui restent en place
+
+103
+00:02:45,179 --> 00:02:46,399
+ou doivent être retirés.
+
+104
+00:02:47,176 --> 00:02:48,242
+Sixième famille :
+
+105
+00:02:48,379 --> 00:02:48,934
+aspirer.
+
+106
+00:02:49,574 --> 00:02:52,085
+L'aspiration chirurgicale, par exemple avec l'aspirateur de
+
+107
+00:02:52,040 --> 00:02:53,697
+Yankauer, évacue le sang et les liquides,
+
+108
+00:02:53,668 --> 00:02:54,862
+pour garder le champ visible.
+
+109
+00:02:55,037 --> 00:02:56,153
+Retenons les pièges classiques.
+
+110
+00:02:56,951 --> 00:03:02,395
+Un instrument n'est pas interchangeable avec un
+
+111
+00:03:02,358 --> 00:03:03,192
+autre :
+
+112
+00:03:03,563 --> 00:03:04,914
+chaque pince et chaque paire de ciseaux
+
+113
+00:03:04,877 --> 00:03:05,274
+a un usage.
+
+114
+00:03:05,492 --> 00:03:06,888
+Les instruments sont comptés avant et après
+
+115
+00:03:06,847 --> 00:03:08,392
+l'intervention, ainsi que les compresses et les
+
+116
+00:03:08,348 --> 00:03:09,602
+aiguilles, pour ne rien oublier dans le
+
+117
+00:03:09,556 --> 00:03:09,884
+patient.
+
+118
+00:03:10,275 --> 00:03:12,511
+Et ils sont toujours manipulés de manière
+
+119
+00:03:12,483 --> 00:03:14,297
+à éviter les piqûres et coupures :
+
+120
+00:03:14,550 --> 00:03:15,948
+on les passe, la partie tranchante dirigée
+
+121
+00:03:15,911 --> 00:03:16,444
+loin de la main.
+
+122
+00:03:17,251 --> 00:03:19,666
+Enfin, après usage, les instruments sont nettoyés,
+
+123
+00:03:19,641 --> 00:03:22,418
+puis stérilisés, selon les protocoles de l'établissement.
+
+124
+00:03:23,272 --> 00:03:25,510
+Retenez les six familles :
+
+125
+00:03:25,565 --> 00:03:27,009
+couper, saisir, clamper, écarter,
+
+126
+00:03:26,978 --> 00:03:27,762
+suturer, aspirer.
+
+127
+00:03:28,311 --> 00:03:30,094
+Le nom des instruments varie d'un pays
+
+128
+00:03:30,055 --> 00:03:31,789
+à l'autre, mais leur logique reste la
+
+129
+00:03:31,744 --> 00:03:32,053
+même.
+
+130
+00:03:32,548 --> 00:03:34,910
+Cette vidéo est éducative et ne remplace
+
+131
+00:03:34,888 --> 00:03:37,126
+ni un enseignement pratique ni un avis
+
+132
+00:03:37,090 --> 00:03:37,662
+médical.
+

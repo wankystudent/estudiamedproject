@@ -15,10 +15,10 @@ x08: card('FAMILLE 3', 'Kocher', pr('Kocher', 'avec dents', '') + pr('Tient', 'p
 x09: card('PRÉHENSION', 'Allis et Babcock', pr('Allis', 'petites dents', 'tissu à retirer') + pr('Babcock', 'extrémités arrondies', 'intestin sans écraser')),
 x10: card('FAMILLE 4', 'Écarter', pr('Manuels', 'tenus par un aide', 'Farabeuf · Deaver') + pr('Autostatiques', 'tiennent seuls', 'Gosset · Beckmann')),
 x11: card('ATTENTION', 'Écarteur', pr('Protège', 'les tissus voisins', '') + pr('Risque', 'compression prolongée', '', RED), true),
-x12: card('FAMILLE 5', 'Suturer', pr('Porte-aiguille', 'Mayo-Hegar', 'crémaillère') + pr('Résorbable', 'éliminé par le corps', '') + pr('Non résorbable', 'reste ou retiré', '')),
+x12: card('FAMILLE 5', 'Suturer', pr('Pince', 'porte-aiguille', 'Mayo-Hegar') + pr('Fil', 'résorbable', 'absorbé par le corps') + pr('Fil', 'non résorbable', 'reste ou retiré')),
 x13: card('FAMILLE 6', 'Aspirer', pr('Yankauer', 'évacue sang et liquides', '') + pr('But', 'garder le champ visible', '')),
 x14: card('LES PIÈGES', 'À retenir', pr('Non', 'instruments interchangeables', '', RED) + pr('Compter', 'avant et après', 'compresses · aiguilles') + pr('Passer', 'partie tranchante loin de la main', '', OR), true),
 x15: card('À RETENIR', 'Six familles', pr('Couper', 'Saisir', 'Clamper') + pr('Écarter', 'Suturer', 'Aspirer', RED)),
-x16: outroScene(`Pratique chirurgicale courante (lames, usages des instruments)<br>À valider par relecture médicale<br>Vidéos : Pixabay`),
+x16: outroScene(`Pratique chirurgicale courante (lames, usages des instruments)<br>À valider par relecture médicale`),
 };
 await render(process.argv[2], scenes);

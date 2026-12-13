@@ -343,3 +343,9 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 - `montage/el_post.py` : alignement des sous-titres par programmation dynamique (silences ordonnés) — 0 durée négative vérifiée.
 - Facebook seul (> 3 min) : post 100182506, 14/12/2026 12:00Z (08:00 AST), média 316153, vignette 316154.
 - En attente : audio local de VID-054 et VID-055 ; validation de VID-053 v2 avant le créneau du 13/12 21:30Z.
+
+## VID-054 et VID-055 (programmées, voix clonée locale)
+- VID-055 Kolff / rein artificiel : 207 s, FB post 100183256, 14/12 21:30Z (17:30 AST). VID-054 Instruments chirurgicaux : 217 s, FB post 100183269, 15/12 12:00Z (08:00 AST).
+- Audio fourni en un seul fichier par vidéo ; scripts fusionnés dans episodes/epNN/p1.txt (originaux dans script_parts/). Soutitres alignés (0 durée négative).
+- Crédit « Vidéos : Pixabay » retiré des écrans de fin (aucun B-roll utilisé). Carte « Suturer » reformulée (chevauchement).
+- Prochain créneau libre : 15/12 21:30Z.

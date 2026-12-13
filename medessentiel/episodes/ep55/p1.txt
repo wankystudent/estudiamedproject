@@ -3,3 +3,19 @@ Une machine bricolée avec des boyaux de saucisse, des boîtes de conserve et de
 Nous sommes aux Pays-Bas, occupés par l'Allemagne. Un jeune médecin néerlandais, Willem Kolff, travaille à l'hôpital de Kampen. Il est confronté à un problème sans solution : l'insuffisance rénale aiguë. Quand les reins s'arrêtent, les déchets du métabolisme, comme l'urée, s'accumulent dans le sang. À cette époque, on ne pouvait rien faire. Les patients mouraient.
 
 L'idée de Kolff est simple : si les reins ne peuvent plus filtrer le sang, pourquoi ne pas le filtrer à l'extérieur du corps ? C'est le principe de la dialyse : le sang circule au contact d'une membrane très fine, de l'autre côté de laquelle se trouve un liquide appelé dialysat. Les petites molécules comme l'urée traversent la membrane et sont éliminées, tandis que les cellules du sang et les grosses protéines restent dans le circuit.
+Mais il fallait une membrane adaptée. Kolff utilise du cellophane, celui des boyaux artificiels pour saucisses : fin, souple, perméable aux petites molécules. Avec l'aide d'un ingénieur, Hendrik Berk, il construit un appareil : un grand tambour rotatif autour duquel est enroulé un long tube de cellophane. Le tambour tourne dans un bac rempli de liquide de dialyse. Le sang du patient passe dans le tube et se débarrasse de ses toxines avant de retourner dans le corps.
+
+Les matériaux sont ceux de la guerre : des boîtes de conserve, des pièces récupérées, un équipement de fortune. Les sources historiques s'accordent sur cette idée d'un appareil improvisé avec les moyens du bord, dans un pays occupé.
+
+En 1943, Kolff commence à traiter des patients. Et les résultats sont terribles. Les premiers patients, très graves, ne survivent pas. Selon la version la plus souvent rapportée, quinze patients sont morts avant que le seizième ne survive. Les sources ne s'accordent pas sur tous les détails : le nombre exact de patients, leur état, ou le numéro du premier succès varient d'un récit à l'autre.
+
+Pourquoi tant d'échecs ? Parce que la dialyse seule ne suffisait pas. Il fallait empêcher le sang de coaguler, trouver un accès pour y accéder à répétition, et traiter des patients souvent arrivés à un stade trop avancé. La technique n'était qu'au début de son histoire.
+En 1945, tout change. Une patiente, une femme d'environ soixante-sept ans, atteinte d'une insuffisance rénale aiguë provoquée par une infection grave, est traitée avec l'appareil de Kolff. Après onze heures de dialyse, elle récupère, et ses reins retrouvent leur fonction. C'est généralement considéré comme le premier succès de la dialyse chez l'humain, dans l'insuffisance rénale aiguë.
+
+Cette histoire nous rappelle trois choses. D'abord, qu'une innovation médicale est rarement un moment de génie isolé : elle est faite de tentatives, d'échecs et d'ajustements. Ensuite, qu'une avancée peut naître du manque de moyens, quand on invente avec ce qu'on a. Enfin, que derrière chaque progrès, il y a des patients dont l'histoire est souvent douloureuse.
+
+Après la guerre, Kolff partage son expérience et ses plans avec d'autres équipes dans le monde. D'autres chercheurs perfectionneront la technique, et la dialyse deviendra, au fil des décennies, un traitement de routine. Kolff continuera aussi à travailler sur d'autres organes artificiels, comme le cœur, aux États-Unis.
+
+Aujourd'hui, des millions de personnes dans le monde sont traitées par hémodialyse. Chaque séance descend d'un tambour de bois et de boyaux de saucisse, et d'un médecin qui a continué malgré les échecs.
+
+Cette vidéo est éducative et ne remplace pas un avis médical. Si vous êtes concerné par une maladie rénale, parlez-en à votre médecin ou à votre néphrologue.

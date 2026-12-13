@@ -14,6 +14,6 @@ x07: card('POURQUOI ?', 'Les limites', pr('Coagulation', 'à empêcher', '') + p
 x08: card('1945', 'Le premier succès', pr('Patiente', 'environ 67 ans', '') + pr('Cause', 'insuffisance rénale aiguë', 'infection grave') + pr('Dialyse', '11 heures', '') + pr('Résultat', 'reins récupérés', '', GREEN)),
 x09: card('LEÇONS', 'Trois idées', pr('1', 'tentatives et échecs', '') + pr('2', 'inventer avec peu', '') + pr('3', 'des patients derrière', '', RED)),
 x10: card('APRÈS', 'La suite', pr('Partage', 'avec d\'autres équipes', '') + pr('Technique', 'perfectionnée', '') + pr('Aujourd\'hui', 'millions de patients', '')),
-x11: outroScene(`Sources : PMC11466315 ; Rijksmuseum Boerhaave ; Lasker Foundation 2002<br>Récit historique à valider par relecture<br>Vidéos : Pixabay`),
+x11: outroScene(`Sources : PMC11466315 ; Rijksmuseum Boerhaave ; Lasker Foundation 2002<br>Récit historique à valider par relecture`),
 };
 await render(process.argv[2], scenes);
