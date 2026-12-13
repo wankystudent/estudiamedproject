@@ -337,3 +337,9 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 - L'utilisateur a bâti un système de clonage vocal local sur son PC (non accessible depuis cette session cloud). Préparés ici : scènes (montage/ep54–56/scenes_epNN.mjs), marqueurs de phrases (montage/ep54–56/ph.txt), miniatures, entrées du registre.
 - Reprise : l'utilisateur envoie, par partie, les MP3/WAV (p1, p2, p3 par script). Commande : `python3 montage/new_ep.py NN '{"urls":["file:///…/p1.mp3","file:///…/p2.mp3","file:///…/p3.mp3"],"ph":"<contenu de montage/epNN/ph.txt>"}' '<spec 3D>'` (curl lit file://), puis rendu, programmation Facebook (> 3 min), registre.
 - Licence : OpenVoice V2 MIT (usage commercial OK) ; licence de MeloTTS à vérifier avant publication.
+
+## VID-056 — Les codes d'urgence à l'hôpital (programmée)
+- Narration : voix clonée locale fournie par l'utilisateur (fichier unique, 197 s). Aucun plan de coupe Pixabay (crédit retiré de la description).
+- `montage/el_post.py` : alignement des sous-titres par programmation dynamique (silences ordonnés) — 0 durée négative vérifiée.
+- Facebook seul (> 3 min) : post 100182506, 14/12/2026 12:00Z (08:00 AST), média 316153, vignette 316154.
+- En attente : audio local de VID-054 et VID-055 ; validation de VID-053 v2 avant le créneau du 13/12 21:30Z.
