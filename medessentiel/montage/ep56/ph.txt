@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=Pourquoi_des_codes x04=Mais_attention x05=Commençons_par_les_urgences x06=Deuxième_groupe x07=Troisième_groupe x08=Le_code_gris x09=Dernier_groupe x10=Alors,_en_tant x11=Pour_les_étudiants x12=Retenons_quatre x13=Cette_vidéo_est

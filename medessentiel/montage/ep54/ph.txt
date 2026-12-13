@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=Pour_s'y_retrouver x04=Première_famille x05=Viennent_ensuite x06=Deuxième_famille x07=Troisième_famille x08=La_pince_de_Kocher x09=D'autres_pinces x10=Quatrième_famille x11=Un_bon_écarteur x12=Cinquième_famille x13=Sixième_famille x14=Retenons_les_pièges x15=Retenez_les_six x16=Cette_vidéo_est

@@ -332,3 +332,8 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 ## 2026-12-12 — VID-056 Codes d'urgence hospitaliers (script prêt, narration bloquée)
 - Idée soumise par l'utilisateur (affiche d'hôpital canadien) ; script episodes/ep56/p1–p3.txt ; fiche idees/codes_urgence_hopital.md (B/NL, D4). Insistance sur la variabilité locale des codes.
 - Scripts en attente de narration : VID-054 (instruments), VID-055 (Kolff), VID-056 (codes d'urgence), VID-051 (col de l'utérus, à rallonger) — total ≈ 14 500 caractères ; quota restant ≈ 1 365.
+
+## 2026-12-13 — VID-054/055/056 : préparation sans voix (en attente des narrations de la voix clonée locale)
+- L'utilisateur a bâti un système de clonage vocal local sur son PC (non accessible depuis cette session cloud). Préparés ici : scènes (montage/ep54–56/scenes_epNN.mjs), marqueurs de phrases (montage/ep54–56/ph.txt), miniatures, entrées du registre.
+- Reprise : l'utilisateur envoie, par partie, les MP3/WAV (p1, p2, p3 par script). Commande : `python3 montage/new_ep.py NN '{"urls":["file:///…/p1.mp3","file:///…/p2.mp3","file:///…/p3.mp3"],"ph":"<contenu de montage/epNN/ph.txt>"}' '<spec 3D>'` (curl lit file://), puis rendu, programmation Facebook (> 3 min), registre.
+- Licence : OpenVoice V2 MIT (usage commercial OK) ; licence de MeloTTS à vérifier avant publication.
