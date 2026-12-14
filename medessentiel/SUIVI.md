@@ -349,3 +349,8 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 - Audio fourni en un seul fichier par vidéo ; scripts fusionnés dans episodes/epNN/p1.txt (originaux dans script_parts/). Soutitres alignés (0 durée négative).
 - Crédit « Vidéos : Pixabay » retiré des écrans de fin (aucun B-roll utilisé). Carte « Suturer » reformulée (chevauchement).
 - Prochain créneau libre : 15/12 21:30Z.
+
+## 2026-12-14 — VID-057 Virus ou bactérie (script prêt)
+- Sujet repris d'une capture d'écran d'une vidéo tierce (« Virus VS Bactérie ») ; uniquement le thème, contenu entièrement original. Voisin de VID-030 (antibiotiques), angle différent.
+- Script episodes/ep57/p1.txt (≈4 000 car., ≈3:25) ; scènes montage/ep57/ ; miniature créée ; niveau B, exemples de pathogènes D4 à valider.
+- En attente : audio local (voix clonée). Commande : `python3 montage/new_ep.py 57 '{"urls":["file://…"],"ph":"<ph.txt>"}' '[]'`.

@@ -1263,5 +1263,28 @@
   "statut_miniature": "Créée",
   "statut_fb": "Programmée (Omnisocials academy 100182506, média 316153, vignette 316154)",
   "statut_yt": "Non programmée (> 3 min)"
+ },
+ {
+  "vid": "VID-057",
+  "ep": 57,
+  "titre": "Virus ou bactérie : quelle différence ?",
+  "specialite": "Infectiologie",
+  "categorie_yt": "Éducation",
+  "duree_s": 0,
+  "icone": "syringe",
+  "miniature": "VIRUS|ou bactérie ?",
+  "accroche": "Rhume, angine, grippe : virus ou bactérie ? La différence change le traitement.",
+  "description": "Différences de structure, de multiplication et de traitement ; antibiotiques inutiles contre les virus ; résistance. Éducatif ; à valider.",
+  "hashtags": "#Virus #Bactéries #Antibiotiques #Médecine #MedEssentiel",
+  "plateformes": "FB",
+  "statut_production": "Script prêt — narration en attente (voix clonée locale)",
+  "vitesse": 1.0,
+  "date": "",
+  "heure_AST": "",
+  "scheduled_at_utc": "",
+  "lien": "",
+  "statut_miniature": "À créer",
+  "statut_fb": "Non programmée",
+  "statut_yt": "Non programmée"
  }
 ]

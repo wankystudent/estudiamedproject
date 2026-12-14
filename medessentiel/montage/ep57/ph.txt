@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=Commençons_par_les_bactéries x04=Passons_aux_virus x05=Pour_s'y_retrouver x06=Les_antibiotiques_agissent x07=Pourquoi_cette_distinction x08=Alors,_comment_savoir x09=Ajoutons_que_les_vaccins x10=Retenons_quatre x11=Cette_vidéo_est

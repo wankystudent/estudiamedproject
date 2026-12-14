@@ -1,0 +1,19 @@
+Rhume, angine, grippe, infection urinaire : à chaque fois, la même question. Est-ce un virus ou une bactérie ? Bienvenue sur MedEssentiel : la médecine, clairement expliquée. Aujourd'hui : virus ou bactérie, quelle différence, et pourquoi cela change le traitement.
+
+Commençons par les bactéries. Une bactérie est un être vivant composé d'une seule cellule, visible au microscope optique. Elle possède tout ce qu'il faut pour vivre et se multiplier seule : elle se divise en deux, encore et encore, tant qu'elle trouve de quoi se nourrir. Attention : la grande majorité des bactéries ne rendent pas malade. Beaucoup vivent sur notre peau et dans notre intestin, c'est le microbiote, et elles nous sont utiles. Quelques-unes seulement sont pathogènes : le pneumocoque, qui peut causer une pneumonie, certains colibacilles, responsables d'infections urinaires, le staphylocoque doré, ou encore le bacille de la tuberculose.
+
+Passons aux virus. Un virus est beaucoup plus petit qu'une bactérie : il faut un microscope électronique pour le voir. Surtout, ce n'est pas une cellule. C'est un petit paquet de matériel génétique, ADN ou ARN, entouré d'une coque de protéines, parfois d'une enveloppe. Un virus ne peut pas se multiplier seul. Il doit entrer dans une cellule de l'organisme et utiliser sa machinerie pour fabriquer de nouveaux virus. Parmi les maladies virales : le rhume, la grippe, la rougeole, la varicelle, l'hépatite B, la dengue, le VIH ou la COVID-19.
+
+Pour s'y retrouver, retenons trois différences. Première différence : la taille et la structure. La bactérie est une cellule autonome, le virus est une particule beaucoup plus petite, sans cellule. Deuxième différence : la multiplication. La bactérie se divise seule, le virus a besoin d'une cellule hôte. Troisième différence, et la plus importante en pratique : le traitement.
+
+Les antibiotiques agissent sur les bactéries, par exemple en empêchant la fabrication de leur paroi ou de leurs protéines. Ils n'ont aucun effet sur les virus. Contre un rhume ou une grippe, un antibiotique ne guérit pas plus vite, il peut seulement provoquer des effets indésirables. Pour certains virus, il existe des antiviraux, mais ils sont spécifiques : un traitement contre le VIH ou l'herpès ne sert pas contre la grippe. Pour beaucoup d'infections virales, on traite surtout les symptômes, en laissant le système immunitaire faire son travail.
+
+Pourquoi cette distinction est-elle si importante ? Parce que l'usage inutile des antibiotiques favorise la résistance bactérienne. Les bactéries qui survivent à un antibiotique se multiplient, et il devient plus difficile de soigner les infections graves. L'Organisation mondiale de la santé considère la résistance aux antibiotiques comme une menace majeure pour la santé publique.
+
+Alors, comment savoir ? Les symptômes ne suffisent pas toujours. Une pneumonie, une diarrhée, une méningite peuvent être virales ou bactériennes. Le médecin s'appuie sur l'examen clinique, et parfois sur des examens : un test rapide, une prise de sang, un prélèvement analysé au laboratoire, une culture avec antibiogramme, ou un test par PCR. Une infection virale peut aussi se compliquer d'une surinfection bactérienne : c'est le médecin qui juge si un antibiotique devient nécessaire.
+
+Ajoutons que les vaccins protègent contre les deux familles. Contre des virus, comme la rougeole ou la grippe, et contre des bactéries, comme le tétanos ou le pneumocoque. Et n'oublions pas que d'autres microbes existent : des champignons et des parasites, comme celui du paludisme.
+
+Retenons quatre idées. La bactérie est une cellule vivante qui se multiplie seule, et la plupart sont inoffensives. Le virus est une particule qui a besoin d'une cellule pour se multiplier. Les antibiotiques ne marchent que sur les bactéries. Et on ne prend jamais d'antibiotique sans avis médical.
+
+Cette vidéo est éducative : elle ne remplace pas une consultation ni un avis médical.
