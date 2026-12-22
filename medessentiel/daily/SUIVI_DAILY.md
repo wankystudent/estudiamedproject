@@ -11,3 +11,4 @@
 
 Semaine 1 = semaine de lancement (ordre adapté). Calendrier hebdomadaire standard à partir du 30/12.
 Visuels : `daily/render.mjs` + `daily/semaine-01.json` → `daily/img/`. À valider (D4) : insuffisance cardiaque (traitement), cas nourrisson (seuils d'âge), quarantaine (origine historique).
+| 22/12 (hors calendrier, publiée) | Fiche : score de Glasgow | 6b2aa7ff9cdb4c939d747428 — https://www.facebook.com/1401371136389120_122121369405536347 |
