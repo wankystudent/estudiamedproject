@@ -367,3 +367,9 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 - VID-057 Virus ou bactérie : 207 s, FB post 100200870, 22/12 21:30Z (17:30 AST). VID-058 Tuberculose : 223 s, FB post 100200892, 23/12 12:00Z (08:00 AST). 0 durée négative de sous-titres ; aucun B-roll (pas de crédit Pixabay).
 - Correctif : apostrophe du marqueur de phrase PH[57] échappée dans build_hf_all.sh ; DUR[57], DUR[58] ajoutées.
 - Prochain créneau libre : 23/12 21:30Z. En attente d'audio : VID-051, 059, 060, 061, 062.
+
+## 2026-12-22 — Bascule OmniSocials → Zernio
+- Plan gratuit OmniSocials épuisé (l'utilisateur signale que les publications ne partent plus). Zernio (MCP) : Facebook Medessentiel + YouTube medessentiel, comptes « healthy », aucun post à l'origine.
+- Méthode Zernio : `posts_create(is_draft=true, media_urls=<URL publique>)` puis `call_tool posts_update_post` avec `is_draft:false`, `scheduled_for` (UTC), `media_items[{type:video,url,thumbnail}]`. Les médias déjà hébergés sur cdn.omnisocials.com servent d'URL publiques.
+- VID-057 (Zernio 6b2a899321761d38ded4e54b, 22/12 21:30Z) et VID-058 (6b2a899e2e82639ceddb6225, 23/12 12:00Z) reprogrammées. Doublons OmniSocials 100200870/100200892 encore « Scheduled » : à retirer avec accord de l'utilisateur.
+- À tester : YouTube long (> 3 min) via Zernio ; futurs médias : héberger via media_generate_upload_link / media_get_media_presigned_url (fichiers locaux).

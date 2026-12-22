@@ -1284,7 +1284,7 @@
   "scheduled_at_utc": "2026-12-22T21:30:00Z",
   "lien": "",
   "statut_miniature": "Créée",
-  "statut_fb": "Programmée (Omnisocials academy 100200870, média 338823, vignette 338824)",
+  "statut_fb": "Programmée via Zernio (post 6b2a899321761d38ded4e54b, 22/12 21:30Z) ; doublon OmniSocials 100200870 à retirer",
   "statut_yt": "Non programmée (> 3 min)"
  },
  {
@@ -1307,7 +1307,7 @@
   "scheduled_at_utc": "2026-12-23T12:00:00Z",
   "lien": "",
   "statut_miniature": "Créée",
-  "statut_fb": "Programmée (Omnisocials academy 100200892, média 338842, vignette 338843)",
+  "statut_fb": "Programmée via Zernio (post 6b2a899e2e82639ceddb6225, 23/12 12:00Z) ; doublon OmniSocials 100200892 à retirer",
   "statut_yt": "Non programmée (> 3 min)"
  }
 ]
