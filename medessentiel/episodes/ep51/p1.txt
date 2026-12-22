@@ -2,4 +2,24 @@ Un cancer presque entièrement évitable, et pourtant il tue encore des centaine
 
 Selon une revue publiée dans The Lancet en 2019, plus de cinq cent mille femmes reçoivent ce diagnostic chaque année dans le monde, et la maladie cause plus de trois cent mille décès. Dans la plupart des cas, elle est due à des sous-types à haut risque du papillomavirus humain, le virus HPV. Une analyse mondiale publiée en 2024 a retenu dix-sept génotypes d'HPV comme causaux, dont le génotype 16 est le plus fortement associé.
 
-La maladie est largement évitable. Pourtant, environ quatre-vingt-dix pour cent des cas surviennent dans des pays à revenu faible ou intermédiaire, qui manquent de dépistage organisé et de programmes de vaccination contre le HPV.
+Mais comment un virus provoque-t-il un cancer ? Le HPV se transmet surtout par contact sexuel, et c'est une infection très fréquente : la plupart des personnes sexuellement actives la rencontrent au moins une fois dans leur vie. Dans la majorité des cas, le système immunitaire élimine le virus sans qu'on s'en aperçoive. Mais lorsque l'infection par un type à haut risque persiste pendant des années, elle peut provoquer des anomalies des cellules du col, appelées lésions précancéreuses. Sans dépistage ni traitement, certaines de ces lésions peuvent évoluer vers un cancer. Cette évolution est lente, souvent sur de nombreuses années, ce qui laisse justement le temps d'agir.
+
+Certains facteurs augmentent le risque que l'infection persiste : une immunité affaiblie, par exemple en cas d'infection par le VIH, et le tabagisme. Mais le facteur déterminant reste l'absence de vaccination et de dépistage.
+
+La maladie est donc largement évitable. Pourtant, environ quatre-vingt-dix pour cent des cas surviennent dans des pays à revenu faible ou intermédiaire, qui manquent de dépistage organisé et de programmes de vaccination contre le HPV.
+
+Comment la prévenir ? Deux moyens. D'abord la vaccination contre le HPV, qui protège contre l'infection par les virus en cause. Elle est recommandée avant le début de la vie sexuelle, en général chez les filles autour de neuf à quatorze ans, et dans de nombreux pays aussi chez les garçons ; le nombre de doses et les âges de rattrapage varient selon les recommandations nationales, et un professionnel de santé peut vous renseigner. Ensuite le dépistage, qui repère les anomalies du col avant qu'elles ne deviennent un cancer. Il repose soit sur la recherche du virus HPV, soit sur le frottis, un prélèvement de cellules du col examiné au laboratoire. Le rythme du dépistage dépend des recommandations de chaque pays. Dans les pays à revenu élevé, depuis l'introduction des programmes de dépistage organisés, l'incidence et la mortalité ont plus que diminué de moitié en trente ans.
+
+Que se passe-t-il si le dépistage est anormal ? Cela ne veut pas dire cancer. Le médecin peut proposer un examen du col au colposcope, avec parfois une biopsie. Si une lésion précancéreuse est confirmée, elle peut être traitée, par exemple en détruisant ou en retirant la zone anormale du col, avant qu'un cancer ne se développe.
+
+Quels sont les signes d'un cancer déjà installé ? Au début, souvent aucun, d'où l'importance du dépistage. Plus tard, des saignements vaginaux anormaux, par exemple après un rapport sexuel ou entre les règles, des pertes inhabituelles, ou des douleurs du bas-ventre. Ces signes ne sont pas spécifiques du cancer, mais ils justifient toujours une consultation.
+
+Et si le diagnostic est posé ? Le traitement dépend de l'étendue de la maladie et des ressources disponibles. Il peut comprendre une hystérectomie radicale, une radiochimiothérapie, ou les deux. Chez les femmes ayant une maladie de faible risque et à un stade précoce, des chirurgies conservatrices, qui préservent la fertilité, sont devenues le traitement de référence.
+
+Pour les formes avancées ou récidivantes, le pronostic reste réservé, mais des traitements nouveaux, dont l'immunothérapie, donnent des résultats prometteurs.
+
+L'Organisation mondiale de la santé a d'ailleurs lancé une stratégie pour éliminer le cancer du col de l'utérus comme problème de santé publique : vacciner la grande majorité des filles, dépister les femmes à deux reprises dans leur vie, et traiter celles qui en ont besoin. C'est un objectif ambitieux, mais réaliste, parce que nous disposons déjà des outils.
+
+Retenez : un virus, le HPV ; deux armes, la vaccination et le dépistage ; un frottis ou un test anormal n'est pas un cancer, mais il faut le suivre ; consultez en cas de saignements anormaux ; un diagnostic précoce change tout. Quelle question avez-vous ? Posez-la en commentaire.
+
+Cette vidéo est éducative : elle ne remplace pas une consultation ni un avis médical. Abonnez-vous, et à bientôt sur MedEssentiel.

@@ -354,3 +354,7 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 - Sujet repris d'une capture d'écran d'une vidéo tierce (« Virus VS Bactérie ») ; uniquement le thème, contenu entièrement original. Voisin de VID-030 (antibiotiques), angle différent.
 - Script episodes/ep57/p1.txt (≈4 000 car., ≈3:25) ; scènes montage/ep57/ ; miniature créée ; niveau B, exemples de pathogènes D4 à valider.
 - En attente : audio local (voix clonée). Commande : `python3 montage/new_ep.py 57 '{"urls":["file://…"],"ph":"<ph.txt>"}' '[]'`.
+
+## 2026-12-22 — Scripts en attente de narration
+- VID-057 (virus ou bactérie) : prêt. VID-051 (cancer du col) : script étendu à ≈4 200 car. (≈3:30) ; ajouts D4 à valider (transmission/persistance du HPV, âges de vaccination 9–14 ans, colposcopie/traitement des lésions, stratégie OMS) — formulations prudentes, sans chiffres nouveaux.
+- Toutes les publications programmées jusqu'au 15/12 sont passées en « Published » (VID-053 à 056 : Facebook).
