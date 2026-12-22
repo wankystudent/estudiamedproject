@@ -358,3 +358,7 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 ## 2026-12-22 — Scripts en attente de narration
 - VID-057 (virus ou bactérie) : prêt. VID-051 (cancer du col) : script étendu à ≈4 200 car. (≈3:30) ; ajouts D4 à valider (transmission/persistance du HPV, âges de vaccination 9–14 ans, colposcopie/traitement des lésions, stratégie OMS) — formulations prudentes, sans chiffres nouveaux.
 - Toutes les publications programmées jusqu'au 15/12 sont passées en « Published » (VID-053 à 056 : Facebook).
+
+## 2026-12-22 — 5 nouveaux scripts (VID-058 à 062)
+- Tuberculose (58), Choléra (59), Contraception (60), Hépatite B (61), Infections urinaires (62). Sujets absents du registre ; contenu qualitatif sans statistiques chiffrées. Niveau B/NL, usages courants (durées de traitement, schémas vaccinaux, conduites pratiques) = D4 à valider par relecture médicale.
+- Scripts dans episodes/ep58–62/p1.txt ; scènes, miniatures et registre à créer à réception de l'audio.
