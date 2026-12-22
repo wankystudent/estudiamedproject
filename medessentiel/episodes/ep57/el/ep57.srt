@@ -1,0 +1,476 @@
+1
+00:00:00,000 --> 00:00:01,278
+Rhume, angine, grippe, infection urinaire :
+
+2
+00:00:01,416 --> 00:00:01,834
+à chaque fois, la même question.
+
+3
+00:00:02,078 --> 00:00:04,276
+Est-ce un virus ou une bactérie ?
+
+4
+00:00:04,487 --> 00:00:05,817
+Bienvenue sur MedEssentiel :
+
+5
+00:00:06,325 --> 00:00:09,127
+la médecine, clairement expliquée.
+
+6
+00:00:09,536 --> 00:00:12,159
+Aujourd'hui :
+
+7
+00:00:12,381 --> 00:00:13,074
+virus ou bactérie, quelle différence,
+
+8
+00:00:13,035 --> 00:00:13,728
+et pourquoi cela change le traitement.
+
+9
+00:00:14,509 --> 00:00:15,715
+Commençons par les bactéries.
+
+10
+00:00:16,019 --> 00:00:17,937
+Une bactérie est un être vivant composé
+
+11
+00:00:17,907 --> 00:00:20,508
+d'une seule cellule, visible au microscope optique.
+
+12
+00:00:20,887 --> 00:00:23,542
+Elle possède tout ce qu'il faut pour
+
+13
+00:00:23,509 --> 00:00:25,740
+vivre et se multiplier seule :
+
+14
+00:00:25,958 --> 00:00:26,374
+elle se divise en deux,
+
+15
+00:00:26,329 --> 00:00:27,040
+encore et encore, tant qu'elle trouve de
+
+16
+00:00:26,992 --> 00:00:27,307
+quoi se nourrir.
+
+17
+00:00:27,738 --> 00:00:29,822
+Attention :
+
+18
+00:00:29,993 --> 00:00:30,796
+la grande majorité des bactéries ne rendent
+
+19
+00:00:30,753 --> 00:00:31,001
+pas malade.
+
+20
+00:00:31,316 --> 00:00:33,107
+Beaucoup vivent sur notre peau et dans
+
+21
+00:00:33,068 --> 00:00:34,840
+notre intestin, c'est le microbiote,
+
+22
+00:00:34,820 --> 00:00:36,056
+et elles nous sont utiles.
+
+23
+00:00:36,428 --> 00:00:39,147
+Quelques-unes seulement sont pathogènes :
+
+24
+00:00:39,367 --> 00:00:41,793
+le pneumocoque, qui peut causer une pneumonie,
+
+25
+00:00:41,773 --> 00:00:45,102
+certains colibacilles, responsables d'infections urinaires,
+
+26
+00:00:45,082 --> 00:00:47,336
+le staphylocoque doré, ou encore le bacille
+
+27
+00:00:47,308 --> 00:00:48,284
+de la tuberculose.
+
+28
+00:00:48,448 --> 00:00:50,390
+Passons aux virus.
+
+29
+00:00:50,648 --> 00:00:52,214
+Un virus est beaucoup plus petit qu'une
+
+30
+00:00:52,178 --> 00:00:52,642
+bactérie :
+
+31
+00:00:53,098 --> 00:00:54,252
+il faut un microscope électronique pour le
+
+32
+00:00:54,206 --> 00:00:54,402
+voir.
+
+33
+00:00:54,766 --> 00:00:58,059
+Surtout, ce n'est pas une cellule.
+
+34
+00:00:58,282 --> 00:00:59,233
+C'est un petit paquet de matériel génétique,
+
+35
+00:00:59,195 --> 00:00:59,914
+ADN ou ARN, entouré d'une coque de
+
+36
+00:00:59,867 --> 00:01:00,673
+protéines, parfois d'une enveloppe.
+
+37
+00:01:01,214 --> 00:01:02,881
+Un virus ne peut pas se multiplier
+
+38
+00:01:02,861 --> 00:01:03,190
+seul.
+
+39
+00:01:03,548 --> 00:01:05,720
+Il doit entrer dans une cellule de
+
+40
+00:01:05,678 --> 00:01:09,194
+l'organisme et utiliser sa machinerie pour fabriquer
+
+41
+00:01:09,178 --> 00:01:10,422
+de nouveaux virus.
+
+42
+00:01:10,883 --> 00:01:12,009
+Parmi les maladies virales :
+
+43
+00:01:12,193 --> 00:01:13,127
+le rhume, la grippe,
+
+44
+00:01:13,096 --> 00:01:14,341
+la rougeole, la varicelle,
+
+45
+00:01:14,317 --> 00:01:15,464
+l'hépatite B, la dengue,
+
+46
+00:01:15,433 --> 00:01:16,415
+le VIH ou la COVID-19.
+
+47
+00:01:17,219 --> 00:01:19,353
+Pour s'y retrouver, retenons trois différences.
+
+48
+00:01:19,610 --> 00:01:20,586
+Première différence :
+
+49
+00:01:20,754 --> 00:01:22,080
+la taille et la structure.
+
+50
+00:01:22,397 --> 00:01:24,275
+La bactérie est une cellule autonome,
+
+51
+00:01:24,252 --> 00:01:26,261
+le virus est une particule beaucoup plus
+
+52
+00:01:26,222 --> 00:01:27,351
+petite, sans cellule.
+
+53
+00:01:27,664 --> 00:01:29,473
+Deuxième différence :
+
+54
+00:01:29,779 --> 00:01:31,450
+la multiplication.
+
+55
+00:01:31,682 --> 00:01:32,462
+La bactérie se divise seule,
+
+56
+00:01:32,422 --> 00:01:33,419
+le virus a besoin d'une cellule hôte.
+
+57
+00:01:33,562 --> 00:01:35,970
+Troisième différence, et la plus importante en
+
+58
+00:01:35,926 --> 00:01:36,505
+pratique :
+
+59
+00:01:37,322 --> 00:01:39,452
+le traitement.
+
+60
+00:01:39,782 --> 00:01:41,100
+Les antibiotiques agissent sur les bactéries,
+
+61
+00:01:41,067 --> 00:01:42,269
+par exemple en empêchant la fabrication de
+
+62
+00:01:42,222 --> 00:01:43,155
+leur paroi ou de leurs protéines.
+
+63
+00:01:43,645 --> 00:01:45,389
+Ils n'ont aucun effet sur les virus.
+
+64
+00:01:45,774 --> 00:01:47,210
+Contre un rhume ou une grippe,
+
+65
+00:01:47,179 --> 00:01:49,126
+un antibiotique ne guérit pas plus vite,
+
+66
+00:01:49,090 --> 00:01:51,689
+il peut seulement provoquer des effets indésirables.
+
+67
+00:01:52,107 --> 00:01:54,337
+Pour certains virus, il existe des antiviraux,
+
+68
+00:01:54,318 --> 00:01:55,636
+mais ils sont spécifiques :
+
+69
+00:01:56,174 --> 00:01:58,103
+un traitement contre le VIH ou l'herpès
+
+70
+00:01:58,076 --> 00:01:59,489
+ne sert pas contre la grippe.
+
+71
+00:01:59,882 --> 00:02:01,450
+Pour beaucoup d'infections virales,
+
+72
+00:02:01,419 --> 00:02:02,790
+on traite surtout les symptômes,
+
+73
+00:02:02,764 --> 00:02:04,632
+en laissant le système immunitaire faire son
+
+74
+00:02:04,589 --> 00:02:05,004
+travail.
+
+75
+00:02:05,839 --> 00:02:12,099
+Pourquoi cette distinction est-elle si importante ?
+
+76
+00:02:12,527 --> 00:02:14,403
+Parce que l'usage inutile des antibiotiques favorise
+
+77
+00:02:14,369 --> 00:02:15,356
+la résistance bactérienne.
+
+78
+00:02:15,697 --> 00:02:16,646
+Les bactéries qui survivent à un antibiotique
+
+79
+00:02:16,610 --> 00:02:17,539
+se multiplient, et il devient plus difficile
+
+80
+00:02:17,500 --> 00:02:18,221
+de soigner les infections graves.
+
+81
+00:02:18,553 --> 00:02:20,864
+L'Organisation mondiale de la santé considère la
+
+82
+00:02:20,819 --> 00:02:23,387
+résistance aux antibiotiques comme une menace majeure
+
+83
+00:02:23,356 --> 00:02:24,461
+pour la santé publique.
+
+84
+00:02:25,303 --> 00:02:28,331
+Alors, comment savoir ?
+
+85
+00:02:28,845 --> 00:02:29,720
+Les symptômes ne suffisent pas toujours.
+
+86
+00:02:29,883 --> 00:02:31,104
+Une pneumonie, une diarrhée,
+
+87
+00:02:31,076 --> 00:02:33,242
+une méningite peuvent être virales ou bactériennes.
+
+88
+00:02:33,597 --> 00:02:35,744
+Le médecin s'appuie sur l'examen clinique,
+
+89
+00:02:35,720 --> 00:02:37,087
+et parfois sur des examens :
+
+90
+00:02:37,308 --> 00:02:39,236
+un test rapide, une prise de sang,
+
+91
+00:02:39,203 --> 00:02:41,513
+un prélèvement analysé au laboratoire,
+
+92
+00:02:41,504 --> 00:02:43,401
+une culture avec antibiogramme,
+
+93
+00:02:43,399 --> 00:02:44,450
+ou un test par PCR.
+
+94
+00:02:44,787 --> 00:02:48,363
+Une infection virale peut aussi se compliquer
+
+95
+00:02:48,358 --> 00:02:51,059
+d'une surinfection bactérienne :
+
+96
+00:02:51,833 --> 00:02:53,067
+c'est le médecin qui juge si un
+
+97
+00:02:53,022 --> 00:02:54,473
+antibiotique devient nécessaire.
+
+98
+00:02:54,889 --> 00:02:56,509
+Ajoutons que les vaccins protègent contre les
+
+99
+00:02:56,465 --> 00:02:57,023
+deux familles.
+
+100
+00:02:57,290 --> 00:02:58,335
+Contre des virus, comme la rougeole ou
+
+101
+00:02:58,288 --> 00:02:59,258
+la grippe, et contre des bactéries,
+
+102
+00:02:59,223 --> 00:03:00,190
+comme le tétanos ou le pneumocoque.
+
+103
+00:03:00,570 --> 00:03:02,742
+Et n'oublions pas que d'autres microbes existent
+
+104
+00:03:02,712 --> 00:03:02,810
+:
+
+105
+00:03:02,972 --> 00:03:04,426
+des champignons et des parasites,
+
+106
+00:03:04,401 --> 00:03:05,510
+comme celui du paludisme.
+
+107
+00:03:06,283 --> 00:03:07,332
+Retenons quatre idées.
+
+108
+00:03:07,592 --> 00:03:09,479
+La bactérie est une cellule vivante qui
+
+109
+00:03:09,437 --> 00:03:11,265
+se multiplie seule, et la plupart sont
+
+110
+00:03:11,226 --> 00:03:11,967
+inoffensives.
+
+111
+00:03:12,516 --> 00:03:13,980
+Le virus est une particule qui a
+
+112
+00:03:13,933 --> 00:03:15,861
+besoin d'une cellule pour se multiplier.
+
+113
+00:03:16,246 --> 00:03:17,863
+Les antibiotiques ne marchent que sur les
+
+114
+00:03:17,820 --> 00:03:18,298
+bactéries.
+
+115
+00:03:18,658 --> 00:03:20,689
+Et on ne prend jamais d'antibiotique sans
+
+116
+00:03:20,650 --> 00:03:21,360
+avis médical.
+
+117
+00:03:22,192 --> 00:03:25,321
+Cette vidéo est éducative :
+
+118
+00:03:25,445 --> 00:03:26,671
+elle ne remplace pas une consultation ni
+
+119
+00:03:26,624 --> 00:03:27,146
+un avis médical.
+
