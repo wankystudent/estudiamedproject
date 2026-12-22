@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=La_tuberculose_est_une_maladie x04=Comment_se_transmet-elle x05=Il_faut_en_effet x06=Quels_sont_les_signes x07=Comment_fait-on x08=Et_le_traitement x09=Et_l'entourage x10=Peut-on_se_protéger x11=Retenons_quatre x12=Cette_vidéo_est

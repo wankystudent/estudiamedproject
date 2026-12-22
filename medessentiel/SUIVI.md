@@ -362,3 +362,8 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 ## 2026-12-22 — 5 nouveaux scripts (VID-058 à 062)
 - Tuberculose (58), Choléra (59), Contraception (60), Hépatite B (61), Infections urinaires (62). Sujets absents du registre ; contenu qualitatif sans statistiques chiffrées. Niveau B/NL, usages courants (durées de traitement, schémas vaccinaux, conduites pratiques) = D4 à valider par relecture médicale.
 - Scripts dans episodes/ep58–62/p1.txt ; scènes, miniatures et registre à créer à réception de l'audio.
+
+## 2026-12-22 — VID-057 et VID-058 (voix clonée locale)
+- VID-057 Virus ou bactérie : 207 s, FB post 100200870, 22/12 21:30Z (17:30 AST). VID-058 Tuberculose : 223 s, FB post 100200892, 23/12 12:00Z (08:00 AST). 0 durée négative de sous-titres ; aucun B-roll (pas de crédit Pixabay).
+- Correctif : apostrophe du marqueur de phrase PH[57] échappée dans build_hf_all.sh ; DUR[57], DUR[58] ajoutées.
+- Prochain créneau libre : 23/12 21:30Z. En attente d'audio : VID-051, 059, 060, 061, 062.
