@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=L'hépatite_B_est_une_infection x04=Comment_se_transmet-elle x05=Quels_sont_les_symptômes x06=Mais_chez_certaines_personnes x07=Comment_fait-on_le_diagnostic x08=Et_le_traitement x09=Comment_se_protéger x10=Retenons_quatre x11=Cette_vidéo_est

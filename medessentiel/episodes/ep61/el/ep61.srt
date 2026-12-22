@@ -1,0 +1,452 @@
+1
+00:00:00,000 --> 00:00:01,293
+Un virus qui peut rester silencieux pendant
+
+2
+00:00:01,255 --> 00:00:02,184
+des années, et abîmer le foie en
+
+3
+00:00:02,137 --> 00:00:02,445
+silence.
+
+4
+00:00:02,766 --> 00:00:04,362
+Bienvenue sur MedEssentiel :
+
+5
+00:00:04,600 --> 00:00:07,640
+la médecine, clairement expliquée.
+
+6
+00:00:08,171 --> 00:00:08,795
+Aujourd'hui :
+
+7
+00:00:08,943 --> 00:00:09,684
+l'hépatite B.
+
+8
+00:00:10,527 --> 00:00:12,359
+L'hépatite B est une infection du foie
+
+9
+00:00:12,320 --> 00:00:14,046
+causée par le virus de l'hépatite B,
+
+10
+00:00:14,002 --> 00:00:14,377
+le VHB.
+
+11
+00:00:14,521 --> 00:00:16,755
+Selon l'Organisation mondiale de la santé,
+
+12
+00:00:16,722 --> 00:00:18,947
+c'est un problème majeur de santé publique,
+
+13
+00:00:18,924 --> 00:00:20,979
+avec un grand nombre de personnes vivant
+
+14
+00:00:20,946 --> 00:00:23,180
+avec une infection chronique dans le monde,
+
+15
+00:00:23,148 --> 00:00:24,533
+dont beaucoup l'ignorent.
+
+16
+00:00:24,735 --> 00:00:25,561
+La bonne nouvelle :
+
+17
+00:00:25,765 --> 00:00:27,651
+il existe un vaccin sûr et efficace.
+
+18
+00:00:28,492 --> 00:00:29,620
+Comment se transmet-elle ?
+
+19
+00:00:29,900 --> 00:00:31,436
+Par le sang et par certains liquides
+
+20
+00:00:31,406 --> 00:00:32,029
+biologiques.
+
+21
+00:00:32,426 --> 00:00:34,841
+Les principales voies sont la transmission de
+
+22
+00:00:34,797 --> 00:00:35,792
+la mère à l'enfant,
+
+23
+00:00:35,769 --> 00:00:38,953
+pendant l'accouchement, les rapports sexuels non protégés,
+
+24
+00:00:38,930 --> 00:00:40,597
+le contact avec du sang infecté,
+
+25
+00:00:40,571 --> 00:00:42,542
+par exemple par le partage de matériel
+
+26
+00:00:42,517 --> 00:00:43,883
+d'injection ou de rasoir,
+
+27
+00:00:43,854 --> 00:00:46,001
+ou par du matériel médical mal stérilisé.
+
+28
+00:00:46,326 --> 00:00:47,421
+Le virus ne se transmet pas par
+
+29
+00:00:47,378 --> 00:00:48,668
+les repas partagés, les accolades,
+
+30
+00:00:48,639 --> 00:00:49,671
+la toux ou les éternuements.
+
+31
+00:00:49,883 --> 00:00:52,849
+Vivre avec une personne atteinte ne présente
+
+32
+00:00:52,830 --> 00:00:55,404
+pas de risque avec les gestes habituels
+
+33
+00:00:55,389 --> 00:00:56,865
+de la vie quotidienne.
+
+34
+00:00:57,723 --> 00:00:58,809
+Quels sont les symptômes ?
+
+35
+00:00:58,962 --> 00:01:00,475
+Beaucoup de personnes n'en ont aucun.
+
+36
+00:01:00,883 --> 00:01:03,173
+Quand ils existent, dans l'hépatite aiguë,
+
+37
+00:01:03,142 --> 00:01:04,694
+on peut observer une fatigue,
+
+38
+00:01:04,668 --> 00:01:06,464
+une perte d'appétit, des nausées,
+
+39
+00:01:06,438 --> 00:01:08,360
+des douleurs au côté droit du ventre,
+
+40
+00:01:08,331 --> 00:01:10,246
+des urines foncées, et une jaunisse,
+
+41
+00:01:10,224 --> 00:01:12,465
+c'est-à-dire un jaunissement de la peau et
+
+42
+00:01:12,421 --> 00:01:13,372
+du blanc des yeux.
+
+43
+00:01:13,706 --> 00:01:14,826
+Chez l'adulte en bonne santé,
+
+44
+00:01:14,789 --> 00:01:16,464
+la plupart des hépatites B aiguës guérissent
+
+45
+00:01:16,435 --> 00:01:18,284
+spontanément, et la personne devient immunisée.
+
+46
+00:01:18,526 --> 00:01:19,370
+Mais chez certaines personnes,
+
+47
+00:01:19,335 --> 00:01:20,209
+l'infection devient chronique.
+
+48
+00:01:21,054 --> 00:01:23,819
+Le risque est beaucoup plus élevé quand
+
+49
+00:01:23,790 --> 00:01:27,065
+l'infection survient chez le nouveau-né ou le
+
+50
+00:01:27,024 --> 00:01:28,040
+jeune enfant.
+
+51
+00:01:28,449 --> 00:01:30,273
+L'hépatite chronique peut évoluer lentement,
+
+52
+00:01:30,245 --> 00:01:31,577
+sur des années, vers une cirrhose,
+
+53
+00:01:31,547 --> 00:01:32,888
+c'est-à-dire une fibrose du foie,
+
+54
+00:01:32,849 --> 00:01:33,831
+ou vers un cancer du foie.
+
+55
+00:01:34,336 --> 00:01:35,245
+Voilà pourquoi une infection silencieuse mérite d'être
+
+56
+00:01:35,200 --> 00:01:35,586
+recherchée et suivie.
+
+57
+00:01:35,845 --> 00:01:39,393
+Comment fait-on le diagnostic ?
+
+58
+00:01:40,215 --> 00:01:41,566
+Par une prise de sang.
+
+59
+00:01:41,850 --> 00:01:43,798
+On recherche des marqueurs du virus,
+
+60
+00:01:43,767 --> 00:01:46,324
+comme l'antigène HBs, qui indique une infection
+
+61
+00:01:46,302 --> 00:01:48,593
+en cours, et les anticorps correspondants,
+
+62
+00:01:48,590 --> 00:01:51,076
+qui indiquent une guérison ou une vaccination.
+
+63
+00:01:51,491 --> 00:01:53,252
+Il est recommandé de se faire dépister,
+
+64
+00:01:53,225 --> 00:01:54,555
+surtout en cas d'exposition,
+
+65
+00:01:54,539 --> 00:01:56,560
+pendant la grossesse, ou quand on appartient
+
+66
+00:01:56,536 --> 00:01:57,461
+à un groupe à risque,
+
+67
+00:01:57,430 --> 00:01:59,088
+selon les recommandations locales.
+
+68
+00:01:59,883 --> 00:02:00,618
+Et le traitement ?
+
+69
+00:02:00,795 --> 00:02:02,966
+L'hépatite aiguë est surtout prise en charge
+
+70
+00:02:02,933 --> 00:02:04,465
+par le repos et la surveillance.
+
+71
+00:02:04,632 --> 00:02:07,213
+Pour l'hépatite chronique, il existe des médicaments
+
+72
+00:02:07,194 --> 00:02:09,680
+antiviraux qui freinent la multiplication du virus
+
+73
+00:02:09,644 --> 00:02:11,604
+et réduisent le risque de complications.
+
+74
+00:02:12,020 --> 00:02:14,235
+Ils contrôlent l'infection mais ne la guérissent
+
+75
+00:02:14,211 --> 00:02:16,131
+pas toujours complètement, et le suivi est
+
+76
+00:02:16,088 --> 00:02:16,950
+souvent prolongé.
+
+77
+00:02:17,377 --> 00:02:19,204
+La décision de traiter revient à un
+
+78
+00:02:19,160 --> 00:02:21,233
+spécialiste, selon l'état du foie et la
+
+79
+00:02:21,189 --> 00:02:22,016
+charge virale.
+
+80
+00:02:22,787 --> 00:02:23,702
+Comment se protéger ?
+
+81
+00:02:23,954 --> 00:02:24,789
+Par la vaccination.
+
+82
+00:02:25,051 --> 00:02:27,148
+Le vaccin contre l'hépatite B est recommandé
+
+83
+00:02:27,126 --> 00:02:28,950
+dans de nombreux pays dès la naissance,
+
+84
+00:02:28,927 --> 00:02:30,762
+avec une dose dans les premières heures
+
+85
+00:02:30,729 --> 00:02:32,182
+de vie, puis des doses de rappel
+
+86
+00:02:32,148 --> 00:02:33,151
+selon le calendrier.
+
+87
+00:02:33,550 --> 00:02:34,769
+Les adultes non vaccinés,
+
+88
+00:02:34,743 --> 00:02:37,156
+notamment les soignants et les personnes exposées,
+
+89
+00:02:37,130 --> 00:02:38,512
+peuvent aussi être vaccinés.
+
+90
+00:02:39,094 --> 00:02:40,888
+Pour les bébés nés d'une mère porteuse
+
+91
+00:02:40,860 --> 00:02:42,759
+du virus, une prise en charge spécifique
+
+92
+00:02:42,737 --> 00:02:44,702
+à la naissance réduit fortement le risque
+
+93
+00:02:44,669 --> 00:02:45,511
+de transmission.
+
+94
+00:02:45,927 --> 00:02:51,017
+Les autres mesures :
+
+95
+00:02:51,630 --> 00:02:52,732
+utiliser un préservatif, ne jamais partager de
+
+96
+00:02:52,685 --> 00:02:53,598
+seringues, rasoirs ou brosses à dents,
+
+97
+00:02:53,556 --> 00:02:54,473
+et s'assurer que le matériel médical ou
+
+98
+00:02:54,426 --> 00:02:55,019
+de tatouage est stérile.
+
+99
+00:02:55,829 --> 00:02:56,955
+Retenons quatre idées.
+
+100
+00:02:57,299 --> 00:02:58,798
+L'hépatite B est une infection virale du
+
+101
+00:02:58,752 --> 00:03:00,196
+foie, transmise par le sang et certains
+
+102
+00:03:00,163 --> 00:03:01,042
+liquides biologiques.
+
+103
+00:03:01,315 --> 00:03:02,644
+Elle est souvent silencieuse.
+
+104
+00:03:03,187 --> 00:03:06,012
+Elle peut devenir chronique et conduire à
+
+105
+00:03:05,966 --> 00:03:08,139
+la cirrhose et au cancer du foie.
+
+106
+00:03:08,510 --> 00:03:11,014
+Et le vaccin est le meilleur moyen
+
+107
+00:03:10,986 --> 00:03:12,182
+de prévention :
+
+108
+00:03:12,424 --> 00:03:12,992
+si vous ne savez pas si vous
+
+109
+00:03:12,946 --> 00:03:13,944
+êtes vaccinée, parlez-en à un professionnel de
+
+110
+00:03:13,897 --> 00:03:14,082
+santé.
+
+111
+00:03:14,903 --> 00:03:16,465
+Cette vidéo est éducative :
+
+112
+00:03:16,518 --> 00:03:18,667
+elle ne remplace pas une consultation ni
+
+113
+00:03:18,623 --> 00:03:19,515
+un avis médical.
+

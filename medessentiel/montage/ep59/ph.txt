@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=Le_choléra_est_une_infection x04=Que_se_passe-t-il x05=Beaucoup_de_personnes x06=Quels_signes_de_déshydratation x07=Quel_est_le_traitement x08=Comment_prévenir x09=Que_faire_en_cas x10=Retenons_quatre x11=Cette_vidéo_est

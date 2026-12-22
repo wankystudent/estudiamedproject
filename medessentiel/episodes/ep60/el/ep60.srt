@@ -1,0 +1,448 @@
+1
+00:00:00,000 --> 00:00:01,687
+Pilule, implant, stérilet, préservatif,
+
+2
+00:00:01,665 --> 00:00:03,562
+injection… Comment choisir sa contraception ?
+
+3
+00:00:03,701 --> 00:00:05,076
+Bienvenue sur MedEssentiel :
+
+4
+00:00:05,585 --> 00:00:07,741
+la médecine, clairement expliquée.
+
+5
+00:00:07,998 --> 00:00:08,865
+Aujourd'hui :
+
+6
+00:00:09,095 --> 00:00:09,672
+les grandes méthodes contraceptives.
+
+7
+00:00:09,847 --> 00:00:14,166
+Pourquoi la contraception est-elle importante ?
+
+8
+00:00:14,459 --> 00:00:16,207
+Parce qu'elle permet de choisir si et
+
+9
+00:00:16,162 --> 00:00:17,237
+quand avoir un enfant,
+
+10
+00:00:17,206 --> 00:00:19,110
+et qu'elle contribue à protéger la santé
+
+11
+00:00:19,074 --> 00:00:20,363
+des femmes et des familles.
+
+12
+00:00:20,728 --> 00:00:25,623
+Il n'existe pas de méthode idéale pour
+
+13
+00:00:25,604 --> 00:00:27,474
+tout le monde :
+
+14
+00:00:27,984 --> 00:00:28,733
+le bon choix dépend de l'état de
+
+15
+00:00:28,686 --> 00:00:29,432
+santé, de l'âge, du mode de vie,
+
+16
+00:00:29,387 --> 00:00:30,217
+des préférences, et du besoin de se
+
+17
+00:00:30,170 --> 00:00:31,630
+protéger ou non des infections sexuellement transmissibles.
+
+18
+00:00:31,982 --> 00:00:34,056
+Cette décision se prend avec un professionnel
+
+19
+00:00:34,040 --> 00:00:34,496
+de santé.
+
+20
+00:00:35,324 --> 00:00:38,721
+Un premier point à retenir :
+
+21
+00:00:38,849 --> 00:00:39,608
+l'efficacité réelle dépend de la méthode,
+
+22
+00:00:39,566 --> 00:00:40,223
+mais aussi de la façon de l'utiliser.
+
+23
+00:00:40,762 --> 00:00:43,533
+Certaines méthodes demandent d'y penser chaque jour
+
+24
+00:00:43,495 --> 00:00:44,575
+ou à chaque rapport :
+
+25
+00:00:44,746 --> 00:00:45,673
+la pilule, le préservatif.
+
+26
+00:00:46,035 --> 00:00:47,396
+Si on oublie, ou si on les
+
+27
+00:00:47,356 --> 00:00:49,495
+utilise mal, leur efficacité baisse.
+
+28
+00:00:49,716 --> 00:00:52,339
+D'autres, dites de longue durée d'action,
+
+29
+00:00:52,322 --> 00:00:54,655
+n'obligent pas à y penser au quotidien
+
+30
+00:00:54,637 --> 00:00:54,756
+:
+
+31
+00:00:54,969 --> 00:00:56,944
+l'implant, le stérilet, aussi appelé dispositif intra-utérin.
+
+32
+00:00:57,216 --> 00:00:58,780
+Elles sont parmi les plus efficaces.
+
+33
+00:00:59,599 --> 00:01:01,051
+Passons en revue les principales.
+
+34
+00:01:01,436 --> 00:01:03,079
+La pilule combinée contient deux hormones,
+
+35
+00:01:03,049 --> 00:01:04,249
+un œstrogène et un progestatif.
+
+36
+00:01:04,428 --> 00:01:05,319
+Elle empêche l'ovulation.
+
+37
+00:01:05,748 --> 00:01:09,052
+La pilule progestative ne contient qu'un progestatif,
+
+38
+00:01:09,044 --> 00:01:11,583
+et peut être proposée quand les œstrogènes
+
+39
+00:01:11,568 --> 00:01:12,765
+sont déconseillés.
+
+40
+00:01:13,187 --> 00:01:15,148
+L'implant est un petit bâtonnet placé sous
+
+41
+00:01:15,108 --> 00:01:16,775
+la peau du bras par un professionnel.
+
+42
+00:01:17,091 --> 00:01:18,122
+Il libère un progestatif et agit pendant
+
+43
+00:01:18,082 --> 00:01:18,589
+plusieurs années.
+
+44
+00:01:18,846 --> 00:01:21,237
+Les injections contraceptives, répétées à intervalles réguliers,
+
+45
+00:01:21,208 --> 00:01:22,333
+libèrent aussi un progestatif.
+
+46
+00:01:22,495 --> 00:01:25,727
+Le stérilet existe en deux versions :
+
+47
+00:01:26,514 --> 00:01:27,688
+au cuivre, sans hormones,
+
+48
+00:01:27,662 --> 00:01:29,979
+et hormonal, qui libère un progestatif localement.
+
+49
+00:01:30,248 --> 00:01:33,031
+Posé par un professionnel dans l'utérus,
+
+50
+00:01:33,017 --> 00:01:35,741
+il agit pendant plusieurs années et peut
+
+51
+00:01:35,706 --> 00:01:37,469
+être retiré à tout moment,
+
+52
+00:01:37,447 --> 00:01:39,988
+avec un retour rapide de la fertilité.
+
+53
+00:01:40,853 --> 00:01:42,209
+Le préservatif, masculin ou féminin,
+
+54
+00:01:42,176 --> 00:01:42,968
+a une particularité :
+
+55
+00:01:43,221 --> 00:01:45,072
+c'est la seule méthode qui protège à
+
+56
+00:01:45,025 --> 00:01:46,922
+la fois contre la grossesse et contre
+
+57
+00:01:46,890 --> 00:01:49,841
+la plupart des infections sexuellement transmissibles,
+
+58
+00:01:49,837 --> 00:01:50,476
+dont le VIH.
+
+59
+00:01:50,611 --> 00:01:51,205
+On peut donc l'associer à une autre
+
+60
+00:01:51,160 --> 00:01:51,353
+méthode.
+
+61
+00:01:51,524 --> 00:01:53,442
+Les méthodes dites naturelles,
+
+62
+00:01:53,431 --> 00:01:55,646
+comme le calcul de la période fertile
+
+63
+00:01:55,621 --> 00:01:57,691
+ou le retrait, sont moins fiables,
+
+64
+00:01:57,669 --> 00:02:00,439
+car elles dépendent beaucoup de la régularité
+
+65
+00:02:00,424 --> 00:02:02,021
+du cycle et de la rigueur de
+
+66
+00:02:01,978 --> 00:02:02,968
+l'utilisation.
+
+67
+00:02:03,380 --> 00:02:05,247
+Enfin, il existe des méthodes définitives,
+
+68
+00:02:05,227 --> 00:02:07,320
+la stérilisation, réservée aux personnes qui ne
+
+69
+00:02:07,275 --> 00:02:08,451
+souhaitent plus d'enfant.
+
+70
+00:02:09,283 --> 00:02:11,257
+Et si la contraception a été oubliée,
+
+71
+00:02:11,232 --> 00:02:12,455
+ou s'il y a eu un rapport
+
+72
+00:02:12,427 --> 00:02:13,166
+non protégé ?
+
+73
+00:02:13,408 --> 00:02:15,719
+La contraception d'urgence peut éviter une grossesse.
+
+74
+00:02:16,113 --> 00:02:17,757
+Il existe des pilules d'urgence,
+
+75
+00:02:17,736 --> 00:02:19,511
+à prendre le plus tôt possible après
+
+76
+00:02:19,475 --> 00:02:21,302
+le rapport, et le stérilet au cuivre,
+
+77
+00:02:21,272 --> 00:02:22,864
+posé dans les jours qui suivent.
+
+78
+00:02:23,414 --> 00:02:24,234
+Plus on agit tôt,
+
+79
+00:02:24,195 --> 00:02:25,224
+plus c'est efficace.
+
+80
+00:02:25,615 --> 00:02:27,199
+Elle n'est pas une méthode régulière,
+
+81
+00:02:27,174 --> 00:02:28,709
+et elle ne protège pas des infections
+
+82
+00:02:28,684 --> 00:02:30,012
+sexuellement transmissibles.
+
+83
+00:02:30,865 --> 00:02:32,901
+Y a-t-il des situations où certaines méthodes
+
+84
+00:02:32,872 --> 00:02:33,845
+sont déconseillées ?
+
+85
+00:02:34,102 --> 00:02:34,605
+Oui.
+
+86
+00:02:35,012 --> 00:02:37,350
+Par exemple, les pilules contenant des œstrogènes
+
+87
+00:02:37,327 --> 00:02:39,727
+sont déconseillées en cas d'antécédents de caillot
+
+88
+00:02:39,696 --> 00:02:41,186
+sanguin, de migraine avec aura,
+
+89
+00:02:41,149 --> 00:02:42,742
+ou chez la fumeuse après un certain
+
+90
+00:02:42,711 --> 00:02:42,965
+âge.
+
+91
+00:02:43,322 --> 00:02:46,143
+C'est pourquoi un interrogatoire médical est indispensable
+
+92
+00:02:46,128 --> 00:02:46,966
+avant de choisir.
+
+93
+00:02:47,334 --> 00:02:50,279
+Les effets secondaires, comme les saignements irréguliers,
+
+94
+00:02:50,263 --> 00:02:51,862
+les maux de tête ou les variations
+
+95
+00:02:51,841 --> 00:02:53,747
+de poids, existent selon les méthodes ;
+
+96
+00:02:53,699 --> 00:02:55,259
+il ne faut pas arrêter seule sans
+
+97
+00:02:55,220 --> 00:02:57,236
+en parler, mais consulter pour adapter le
+
+98
+00:02:57,192 --> 00:02:57,563
+choix.
+
+99
+00:02:58,323 --> 00:02:59,271
+Retenons quatre idées.
+
+100
+00:02:59,619 --> 00:03:01,551
+Il n'existe pas de méthode idéale pour
+
+101
+00:03:01,513 --> 00:03:01,956
+toutes.
+
+102
+00:03:02,476 --> 00:03:04,233
+Les méthodes de longue durée sont très
+
+103
+00:03:04,194 --> 00:03:06,052
+efficaces et ne demandent pas d'y penser
+
+104
+00:03:06,019 --> 00:03:06,646
+chaque jour.
+
+105
+00:03:07,143 --> 00:03:09,887
+Le préservatif protège aussi des infections sexuellement
+
+106
+00:03:09,870 --> 00:03:10,697
+transmissibles.
+
+107
+00:03:11,055 --> 00:03:11,857
+Et en cas d'oubli ou de rapport
+
+108
+00:03:11,818 --> 00:03:13,147
+non protégé, la contraception d'urgence existe :
+
+109
+00:03:13,419 --> 00:03:16,056
+il faut consulter vite.
+
+110
+00:03:16,891 --> 00:03:18,349
+Cette vidéo est éducative :
+
+111
+00:03:18,554 --> 00:03:20,974
+elle ne remplace pas une consultation ni
+
+112
+00:03:20,931 --> 00:03:21,932
+un avis médical.
+

@@ -1,0 +1,440 @@
+1
+00:00:00,000 --> 00:00:01,657
+Une diarrhée soudaine, abondante,
+
+2
+00:00:01,634 --> 00:00:03,089
+qui ressemble à de l'eau de riz.
+
+3
+00:00:03,262 --> 00:00:04,800
+En quelques heures, la personne est épuisée,
+
+4
+00:00:04,766 --> 00:00:05,267
+déshydratée.
+
+5
+00:00:05,414 --> 00:00:06,141
+Il peut s'agir du choléra.
+
+6
+00:00:06,674 --> 00:00:07,924
+Bienvenue sur MedEssentiel :
+
+7
+00:00:08,235 --> 00:00:11,001
+la médecine, clairement expliquée.
+
+8
+00:00:11,210 --> 00:00:12,285
+Aujourd'hui :
+
+9
+00:00:13,124 --> 00:00:15,852
+le choléra.
+
+10
+00:00:16,099 --> 00:00:17,218
+Le choléra est une infection intestinale aiguë
+
+11
+00:00:17,175 --> 00:00:17,778
+causée par une bactérie,
+
+12
+00:00:17,740 --> 00:00:18,719
+le vibrion cholérique, Vibrio cholerae.
+
+13
+00:00:18,862 --> 00:00:20,724
+Il se transmet par l'eau ou les
+
+14
+00:00:20,684 --> 00:00:23,622
+aliments contaminés par des matières fécales.
+
+15
+00:00:23,971 --> 00:00:25,825
+Il touche surtout les endroits où l'eau
+
+16
+00:00:25,789 --> 00:00:28,117
+potable et l'assainissement sont insuffisants,
+
+17
+00:00:28,103 --> 00:00:29,779
+et il peut provoquer des épidémies,
+
+18
+00:00:29,756 --> 00:00:31,892
+notamment après des catastrophes ou dans des
+
+19
+00:00:31,850 --> 00:00:32,757
+camps de déplacés.
+
+20
+00:00:33,140 --> 00:00:33,777
+Haïti, par exemple, a connu une épidémie
+
+21
+00:00:33,734 --> 00:00:34,182
+de choléra à partir de 2010.
+
+22
+00:00:34,412 --> 00:00:37,354
+Que se passe-t-il dans le corps ?
+
+23
+00:00:38,174 --> 00:00:39,975
+La bactérie, avalée avec de l'eau ou
+
+24
+00:00:39,931 --> 00:00:42,422
+des aliments, s'installe dans l'intestin grêle.
+
+25
+00:00:42,553 --> 00:00:44,838
+Elle produit une toxine qui pousse les
+
+26
+00:00:44,799 --> 00:00:47,421
+cellules de l'intestin à rejeter de grandes
+
+27
+00:00:47,396 --> 00:00:49,590
+quantités d'eau et de sels minéraux.
+
+28
+00:00:49,977 --> 00:00:50,776
+Le résultat :
+
+29
+00:00:50,949 --> 00:00:52,259
+une diarrhée aqueuse très abondante,
+
+30
+00:00:52,229 --> 00:00:53,737
+souvent sans fièvre ni douleur importante,
+
+31
+00:00:53,709 --> 00:00:55,053
+parfois accompagnée de vomissements.
+
+32
+00:00:55,259 --> 00:00:59,151
+Beaucoup de personnes infectées n'ont aucun symptôme
+
+33
+00:00:59,135 --> 00:01:01,599
+ou seulement une diarrhée légère.
+
+34
+00:01:01,901 --> 00:01:02,478
+Mais chez une minorité,
+
+35
+00:01:02,440 --> 00:01:02,939
+la forme est sévère.
+
+36
+00:01:03,104 --> 00:01:05,847
+Le danger n'est pas la bactérie elle-même,
+
+37
+00:01:05,835 --> 00:01:07,228
+c'est la perte d'eau.
+
+38
+00:01:07,641 --> 00:01:10,212
+Une déshydratation importante peut apparaître en quelques
+
+39
+00:01:10,182 --> 00:01:11,401
+heures, et sans traitement,
+
+40
+00:01:11,378 --> 00:01:12,452
+elle peut être mortelle,
+
+41
+00:01:12,425 --> 00:01:13,449
+surtout chez l'enfant.
+
+42
+00:01:14,283 --> 00:01:16,604
+Quels signes de déshydratation faut-il reconnaître ?
+
+43
+00:01:16,859 --> 00:01:18,736
+Une soif intense, une bouche sèche,
+
+44
+00:01:18,704 --> 00:01:20,645
+des yeux enfoncés, une peau qui reste
+
+45
+00:01:20,611 --> 00:01:21,995
+plissée quand on la pince,
+
+46
+00:01:21,964 --> 00:01:23,523
+des urines rares ou absentes,
+
+47
+00:01:23,501 --> 00:01:25,547
+une grande faiblesse, une somnolence,
+
+48
+00:01:25,531 --> 00:01:26,233
+des crampes.
+
+49
+00:01:26,592 --> 00:01:28,803
+Chez le nourrisson, une fontanelle enfoncée,
+
+50
+00:01:28,779 --> 00:01:29,930
+des pleurs sans larmes,
+
+51
+00:01:29,900 --> 00:01:30,774
+une couche sèche.
+
+52
+00:01:31,132 --> 00:01:32,798
+Ces signes imposent d'agir tout de suite.
+
+53
+00:01:33,639 --> 00:01:34,548
+Quel est le traitement ?
+
+54
+00:01:34,863 --> 00:01:36,537
+Le plus important, c'est de réhydrater.
+
+55
+00:01:36,879 --> 00:01:38,175
+Dans la plupart des cas,
+
+56
+00:01:38,138 --> 00:01:40,496
+on utilise les sels de réhydratation orale,
+
+57
+00:01:40,465 --> 00:01:42,145
+un mélange d'eau, de sucre et de
+
+58
+00:01:42,101 --> 00:01:44,450
+sels minéraux, à boire en petites quantités
+
+59
+00:01:44,429 --> 00:01:45,693
+et très régulièrement.
+
+60
+00:01:46,100 --> 00:01:47,809
+Cette solution simple a sauvé de très
+
+61
+00:01:47,769 --> 00:01:48,614
+nombreuses vies.
+
+62
+00:01:48,848 --> 00:01:50,693
+Quand la déshydratation est sévère,
+
+63
+00:01:50,663 --> 00:01:52,166
+ou que la personne ne peut plus
+
+64
+00:01:52,127 --> 00:01:54,042
+boire, on passe à la réhydratation par
+
+65
+00:01:54,001 --> 00:01:56,154
+voie intraveineuse, à l'hôpital ou dans un
+
+66
+00:01:56,109 --> 00:01:57,240
+centre de traitement.
+
+67
+00:01:57,605 --> 00:01:58,741
+Dans les formes sévères,
+
+68
+00:01:58,712 --> 00:02:00,651
+un antibiotique peut aussi être donné pour
+
+69
+00:02:00,611 --> 00:02:02,061
+réduire la durée de la diarrhée,
+
+70
+00:02:02,035 --> 00:02:04,052
+mais il ne remplace jamais la réhydratation.
+
+71
+00:02:04,913 --> 00:02:06,162
+Comment prévenir le choléra ?
+
+72
+00:02:06,420 --> 00:02:08,022
+D'abord par l'accès à l'eau potable et
+
+73
+00:02:07,976 --> 00:02:08,861
+à l'assainissement.
+
+74
+00:02:09,290 --> 00:02:09,856
+À défaut, il faut traiter l'eau de
+
+75
+00:02:09,808 --> 00:02:10,005
+boisson :
+
+76
+00:02:10,174 --> 00:02:12,194
+la faire bouillir, la filtrer ou la
+
+77
+00:02:12,151 --> 00:02:13,813
+désinfecter avec du chlore,
+
+78
+00:02:13,787 --> 00:02:15,514
+selon les consignes locales.
+
+79
+00:02:15,891 --> 00:02:17,682
+Se laver les mains à l'eau et
+
+80
+00:02:17,640 --> 00:02:20,103
+au savon, après les toilettes et avant
+
+81
+00:02:20,072 --> 00:02:22,304
+de préparer ou de prendre un repas.
+
+82
+00:02:22,595 --> 00:02:23,445
+Bien cuire les aliments,
+
+83
+00:02:23,413 --> 00:02:24,660
+éviter les aliments crus ou mal lavés
+
+84
+00:02:24,619 --> 00:02:25,434
+dans les zones à risque.
+
+85
+00:02:25,761 --> 00:02:27,946
+Il existe aussi des vaccins oraux contre
+
+86
+00:02:27,915 --> 00:02:30,294
+le choléra, utilisés surtout dans les zones
+
+87
+00:02:30,259 --> 00:02:32,581
+touchées ou menacées, en complément de ces
+
+88
+00:02:32,540 --> 00:02:34,092
+mesures et jamais à la place.
+
+89
+00:02:34,908 --> 00:02:38,616
+Que faire en cas de diarrhée abondante
+
+90
+00:02:38,618 --> 00:02:40,865
+dans une zone à risque ?
+
+91
+00:02:41,193 --> 00:02:42,998
+Commencer immédiatement à boire la solution de
+
+92
+00:02:42,952 --> 00:02:45,020
+réhydratation orale, continuer à nourrir l'enfant et
+
+93
+00:02:44,975 --> 00:02:46,016
+l'adulte dès que possible,
+
+94
+00:02:45,986 --> 00:02:47,263
+et se rendre sans attendre dans un
+
+95
+00:02:47,217 --> 00:02:47,870
+centre de santé.
+
+96
+00:02:48,071 --> 00:02:49,475
+En cas d'épidémie, les autorités de santé
+
+97
+00:02:49,435 --> 00:02:50,769
+organisent des centres de traitement :
+
+98
+00:02:50,927 --> 00:02:52,072
+il faut les rejoindre vite.
+
+99
+00:02:52,883 --> 00:02:53,929
+Retenons quatre idées.
+
+100
+00:02:54,205 --> 00:02:56,227
+Le choléra est une maladie bactérienne liée
+
+101
+00:02:56,188 --> 00:02:57,816
+à l'eau et aux aliments contaminés.
+
+102
+00:02:58,420 --> 00:03:00,590
+Le danger principal, c'est la déshydratation.
+
+103
+00:03:00,967 --> 00:03:02,129
+Le traitement de base,
+
+104
+00:03:02,094 --> 00:03:04,495
+c'est la réhydratation, d'abord par la bouche,
+
+105
+00:03:04,465 --> 00:03:06,202
+puis par perfusion si nécessaire.
+
+106
+00:03:06,560 --> 00:03:07,554
+Et la prévention repose sur l'eau propre,
+
+107
+00:03:07,513 --> 00:03:08,494
+le lavage des mains et l'assainissement.
+
+108
+00:03:08,766 --> 00:03:10,489
+Cette vidéo est éducative :
+
+109
+00:03:11,285 --> 00:03:14,686
+elle ne remplace pas une consultation ni
+
+110
+00:03:14,646 --> 00:03:16,040
+un avis médical.
+

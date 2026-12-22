@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=Une_infection_urinaire_est x04=Il_faut_distinguer x05=La_pyélonéphrite_est x06=Comment_fait-on_le_diagnostic x07=Quel_est_le_traitement x08=Quand_faut-il_consulter x09=Comment_prévenir x10=Retenons_quatre x11=Cette_vidéo_est

@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=Pourquoi_la_contraception x04=Un_premier_point x05=Passons_en_revue x06=Le_stérilet_existe x07=Le_préservatif x08=Et_si_la_contraception x09=Y_a-t-il_des_situations x10=Retenons_quatre x11=Cette_vidéo_est
