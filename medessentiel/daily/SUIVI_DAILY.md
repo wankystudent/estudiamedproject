@@ -13,7 +13,7 @@ Semaine 1 = semaine de lancement (ordre adapté). Calendrier hebdomadaire standa
 Visuels : `daily/render.mjs` + `daily/semaine-01.json` → `daily/img/`. À valider (D4) : insuffisance cardiaque (traitement), cas nourrisson (seuils d'âge), quarantaine (origine historique).
 | 22/12 (hors calendrier, publiée) | Fiche : score de Glasgow | 6b2aa7ff9cdb4c939d747428 — https://www.facebook.com/1401371136389120_122121369405536347 |
 
-## Semaine 2 (30/12 → 05/01) — PRÊTE, NON PROGRAMMÉE (en attente de validation D4)
+## Semaine 2 (30/12 → 05/01) — PROGRAMMÉE le 22/12 (Facebook 16:30Z)
 | Date | Contenu | Visuel |
 |---|---|---|
 | 30/12 | Correction cas GEU | img/E01.png |
@@ -24,3 +24,5 @@ Visuels : `daily/render.mjs` + `daily/semaine-01.json` → `daily/img/`. À vali
 | 04/01 | Image du jour : HTA | img/E06.png |
 | 05/01 | Cas clinique : crise d'asthme enfant (réponse A) | img/E07.png |
 Légendes dans daily/semaine-02.json. À valider : seuils HTA/pré-éclampsie, traitements, anecdote Laennec.
+
+Posts Zernio semaine 2 : 30/12 6b2aa90d9cdb4c939d7477a5 · 31/12 6b2aa9119cdb4c939d7477b4 · 01/01 6b2aa9139cdb4c939d7477c3 · 02/01 6b2aa915007667190bafe518 · 03/01 6b2aa9190dffce1dbef33005 · 04/01 6b2aa91c18af92ae68d5a8f7 · 05/01 6b2aa91f007667190bafe542

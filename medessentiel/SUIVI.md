@@ -378,3 +378,4 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 - 22/12 — VID-059 à 062 (voix locale) montées, rendues (196/202/200/183 s) et programmées via Zernio. FB : 059 23/12 21:30Z, 060 24/12 12:00Z, 061 24/12 21:30Z, 062 25/12 12:00Z. YT : 059 26/12 21:30Z, 060 27/12 12:00Z, 061 27/12 21:30Z, 062 28/12 12:00Z. Médias hébergés sur cdn.omnisocials.com (upload encore possible). Point D4 : schémas vaccinaux VHB, traitements, contre-indications contraception à valider.
 - 22/12 — Cadre « MedEssentiel Daily » créé dans daily/ (calendrier, règles, semaine 1 en brouillon).
 - 22/12 — VID-057/058 programmées sur YouTube (25/12 21:30Z, 26/12 12:00Z). MedEssentiel Daily semaine 1 : 7 posts Facebook programmés du 23 au 29/12 (voir daily/SUIVI_DAILY.md).
+- 22/12 — Daily semaine 2 programmée (7 posts FB, 30/12→05/01).
