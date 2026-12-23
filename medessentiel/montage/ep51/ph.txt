@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=Selon_une_revue x04=Mais_comment_un_virus x05=Certains_facteurs x06=La_maladie_est_donc x07=Comment_la_prévenir x08=Ensuite_le_dépistage, x09=Que_se_passe-t-il_si x10=Quels_sont_les_signes x11=Et_si_le_diagnostic x12=Pour_les_formes_avancées x13=L'Organisation_mondiale x14=Retenez_: x15=Cette_vidéo_est_éducative

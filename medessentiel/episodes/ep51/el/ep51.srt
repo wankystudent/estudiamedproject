@@ -1,0 +1,560 @@
+1
+00:00:00,000 --> 00:00:00,724
+Un cancer presque entièrement évitable,
+
+2
+00:00:00,683 --> 00:00:01,368
+et pourtant il tue encore des centaines
+
+3
+00:00:01,327 --> 00:00:01,957
+de milliers de femmes chaque année.
+
+4
+00:00:02,160 --> 00:00:05,008
+Bienvenue sur MedEssentiel :
+
+5
+00:00:05,536 --> 00:00:08,447
+la médecine, clairement expliquée.
+
+6
+00:00:08,784 --> 00:00:10,793
+Aujourd'hui :
+
+7
+00:00:11,556 --> 00:00:14,604
+le cancer du col de l'utérus.
+
+8
+00:00:14,787 --> 00:00:16,433
+Selon une revue publiée dans The Lancet
+
+9
+00:00:16,398 --> 00:00:17,705
+en 2019, plus de cinq cent mille
+
+10
+00:00:17,667 --> 00:00:19,758
+femmes reçoivent ce diagnostic chaque année dans
+
+11
+00:00:19,718 --> 00:00:21,125
+le monde, et la maladie cause plus
+
+12
+00:00:21,085 --> 00:00:22,195
+de trois cent mille décès.
+
+13
+00:00:22,336 --> 00:00:23,296
+Dans la plupart des cas,
+
+14
+00:00:23,256 --> 00:00:24,453
+elle est due à des sous-types à
+
+15
+00:00:24,405 --> 00:00:25,957
+haut risque du papillomavirus humain,
+
+16
+00:00:25,923 --> 00:00:26,469
+le virus HPV.
+
+17
+00:00:26,842 --> 00:00:29,191
+Une analyse mondiale publiée en 2024 a
+
+18
+00:00:29,145 --> 00:00:32,116
+retenu dix-sept génotypes d'HPV comme causaux,
+
+19
+00:00:32,094 --> 00:00:33,929
+dont le génotype 16 est le plus
+
+20
+00:00:33,893 --> 00:00:35,137
+fortement associé.
+
+21
+00:00:35,990 --> 00:00:38,037
+Mais comment un virus provoque-t-il un cancer
+
+22
+00:00:38,002 --> 00:00:38,101
+?
+
+23
+00:00:38,251 --> 00:00:39,420
+Le HPV se transmet surtout par contact
+
+24
+00:00:39,383 --> 00:00:40,796
+sexuel, et c'est une infection très fréquente
+
+25
+00:00:40,762 --> 00:00:40,846
+:
+
+26
+00:00:41,266 --> 00:00:44,464
+la plupart des personnes sexuellement actives la
+
+27
+00:00:44,421 --> 00:00:46,935
+rencontrent au moins une fois dans leur
+
+28
+00:00:46,900 --> 00:00:47,236
+vie.
+
+29
+00:00:47,601 --> 00:00:48,818
+Dans la majorité des cas,
+
+30
+00:00:48,780 --> 00:00:50,952
+le système immunitaire élimine le virus sans
+
+31
+00:00:50,913 --> 00:00:52,001
+qu'on s'en aperçoive.
+
+32
+00:00:52,427 --> 00:00:54,238
+Mais lorsque l'infection par un type à
+
+33
+00:00:54,190 --> 00:00:56,150
+haut risque persiste pendant des années,
+
+34
+00:00:56,119 --> 00:00:58,352
+elle peut provoquer des anomalies des cellules
+
+35
+00:00:58,324 --> 00:01:00,317
+du col, appelées lésions précancéreuses.
+
+36
+00:01:00,711 --> 00:01:02,259
+Sans dépistage ni traitement,
+
+37
+00:01:02,241 --> 00:01:04,576
+certaines de ces lésions peuvent évoluer vers
+
+38
+00:01:04,538 --> 00:01:05,097
+un cancer.
+
+39
+00:01:05,550 --> 00:01:06,793
+Cette évolution est lente,
+
+40
+00:01:06,758 --> 00:01:08,314
+souvent sur de nombreuses années,
+
+41
+00:01:08,282 --> 00:01:10,100
+ce qui laisse justement le temps d'agir.
+
+42
+00:01:10,907 --> 00:01:16,004
+Certains facteurs augmentent le risque que l'infection
+
+43
+00:01:16,012 --> 00:01:17,014
+persiste :
+
+44
+00:01:17,478 --> 00:01:17,987
+une immunité affaiblie, par exemple en cas
+
+45
+00:01:17,939 --> 00:01:18,242
+d'infection par le VIH,
+
+46
+00:01:18,194 --> 00:01:18,417
+et le tabagisme.
+
+47
+00:01:18,768 --> 00:01:21,014
+Mais le facteur déterminant reste l'absence de
+
+48
+00:01:20,970 --> 00:01:22,369
+vaccination et de dépistage.
+
+49
+00:01:23,202 --> 00:01:25,151
+La maladie est donc largement évitable.
+
+50
+00:01:25,429 --> 00:01:27,949
+Pourtant, environ quatre-vingt-dix pour cent des cas
+
+51
+00:01:27,907 --> 00:01:29,826
+surviennent dans des pays à revenu faible
+
+52
+00:01:29,792 --> 00:01:32,298
+ou intermédiaire, qui manquent de dépistage organisé
+
+53
+00:01:32,269 --> 00:01:34,199
+et de programmes de vaccination contre le
+
+54
+00:01:34,154 --> 00:01:34,409
+HPV.
+
+55
+00:01:35,239 --> 00:01:36,166
+Comment la prévenir ?
+
+56
+00:01:36,421 --> 00:01:37,030
+Deux moyens.
+
+57
+00:01:37,527 --> 00:01:39,248
+D'abord la vaccination contre le HPV,
+
+58
+00:01:39,208 --> 00:01:41,242
+qui protège contre l'infection par les virus
+
+59
+00:01:41,206 --> 00:01:41,660
+en cause.
+
+60
+00:01:42,033 --> 00:01:44,019
+Elle est recommandée avant le début de
+
+61
+00:01:43,976 --> 00:01:45,838
+la vie sexuelle, en général chez les
+
+62
+00:01:45,797 --> 00:01:47,716
+filles autour de neuf à quatorze ans,
+
+63
+00:01:47,678 --> 00:01:49,477
+et dans de nombreux pays aussi chez
+
+64
+00:01:49,439 --> 00:01:50,154
+les garçons ;
+
+65
+00:01:50,107 --> 00:01:51,601
+le nombre de doses et les âges
+
+66
+00:01:51,563 --> 00:01:54,797
+de rattrapage varient selon les recommandations nationales,
+
+67
+00:01:54,781 --> 00:01:56,761
+et un professionnel de santé peut vous
+
+68
+00:01:56,723 --> 00:01:57,408
+renseigner.
+
+69
+00:01:57,622 --> 00:02:00,700
+Ensuite le dépistage, qui repère les anomalies
+
+70
+00:02:00,685 --> 00:02:03,177
+du col avant qu'elles ne deviennent un
+
+71
+00:02:03,135 --> 00:02:03,694
+cancer.
+
+72
+00:02:03,902 --> 00:02:05,929
+Il repose soit sur la recherche du
+
+73
+00:02:05,886 --> 00:02:07,750
+virus HPV, soit sur le frottis,
+
+74
+00:02:07,728 --> 00:02:10,233
+un prélèvement de cellules du col examiné
+
+75
+00:02:10,208 --> 00:02:11,207
+au laboratoire.
+
+76
+00:02:11,632 --> 00:02:12,962
+Le rythme du dépistage dépend des recommandations
+
+77
+00:02:12,934 --> 00:02:13,370
+de chaque pays.
+
+78
+00:02:13,596 --> 00:02:15,293
+Dans les pays à revenu élevé,
+
+79
+00:02:15,263 --> 00:02:19,030
+depuis l'introduction des programmes de dépistage organisés,
+
+80
+00:02:19,015 --> 00:02:21,417
+l'incidence et la mortalité ont plus que
+
+81
+00:02:21,377 --> 00:02:23,289
+diminué de moitié en trente ans.
+
+82
+00:02:23,520 --> 00:02:24,574
+Que se passe-t-il si le dépistage est
+
+83
+00:02:24,529 --> 00:02:24,837
+anormal ?
+
+84
+00:02:25,150 --> 00:02:28,063
+Cela ne veut pas dire cancer.
+
+85
+00:02:28,223 --> 00:02:29,832
+Le médecin peut proposer un examen du
+
+86
+00:02:29,787 --> 00:02:31,735
+col au colposcope, avec parfois une biopsie.
+
+87
+00:02:31,905 --> 00:02:34,317
+Si une lésion précancéreuse est confirmée,
+
+88
+00:02:34,300 --> 00:02:35,618
+elle peut être traitée,
+
+89
+00:02:35,594 --> 00:02:37,819
+par exemple en détruisant ou en retirant
+
+90
+00:02:37,795 --> 00:02:39,126
+la zone anormale du col,
+
+91
+00:02:39,089 --> 00:02:41,049
+avant qu'un cancer ne se développe.
+
+92
+00:02:41,204 --> 00:02:42,158
+Quels sont les signes d'un cancer déjà
+
+93
+00:02:42,113 --> 00:02:42,418
+installé ?
+
+94
+00:02:42,704 --> 00:02:43,372
+Au début, souvent aucun,
+
+95
+00:02:43,331 --> 00:02:44,203
+d'où l'importance du dépistage.
+
+96
+00:02:44,609 --> 00:02:46,964
+Plus tard, des saignements vaginaux anormaux,
+
+97
+00:02:46,940 --> 00:02:48,850
+par exemple après un rapport sexuel ou
+
+98
+00:02:48,806 --> 00:02:51,030
+entre les règles, des pertes inhabituelles,
+
+99
+00:02:51,021 --> 00:02:52,554
+ou des douleurs du bas-ventre.
+
+100
+00:02:52,856 --> 00:02:54,407
+Ces signes ne sont pas spécifiques du
+
+101
+00:02:54,362 --> 00:02:56,712
+cancer, mais ils justifient toujours une consultation.
+
+102
+00:02:57,558 --> 00:02:59,024
+Et si le diagnostic est posé ?
+
+103
+00:02:59,397 --> 00:03:01,125
+Le traitement dépend de l'étendue de la
+
+104
+00:03:01,080 --> 00:03:02,834
+maladie et des ressources disponibles.
+
+105
+00:03:03,411 --> 00:03:05,692
+Il peut comprendre une hystérectomie radicale,
+
+106
+00:03:05,667 --> 00:03:07,519
+une radiochimiothérapie, ou les deux.
+
+107
+00:03:07,904 --> 00:03:09,773
+Chez les femmes ayant une maladie de
+
+108
+00:03:09,729 --> 00:03:11,580
+faible risque et à un stade précoce,
+
+109
+00:03:11,554 --> 00:03:14,798
+des chirurgies conservatrices, qui préservent la fertilité,
+
+110
+00:03:14,779 --> 00:03:16,989
+sont devenues le traitement de référence.
+
+111
+00:03:17,835 --> 00:03:19,844
+Pour les formes avancées ou récidivantes,
+
+112
+00:03:19,830 --> 00:03:21,188
+le pronostic reste réservé,
+
+113
+00:03:21,160 --> 00:03:22,682
+mais des traitements nouveaux,
+
+114
+00:03:22,657 --> 00:03:25,556
+dont l'immunothérapie, donnent des résultats prometteurs.
+
+115
+00:03:26,382 --> 00:03:29,485
+L'Organisation mondiale de la santé a d'ailleurs
+
+116
+00:03:29,472 --> 00:03:32,222
+lancé une stratégie pour éliminer le cancer
+
+117
+00:03:32,194 --> 00:03:34,444
+du col de l'utérus comme problème de
+
+118
+00:03:34,401 --> 00:03:35,477
+santé publique :
+
+119
+00:03:35,695 --> 00:03:37,779
+vacciner la grande majorité des filles,
+
+120
+00:03:37,750 --> 00:03:39,844
+dépister les femmes à deux reprises dans
+
+121
+00:03:39,806 --> 00:03:41,542
+leur vie, et traiter celles qui en
+
+122
+00:03:41,498 --> 00:03:42,132
+ont besoin.
+
+123
+00:03:42,374 --> 00:03:42,959
+C'est un objectif ambitieux,
+
+124
+00:03:42,920 --> 00:03:43,796
+mais réaliste, parce que nous disposons déjà
+
+125
+00:03:43,751 --> 00:03:44,011
+des outils.
+
+126
+00:03:44,835 --> 00:03:46,779
+Retenez :
+
+127
+00:03:46,959 --> 00:03:47,851
+un virus, le HPV ;
+
+128
+00:03:47,804 --> 00:03:49,999
+deux armes, la vaccination et le dépistage
+
+129
+00:03:49,976 --> 00:03:50,083
+;
+
+130
+00:03:50,036 --> 00:03:51,821
+un frottis ou un test anormal n'est
+
+131
+00:03:51,786 --> 00:03:53,278
+pas un cancer, mais il faut le
+
+132
+00:03:53,234 --> 00:03:53,704
+suivre ;
+
+133
+00:03:53,657 --> 00:03:55,876
+consultez en cas de saignements anormaux ;
+
+134
+00:03:55,829 --> 00:03:57,674
+un diagnostic précoce change tout.
+
+135
+00:03:57,962 --> 00:03:58,902
+Quelle question avez-vous ?
+
+136
+00:03:59,282 --> 00:04:00,305
+Posez-la en commentaire.
+
+137
+00:04:01,150 --> 00:04:05,214
+Cette vidéo est éducative :
+
+138
+00:04:05,399 --> 00:04:05,866
+elle ne remplace pas une consultation ni
+
+139
+00:04:05,817 --> 00:04:06,034
+un avis médical.
+
+140
+00:04:06,189 --> 00:04:08,138
+Abonnez-vous, et à bientôt sur MedEssentiel.
+

@@ -1425,5 +1425,28 @@
   "statut_fb": "Non programmée",
   "statut_yt": "Non programmée",
   "miniature_yt": "publication/thumbs/VID-063_yt.jpg (1280x720)"
+ },
+ {
+  "vid": "VID-051",
+  "ep": 51,
+  "titre": "Cancer du col de l’utérus : un cancer évitable",
+  "specialite": "Gynécologie",
+  "categorie_yt": "Éducation",
+  "duree_s": 248,
+  "icone": "uterus",
+  "miniature": "COL DE L’UTÉRUS|cancer évitable",
+  "accroche": "Un cancer presque entièrement évitable.",
+  "description": "Cancer du col de l’utérus : rôle du HPV, vaccination, dépistage, signes d’alerte et traitements. Sources citées : revue The Lancet 2019, OMS. Vidéo éducative ; à valider par relecture médicale.",
+  "hashtags": "#CancerDuCol #HPV #Dépistage #Médecine #MedEssentiel",
+  "statut_production": "Rendu en attente",
+  "vitesse": 1.0,
+  "plateformes": "FB+YT",
+  "date": "",
+  "heure_AST": "",
+  "scheduled_at_utc": "",
+  "lien": "",
+  "statut_miniature": "À créer",
+  "statut_fb": "Non programmée",
+  "statut_yt": "Non programmée"
  }
 ]
