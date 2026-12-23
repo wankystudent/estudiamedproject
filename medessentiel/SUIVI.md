@@ -379,3 +379,4 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 - 22/12 — Cadre « MedEssentiel Daily » créé dans daily/ (calendrier, règles, semaine 1 en brouillon).
 - 22/12 — VID-057/058 programmées sur YouTube (25/12 21:30Z, 26/12 12:00Z). MedEssentiel Daily semaine 1 : 7 posts Facebook programmés du 23 au 29/12 (voir daily/SUIVI_DAILY.md).
 - 22/12 — Daily semaine 2 programmée (7 posts FB, 30/12→05/01).
+- 23/12 — VID-063 « ADA 2027 » (≥ 10 min) : script écrit (episodes/ep63/p1.txt, ~1820 mots ≈ 10:50–11:00 à 2,8 mot/s). Sources lues : communiqué ADA du 14/12/2026 (diabetes.org) ; diabetesjournals.org bloqué (Cloudflare) → texte intégral non lu. En attente de l'audio. Points D4 : intervalles de dépistage rétinopathie/neuropathie, seuil TA, détails MASH/resmetirom, insulines hebdomadaires, définition PREVENT/Lp(a)/apoB (rappels généraux).
