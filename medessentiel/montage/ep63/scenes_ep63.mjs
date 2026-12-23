@@ -35,6 +35,6 @@ x26: card('THÈME 7', 'Populations particulières', pr('Enfant','sommeil, rein, 
 x27: card('EXEMPLE FICTIF', 'Une patiente de 58 ans', pr('Type 2','obésité, rein','')+pr('Capteur','+ protection CV-rénale','',GREEN)+pr('Personne','pas un chiffre','')),
 x28: card('À RETENIR', 'Six idées', ['capteur central','cœur et reins','poids = traitement','santé mentale, pieds','metformine : 3e ligne','diabète plus varié'].map((t,i)=>`<div class="row" style="margin:7px 0;align-items:center"><div style="font-size:40px;font-weight:900;color:${i==4?OR:TEAL};min-width:60px">${i+1}</div><div style="font-size:34px;font-weight:800">${t}</div></div>`).join('')),
 x29: card('BASES', 'Ressources limitées : l\'essentiel', pr('Dépister','tôt','',GREEN)+pr('Protéger','cœur et reins','')+pr('Soigner','les pieds','')),
-x30: outroScene(`Source : American Diabetes Association, Standards of Care in Diabetes—2027<br>Informations générales — à valider par relecture médicale`),
+x30: outroScene(`Source : American Diabetes Association, Standards of Care in Diabetes—2027<br>Plans de coupe : Pixabay<br>Informations générales — à valider par relecture médicale`),
 };
 await render(process.argv[2], scenes);

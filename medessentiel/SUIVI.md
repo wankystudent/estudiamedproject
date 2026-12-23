@@ -383,3 +383,4 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 - 23/12 — VID-063 : script mis à jour (+ segment metformine, source : Section 9 Standards of Care 2027, PMC13875164 : SGLT2i/GLP-1 en premier, metformine généralement en 3e intention ; eGFR <45 ne pas initier, <30 arrêt). ~2040 mots ≈ 12 min. Sections 3 et 14 non lues (reCAPTCHA).
 - 23/12 — VID-063 « ADA 2027 » : odyo reçu (788,9 s ≈ 13:09), aligné, 30 scènes validées en snapshot, miniature créée, rendu lancé. Prochaine étape : ffprobe, upload cdn, programmation Zernio FB+YT.
 - 23/12 — VID-051 : odyo reçu (248 s), aligné, 15 scènes validées, miniature créée ; rendu en file d'attente après VID-063 (script q51.sh). Programmation à faire après les deux rendus.
+- 23/12 — B-roll Pixabay ajouté par scène (VID-051, VID-063) via montage/broll_multi.mjs ; crédit « Plans de coupe : Pixabay » dans le générique ; rendus relancés (051 puis 063).

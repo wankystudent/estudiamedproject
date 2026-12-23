@@ -20,6 +20,6 @@ x11: card('TRAITEMENT', 'Selon le stade', pr('Chirurgie','hystérectomie radical
 x12: card('FORMES AVANCÉES', 'Pronostic réservé', pr('Pronostic','réservé','',RED)+pr('Immunothérapie','résultats prometteurs','',GREEN)+pr('Suivi','spécialisé','')),
 x13: card('OMS', 'Éliminer le cancer du col', pr('Vacciner','la grande majorité des filles','',GREEN)+pr('Dépister','2 fois dans la vie','')+pr('Traiter','celles qui en ont besoin','')),
 x14: card('À RETENIR', 'Cinq idées', [['un virus : le HPV',TEAL],['vaccin + dépistage',GREEN],['anormal ≠ cancer',OR],['saignement : consulter',RED],['précoce = mieux',GREEN]].map(([t,c],i)=>`<div class="row" style="margin:10px 0;align-items:center"><div style="font-size:44px;font-weight:900;color:${c};min-width:60px">${i+1}</div><div style="font-size:36px;font-weight:800">${t}</div></div>`).join('')),
-x15: outroScene(`Revue The Lancet 2019 ; OMS ; recommandations nationales<br>Informations générales — à valider par relecture médicale`),
+x15: outroScene(`Revue The Lancet 2019 ; OMS ; recommandations nationales<br>Plans de coupe : Pixabay<br>Informations générales — à valider par relecture médicale`),
 };
 await render(process.argv[2], scenes);
