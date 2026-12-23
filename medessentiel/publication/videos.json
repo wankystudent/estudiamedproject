@@ -1421,8 +1421,9 @@
   "heure_AST": "",
   "scheduled_at_utc": "",
   "lien": "",
-  "statut_miniature": "À créer",
+  "statut_miniature": "Créée (verticale + YouTube 16:9)",
   "statut_fb": "Non programmée",
-  "statut_yt": "Non programmée"
+  "statut_yt": "Non programmée",
+  "miniature_yt": "publication/thumbs/VID-063_yt.jpg (1280x720)"
  }
 ]
