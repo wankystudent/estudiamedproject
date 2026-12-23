@@ -1,0 +1,1688 @@
+1
+00:00:00,000 --> 00:00:01,982
+Chaque année, une publication change la façon
+
+2
+00:00:01,944 --> 00:00:04,028
+dont des millions de personnes diabétiques sont
+
+3
+00:00:03,988 --> 00:00:04,971
+suivies dans le monde.
+
+4
+00:00:05,455 --> 00:00:08,333
+Bienvenue sur MedEssentiel :
+
+5
+00:00:08,696 --> 00:00:09,787
+la médecine, clairement expliquée.
+
+6
+00:00:09,855 --> 00:00:13,552
+Aujourd'hui :
+
+7
+00:00:14,118 --> 00:00:14,532
+les Standards of Care in Diabetes 2027
+
+8
+00:00:14,485 --> 00:00:14,894
+de l'American Diabetes Association.
+
+9
+00:00:15,081 --> 00:00:16,057
+Qu'est-ce qui change, et pourquoi cela compte.
+
+10
+00:00:16,797 --> 00:00:17,958
+Commençons par le cadre.
+
+11
+00:00:18,123 --> 00:00:20,496
+L'American Diabetes Association, ou ADA,
+
+12
+00:00:20,459 --> 00:00:22,954
+met à jour ses recommandations chaque année.
+
+13
+00:00:23,347 --> 00:00:25,028
+Le travail est confié à un comité
+
+14
+00:00:24,996 --> 00:00:27,581
+d'experts, le Professional Practice Committee,
+
+15
+00:00:27,561 --> 00:00:30,402
+qui réunit des spécialistes en endocrinologie adulte
+
+16
+00:00:30,371 --> 00:00:32,094
+et pédiatrique, en cardiologie,
+
+17
+00:00:32,081 --> 00:00:33,572
+en néphrologie, en obésité,
+
+18
+00:00:33,547 --> 00:00:35,222
+en nutrition, en santé mentale,
+
+19
+00:00:35,196 --> 00:00:36,626
+en technologie du diabète,
+
+20
+00:00:36,601 --> 00:00:38,379
+en grossesse et en pharmacologie.
+
+21
+00:00:38,790 --> 00:00:41,030
+L'édition 2027 a été publiée le 14
+
+22
+00:00:40,988 --> 00:00:43,778
+décembre 2026, en supplément du numéro de
+
+23
+00:00:43,736 --> 00:00:46,358
+janvier 2027 de la revue Diabetes Care.
+
+24
+00:00:46,717 --> 00:00:47,760
+Elle couvre le diagnostic,
+
+25
+00:00:47,734 --> 00:00:49,700
+la prévention, le traitement et les complications,
+
+26
+00:00:49,681 --> 00:00:50,871
+de l'enfant à la personne âgée.
+
+27
+00:00:51,049 --> 00:00:52,256
+Attention :
+
+28
+00:00:53,087 --> 00:00:55,705
+ce sont les recommandations d'une société savante
+
+29
+00:00:55,676 --> 00:00:56,355
+américaine.
+
+30
+00:00:56,890 --> 00:00:58,424
+Elles inspirent beaucoup de pays,
+
+31
+00:00:58,387 --> 00:01:00,515
+mais elles ne remplacent ni les recommandations
+
+32
+00:01:00,504 --> 00:01:02,353
+nationales, ni le jugement du médecin qui
+
+33
+00:01:02,310 --> 00:01:03,217
+connaît le patient.
+
+34
+00:01:03,605 --> 00:01:05,588
+Dans cette vidéo, nous nous appuyons sur
+
+35
+00:01:05,546 --> 00:01:07,178
+le communiqué officiel de l'ADA.
+
+36
+00:01:07,471 --> 00:01:10,109
+Pour la formulation exacte de chaque recommandation,
+
+37
+00:01:10,102 --> 00:01:11,559
+il faut lire le texte complet.
+
+38
+00:01:12,404 --> 00:01:13,918
+Premier grand thème :
+
+39
+00:01:14,178 --> 00:01:15,989
+la technologie.
+
+40
+00:01:16,549 --> 00:01:19,146
+C'est probablement le changement le plus visible.
+
+41
+00:01:19,408 --> 00:01:20,255
+Les recommandations sur la mesure continue du
+
+42
+00:01:20,207 --> 00:01:20,800
+glucose, le CGM, sont élargies.
+
+43
+00:01:21,182 --> 00:01:22,994
+Un capteur placé sous la peau mesure
+
+44
+00:01:22,961 --> 00:01:24,115
+le glucose en continu,
+
+45
+00:01:24,088 --> 00:01:25,838
+jour et nuit, et envoie les valeurs
+
+46
+00:01:25,808 --> 00:01:27,371
+sur un lecteur ou un téléphone.
+
+47
+00:01:27,899 --> 00:01:29,867
+Avant, le CGM était surtout réservé aux
+
+48
+00:01:29,826 --> 00:01:31,134
+personnes sous insuline.
+
+49
+00:01:31,502 --> 00:01:34,170
+L'édition 2027 recommande de le considérer dès
+
+50
+00:01:34,130 --> 00:01:35,271
+le début du diabète,
+
+51
+00:01:35,247 --> 00:01:37,629
+et d'élargir son usage selon le traitement
+
+52
+00:01:37,612 --> 00:01:39,026
+hypoglycémiant de fond.
+
+53
+00:01:39,877 --> 00:01:42,413
+Pourquoi est-ce important ?
+
+54
+00:01:42,685 --> 00:01:43,895
+Parce que l'hémoglobine glyquée,
+
+55
+00:01:43,862 --> 00:01:45,439
+l'HbA1c, ne donne qu'une moyenne sur environ
+
+56
+00:01:45,403 --> 00:01:45,849
+trois mois.
+
+57
+00:01:46,221 --> 00:01:47,178
+Deux personnes avec la même HbA1c peuvent
+
+58
+00:01:47,137 --> 00:01:48,206
+avoir des vies glycémiques très différentes :
+
+59
+00:01:48,552 --> 00:01:51,612
+l'une stable, l'autre avec des pics après
+
+60
+00:01:51,584 --> 00:01:54,470
+les repas et des hypoglycémies la nuit.
+
+61
+00:01:54,648 --> 00:01:55,996
+Le capteur montre ces variations.
+
+62
+00:01:56,190 --> 00:01:58,259
+Il aide aussi à comprendre l'effet d'un
+
+63
+00:01:58,221 --> 00:02:00,207
+repas, d'un effort, d'un médicament,
+
+64
+00:02:00,191 --> 00:02:02,042
+et il alerte en cas d'hypoglycémie.
+
+65
+00:02:02,357 --> 00:02:03,878
+Une nouveauté technique mérite d'être expliquée :
+
+66
+00:02:04,698 --> 00:02:06,971
+le GMI, ou glucose management indicator.
+
+67
+00:02:07,152 --> 00:02:08,548
+C'est une estimation de l'HbA1c calculée à
+
+68
+00:02:08,500 --> 00:02:09,855
+partir de la glycémie moyenne mesurée par
+
+69
+00:02:09,811 --> 00:02:10,220
+le capteur.
+
+70
+00:02:10,681 --> 00:02:12,636
+L'ADA donne maintenant des indications pour utiliser
+
+71
+00:02:12,603 --> 00:02:14,022
+le GMI comme substitut de l'HbA1c quand
+
+72
+00:02:13,982 --> 00:02:15,530
+celle-ci n'est pas disponible ou n'est pas
+
+73
+00:02:15,486 --> 00:02:15,814
+fiable.
+
+74
+00:02:16,196 --> 00:02:23,656
+Ce cas est fréquent :
+
+75
+00:02:24,021 --> 00:02:25,355
+certaines anémies, certaines hémoglobinopathies,
+
+76
+00:02:25,333 --> 00:02:26,594
+une insuffisance rénale avancée ou une grossesse
+
+77
+00:02:26,558 --> 00:02:27,237
+peuvent fausser l'HbA1c.
+
+78
+00:02:27,804 --> 00:02:30,477
+Dans ces situations, le capteur apporte une
+
+79
+00:02:30,438 --> 00:02:31,947
+information précieuse.
+
+80
+00:02:32,306 --> 00:02:33,320
+Deuxième volet technologique :
+
+81
+00:02:33,541 --> 00:02:34,586
+l'insuline automatisée, ou AID,
+
+82
+00:02:34,543 --> 00:02:35,615
+pour automated insulin delivery.
+
+83
+00:02:36,444 --> 00:02:37,945
+Ce sont des systèmes qui relient un
+
+84
+00:02:37,900 --> 00:02:39,637
+capteur de glucose, une pompe à insuline
+
+85
+00:02:39,607 --> 00:02:40,382
+et un algorithme.
+
+86
+00:02:40,552 --> 00:02:41,980
+L'algorithme ajuste automatiquement la dose d'insuline selon
+
+87
+00:02:41,936 --> 00:02:42,256
+la glycémie.
+
+88
+00:02:42,591 --> 00:02:46,976
+Ce n'est pas un pancréas artificiel parfait
+
+89
+00:02:46,968 --> 00:02:47,130
+:
+
+90
+00:02:47,493 --> 00:02:49,749
+la personne doit encore annoncer ses repas
+
+91
+00:02:49,714 --> 00:02:51,155
+et surveiller le matériel.
+
+92
+00:02:51,750 --> 00:02:54,539
+Mais cela réduit la charge mentale et
+
+93
+00:02:54,498 --> 00:02:57,357
+améliore le temps passé dans la cible.
+
+94
+00:02:57,703 --> 00:03:00,284
+Les recommandations 2027 étendent ces systèmes au
+
+95
+00:03:00,240 --> 00:03:01,169
+diabète de type 1,
+
+96
+00:03:01,125 --> 00:03:03,174
+à certaines personnes avec un diabète de
+
+97
+00:03:03,130 --> 00:03:05,157
+type 2 sélectionnées, et à la grossesse.
+
+98
+00:03:05,611 --> 00:03:09,322
+Parlons justement de la grossesse.
+
+99
+00:03:10,206 --> 00:03:10,807
+Le diabète pendant la grossesse demande un
+
+100
+00:03:10,759 --> 00:03:11,329
+contrôle très strict, car la glycémie de
+
+101
+00:03:11,280 --> 00:03:11,664
+la mère influence le bébé.
+
+102
+00:03:11,908 --> 00:03:16,842
+L'ADA renforce ses conseils :
+
+103
+00:03:17,227 --> 00:03:20,011
+poursuivre le capteur de glucose pendant la
+
+104
+00:03:19,968 --> 00:03:23,827
+grossesse et recourir aux systèmes d'insuline automatisée.
+
+105
+00:03:24,252 --> 00:03:25,413
+Pour les femmes avec un diabète de
+
+106
+00:03:25,367 --> 00:03:26,568
+type 1, l'objectif est de passer le
+
+107
+00:03:26,522 --> 00:03:27,759
+plus de temps possible dans une zone
+
+108
+00:03:27,717 --> 00:03:28,902
+de glycémie propre à la grossesse,
+
+109
+00:03:28,872 --> 00:03:30,217
+plus étroite que celle de la population
+
+110
+00:03:30,187 --> 00:03:30,577
+générale.
+
+111
+00:03:31,050 --> 00:03:31,848
+Une grossesse avec diabète se prépare,
+
+112
+00:03:31,807 --> 00:03:32,487
+idéalement avant la conception,
+
+113
+00:03:32,449 --> 00:03:33,091
+avec une équipe qui suit la mère
+
+114
+00:03:33,046 --> 00:03:33,338
+et l'enfant.
+
+115
+00:03:33,714 --> 00:03:35,760
+Deuxième grand thème :
+
+116
+00:03:36,017 --> 00:03:39,724
+le cœur, les lipides et les reins.
+
+117
+00:03:40,596 --> 00:03:42,733
+Le diabète n'est pas seulement une maladie
+
+118
+00:03:42,704 --> 00:03:43,204
+du sucre.
+
+119
+00:03:43,523 --> 00:03:45,584
+C'est une maladie vasculaire.
+
+120
+00:03:45,842 --> 00:03:49,263
+Les complications cardiovasculaires et rénales sont les
+
+121
+00:03:49,223 --> 00:03:52,072
+principales causes de morbidité et de mortalité
+
+122
+00:03:52,053 --> 00:03:53,994
+chez les personnes diabétiques.
+
+123
+00:03:54,841 --> 00:03:56,438
+Sur le risque cardiovasculaire,
+
+124
+00:03:56,437 --> 00:03:58,666
+l'édition 2027 met à jour les recommandations
+
+125
+00:03:58,659 --> 00:03:59,305
+lipidiques.
+
+126
+00:03:59,693 --> 00:04:00,872
+Elle évoque les équations PREVENT,
+
+127
+00:04:00,837 --> 00:04:02,966
+des outils d'estimation du risque cardiovasculaire développés
+
+128
+00:04:02,935 --> 00:04:04,107
+par l'American Heart Association,
+
+129
+00:04:04,080 --> 00:04:05,614
+qui intègrent notamment la fonction rénale et
+
+130
+00:04:05,567 --> 00:04:06,508
+des facteurs métaboliques.
+
+131
+00:04:06,657 --> 00:04:11,946
+Elle évoque aussi la lipoprotéine(a) et l'apolipoprotéine
+
+132
+00:04:11,985 --> 00:04:12,234
+B.
+
+133
+00:04:12,529 --> 00:04:13,886
+La lipoprotéine(a), notée Lp(a),
+
+134
+00:04:13,850 --> 00:04:15,169
+est une particule dont le taux est
+
+135
+00:04:15,126 --> 00:04:16,829
+en grande partie déterminé génétiquement.
+
+136
+00:04:17,114 --> 00:04:19,033
+Un taux élevé augmente le risque cardiovasculaire,
+
+137
+00:04:19,019 --> 00:04:20,403
+indépendamment du cholestérol LDL.
+
+138
+00:04:20,764 --> 00:04:23,552
+L'apolipoprotéine B reflète le nombre de particules
+
+139
+00:04:23,532 --> 00:04:25,659
+athérogènes qui circulent dans le sang.
+
+140
+00:04:25,876 --> 00:04:28,088
+Ensemble, ces mesures permettent un traitement hypolipémiant
+
+141
+00:04:28,064 --> 00:04:30,211
+individualisé, plutôt qu'une approche identique pour tous.
+
+142
+00:04:30,592 --> 00:04:33,349
+Sur le rein, la maladie rénale chronique
+
+143
+00:04:33,335 --> 00:04:36,338
+est une complication fréquente du diabète.
+
+144
+00:04:37,152 --> 00:04:40,974
+Elle se dépiste par deux examens simples
+
+145
+00:04:40,963 --> 00:04:41,119
+:
+
+146
+00:04:41,354 --> 00:04:43,605
+le débit de filtration glomérulaire estimé,
+
+147
+00:04:43,575 --> 00:04:45,288
+calculé à partir de la créatinine,
+
+148
+00:04:45,270 --> 00:04:47,413
+et le rapport albumine sur créatinine dans
+
+149
+00:04:47,374 --> 00:04:47,989
+les urines.
+
+150
+00:04:48,264 --> 00:04:49,844
+L'édition 2027 insiste sur l'usage précoce des
+
+151
+00:04:49,800 --> 00:04:50,567
+inhibiteurs du SGLT2.
+
+152
+00:04:50,916 --> 00:04:53,417
+Ces médicaments font éliminer du glucose dans
+
+153
+00:04:53,380 --> 00:04:55,496
+les urines, mais ils ont surtout montré
+
+154
+00:04:55,465 --> 00:04:57,451
+des bénéfices cardiaques et rénaux,
+
+155
+00:04:57,423 --> 00:04:59,362
+y compris chez des personnes dont le
+
+156
+00:04:59,319 --> 00:05:01,548
+diabète n'est pas le problème principal.
+
+157
+00:05:02,123 --> 00:05:04,821
+Le communiqué souligne aussi l'accès aux capteurs
+
+158
+00:05:04,796 --> 00:05:07,485
+de glucose et aux systèmes d'insuline automatisée
+
+159
+00:05:07,469 --> 00:05:09,987
+pour les personnes atteintes de maladie rénale
+
+160
+00:05:09,955 --> 00:05:12,523
+chronique, y compris celles qui sont dialysées.
+
+161
+00:05:13,092 --> 00:05:14,579
+Troisième grand thème :
+
+162
+00:05:15,409 --> 00:05:16,456
+l'obésité.
+
+163
+00:05:16,624 --> 00:05:18,008
+La prise en charge de l'excès de
+
+164
+00:05:17,963 --> 00:05:19,965
+poids fait désormais partie du traitement du
+
+165
+00:05:19,921 --> 00:05:20,738
+diabète de type 2,
+
+166
+00:05:20,693 --> 00:05:22,106
+pas seulement de sa prévention.
+
+167
+00:05:22,355 --> 00:05:26,084
+L'édition 2027 propose un objectif initial de
+
+168
+00:05:26,043 --> 00:05:27,696
+perte de poids de 5 à 7
+
+169
+00:05:27,651 --> 00:05:28,528
+pour cent.
+
+170
+00:05:29,038 --> 00:05:30,569
+C'est un objectif réaliste,
+
+171
+00:05:30,547 --> 00:05:32,203
+qui améliore déjà la glycémie,
+
+172
+00:05:32,182 --> 00:05:33,590
+la tension et les lipides.
+
+173
+00:05:33,982 --> 00:05:35,689
+Elle indique aussi une préférence pour les
+
+174
+00:05:35,646 --> 00:05:37,540
+traitements à base d'agonistes du récepteur du
+
+175
+00:05:37,495 --> 00:05:39,722
+GLP-1, en raison de leurs bénéfices cardiovasculaires,
+
+176
+00:05:39,713 --> 00:05:40,704
+rénaux et métaboliques.
+
+177
+00:05:41,071 --> 00:05:42,727
+Le GLP-1 est une hormone digestive qui
+
+178
+00:05:42,685 --> 00:05:44,884
+stimule la sécrétion d'insuline quand la glycémie
+
+179
+00:05:44,854 --> 00:05:46,715
+monte, ralentit la vidange de l'estomac et
+
+180
+00:05:46,670 --> 00:05:47,552
+diminue l'appétit.
+
+181
+00:05:48,000 --> 00:05:50,190
+Ces traitements ont des effets indésirables,
+
+182
+00:05:50,176 --> 00:05:51,172
+surtout digestifs :
+
+183
+00:05:51,986 --> 00:05:56,602
+nausées, vomissements, diarrhée.
+
+184
+00:05:56,797 --> 00:05:57,020
+Ils ont un coût et ne sont
+
+185
+00:05:56,971 --> 00:05:57,210
+pas accessibles partout.
+
+186
+00:05:57,513 --> 00:05:59,301
+Et l'arrêt du traitement s'accompagne souvent d'une
+
+187
+00:05:59,261 --> 00:05:59,881
+reprise de poids.
+
+188
+00:06:00,386 --> 00:06:01,942
+Le message de l'ADA n'est donc pas
+
+189
+00:06:01,901 --> 00:06:03,354
+de remplacer l'hygiène de vie :
+
+190
+00:06:03,728 --> 00:06:06,674
+l'alimentation, l'activité physique, le sommeil et le
+
+191
+00:06:06,630 --> 00:06:08,764
+soutien psychologique restent la base.
+
+192
+00:06:09,249 --> 00:06:11,961
+Justement, la nutrition.
+
+193
+00:06:12,795 --> 00:06:14,766
+Les conseils actualisés mettent en avant des
+
+194
+00:06:14,724 --> 00:06:17,915
+habitudes alimentaires saines, moins d'aliments ultra-transformés et
+
+195
+00:06:17,871 --> 00:06:19,639
+de sucres ajoutés, et rappellent que les
+
+196
+00:06:19,596 --> 00:06:21,410
+bénéfices sont plus grands quand la perte
+
+197
+00:06:21,373 --> 00:06:22,981
+de poids est maintenue dans la durée.
+
+198
+00:06:23,227 --> 00:06:25,354
+Et la metformine ?
+
+199
+00:06:26,192 --> 00:06:27,509
+C'est le médicament oral le plus utilisé
+
+200
+00:06:27,472 --> 00:06:28,489
+dans le diabète de type 2 depuis
+
+201
+00:06:28,450 --> 00:06:29,763
+des décennies, et c'est là que l'édition
+
+202
+00:06:29,730 --> 00:06:31,005
+2027 apporte un message très marquant.
+
+203
+00:06:31,595 --> 00:06:34,267
+Pour les adultes qui doivent commencer ou
+
+204
+00:06:34,225 --> 00:06:37,494
+intensifier un traitement, sans autre élément qui
+
+205
+00:06:37,456 --> 00:06:40,192
+oriente le choix, les inhibiteurs du SGLT2
+
+206
+00:06:40,160 --> 00:06:42,295
+et les traitements à base de GLP-1
+
+207
+00:06:42,264 --> 00:06:44,162
+sont à considérer en premier,
+
+208
+00:06:44,143 --> 00:06:46,815
+parce qu'ils ont montré une protection du
+
+209
+00:06:46,772 --> 00:06:47,780
+cœur et du rein.
+
+210
+00:06:48,176 --> 00:06:48,433
+Le texte précise que la metformine doit
+
+211
+00:06:48,385 --> 00:06:48,729
+généralement être considérée en troisième intention.
+
+212
+00:06:49,018 --> 00:06:53,291
+Troisième intention ne veut pas dire inutile
+
+213
+00:06:53,280 --> 00:06:53,436
+:
+
+214
+00:06:53,803 --> 00:06:55,711
+elle peut être utilisée plus tôt si
+
+215
+00:06:55,667 --> 00:06:57,250
+un SGLT2 ou un GLP-1 n'est pas
+
+216
+00:06:57,210 --> 00:06:59,937
+toléré, est contre-indiqué, ou n'est pas adapté.
+
+217
+00:07:00,419 --> 00:07:03,352
+Et chez une personne sans hyperglycémie sévère,
+
+218
+00:07:03,327 --> 00:07:05,565
+la metformine associée à un SGLT2 et,
+
+219
+00:07:05,526 --> 00:07:08,019
+ou, à un GLP-1 permet souvent d'atteindre
+
+220
+00:07:08,008 --> 00:07:11,055
+les objectifs, avec peu de risque d'hypoglycémie,
+
+221
+00:07:11,058 --> 00:07:13,055
+et parfois d'éviter l'insuline.
+
+222
+00:07:13,249 --> 00:07:13,845
+Ce que le texte dit de la
+
+223
+00:07:13,798 --> 00:07:14,627
+metformine reste très positif :
+
+224
+00:07:15,448 --> 00:07:16,497
+elle est efficace, sûre,
+
+225
+00:07:16,459 --> 00:07:18,319
+peu coûteuse et disponible presque partout.
+
+226
+00:07:18,555 --> 00:07:20,195
+Elle réduit la production de glucose par
+
+227
+00:07:20,152 --> 00:07:21,609
+le foie et améliore la sensibilité à
+
+228
+00:07:21,561 --> 00:07:22,102
+l'insuline.
+
+229
+00:07:22,601 --> 00:07:25,615
+Elle fait baisser l'HbA1c de façon importante,
+
+230
+00:07:25,606 --> 00:07:27,437
+ne fait pas prendre de poids,
+
+231
+00:07:27,410 --> 00:07:31,186
+et provoque peu d'hypoglycémies lorsqu'elle est utilisée
+
+232
+00:07:31,166 --> 00:07:31,644
+seule.
+
+233
+00:07:32,210 --> 00:07:35,030
+Ses effets indésirables principaux sont digestifs :
+
+234
+00:07:35,496 --> 00:07:38,778
+ballonnements, gêne abdominale, diarrhée.
+
+235
+00:07:38,996 --> 00:07:41,121
+On peut les réduire en augmentant les
+
+236
+00:07:41,081 --> 00:07:43,946
+doses progressivement, en la prenant pendant les
+
+237
+00:07:43,906 --> 00:07:45,970
+repas, ou en choisissant une forme à
+
+238
+00:07:45,924 --> 00:07:47,285
+libération prolongée.
+
+239
+00:07:47,854 --> 00:07:49,958
+Elle peut aussi favoriser un déficit en
+
+240
+00:07:49,914 --> 00:07:50,701
+vitamine B12.
+
+241
+00:07:51,490 --> 00:07:52,048
+Pour le rein, les repères sont précis.
+
+242
+00:07:52,241 --> 00:07:52,897
+La metformine peut être utilisée avec un
+
+243
+00:07:52,848 --> 00:07:53,718
+débit de filtration glomérulaire estimé supérieur ou
+
+244
+00:07:53,670 --> 00:07:53,860
+égal à 30.
+
+245
+00:07:54,021 --> 00:07:56,701
+On ne doit pas la commencer si
+
+246
+00:07:56,662 --> 00:07:59,226
+ce débit est inférieur à 45.
+
+247
+00:07:59,648 --> 00:08:01,258
+Chez une personne déjà traitée,
+
+248
+00:08:01,231 --> 00:08:02,791
+on réduit la dose quand le débit
+
+249
+00:08:02,755 --> 00:08:04,435
+passe sous 45, et on l'arrête sous
+
+250
+00:08:04,397 --> 00:08:04,614
+30.
+
+251
+00:08:04,803 --> 00:08:07,607
+L'acidose lactique est une complication très rare,
+
+252
+00:08:07,573 --> 00:08:09,990
+mais elle survient surtout quand la fonction
+
+253
+00:08:09,965 --> 00:08:11,312
+rénale est très altérée.
+
+254
+00:08:11,548 --> 00:08:14,386
+On suspend donc temporairement le traitement en
+
+255
+00:08:14,343 --> 00:08:16,159
+cas de maladie aiguë ou quand la
+
+256
+00:08:16,116 --> 00:08:18,102
+personne ne peut pas s'alimenter.
+
+257
+00:08:18,338 --> 00:08:19,758
+Enfin, pour les personnes qui ont des
+
+258
+00:08:19,714 --> 00:08:21,269
+difficultés d'accès aux soins à cause du
+
+259
+00:08:21,224 --> 00:08:22,777
+coût, l'ADA cite la metformine parmi les
+
+260
+00:08:22,733 --> 00:08:24,182
+médicaments peu coûteux à envisager.
+
+261
+00:08:24,444 --> 00:08:26,574
+C'est un point essentiel dans les pays
+
+262
+00:08:26,537 --> 00:08:27,866
+à ressources limitées.
+
+263
+00:08:28,372 --> 00:08:29,591
+Là encore, le choix reste individuel,
+
+264
+00:08:29,561 --> 00:08:30,908
+en tenant compte de l'accessibilité et du
+
+265
+00:08:30,862 --> 00:08:31,089
+coût.
+
+266
+00:08:31,488 --> 00:08:35,736
+Quatrième thème :
+
+267
+00:08:36,570 --> 00:08:38,791
+une nouveauté pour le foie.
+
+268
+00:08:39,299 --> 00:08:40,361
+L'ADA publie un guide nouveau et élargi
+
+269
+00:08:40,321 --> 00:08:42,234
+sur la MASH, pour metabolic dysfunction-associated steatohepatitis.
+
+270
+00:08:42,484 --> 00:08:44,416
+C'est le nouveau nom de la stéatohépatite
+
+271
+00:08:44,405 --> 00:08:45,193
+non alcoolique.
+
+272
+00:08:45,603 --> 00:08:47,093
+Cette maladie du foie est très liée
+
+273
+00:08:47,054 --> 00:08:48,051
+au diabète de type 2 et à
+
+274
+00:08:48,004 --> 00:08:48,529
+l'obésité.
+
+275
+00:08:48,923 --> 00:08:51,332
+Elle peut évoluer vers la fibrose,
+
+276
+00:08:51,315 --> 00:08:52,565
+puis la cirrhose.
+
+277
+00:08:52,768 --> 00:08:55,254
+L'édition 2027 recommande d'évaluer le risque de
+
+278
+00:08:55,210 --> 00:08:57,260
+fibrose chez les personnes diabétiques,
+
+279
+00:08:57,245 --> 00:08:59,298
+mentionne un traitement, le resmetirom,
+
+280
+00:08:59,280 --> 00:09:00,604
+et le suivi de la réponse au
+
+281
+00:09:00,559 --> 00:09:01,217
+traitement.
+
+282
+00:09:01,482 --> 00:09:02,308
+Retenez l'idée :
+
+283
+00:09:02,746 --> 00:09:03,891
+le foie fait partie du bilan du
+
+284
+00:09:03,845 --> 00:09:04,355
+diabétique.
+
+285
+00:09:04,602 --> 00:09:05,363
+Cinquième thème :
+
+286
+00:09:05,512 --> 00:09:07,618
+les traitements et les types de diabète.
+
+287
+00:09:08,393 --> 00:09:09,187
+Premier point :
+
+288
+00:09:09,324 --> 00:09:10,973
+les insulines à administration hebdomadaire sont désormais
+
+289
+00:09:10,937 --> 00:09:12,019
+intégrées comme option thérapeutique.
+
+290
+00:09:12,207 --> 00:09:15,515
+Une seule injection par semaine au lieu
+
+291
+00:09:15,485 --> 00:09:20,252
+d'une injection par jour pourrait faciliter l'adhésion
+
+292
+00:09:20,252 --> 00:09:22,144
+de certains patients.
+
+293
+00:09:22,752 --> 00:09:25,098
+Mais ces insulines demandent un encadrement médical
+
+294
+00:09:25,066 --> 00:09:27,390
+attentif, notamment pour le risque d'hypoglycémie.
+
+295
+00:09:28,265 --> 00:09:30,558
+Deuxième point, très important pour la santé
+
+296
+00:09:30,523 --> 00:09:31,105
+mondiale :
+
+297
+00:09:31,367 --> 00:09:33,046
+l'ADA reconnaît le diabète lié à la
+
+298
+00:09:33,001 --> 00:09:34,908
+malnutrition comme un type de diabète à
+
+299
+00:09:34,861 --> 00:09:35,564
+part entière.
+
+300
+00:09:35,873 --> 00:09:37,409
+Pendant longtemps, on parlait surtout de diabète
+
+301
+00:09:37,372 --> 00:09:38,024
+de type 1, de type 2 et
+
+302
+00:09:37,978 --> 00:09:38,790
+de diabète gestationnel.
+
+303
+00:09:38,995 --> 00:09:41,453
+Mais dans des régions où la dénutrition
+
+304
+00:09:41,444 --> 00:09:44,755
+est présente, certains diabètes ne correspondent à
+
+305
+00:09:44,709 --> 00:09:46,350
+aucune de ces catégories.
+
+306
+00:09:46,917 --> 00:09:49,313
+Reconnaître ce type, c'est mieux diagnostiquer,
+
+307
+00:09:49,303 --> 00:09:51,543
+mieux traiter, et mieux orienter la recherche
+
+308
+00:09:51,519 --> 00:09:53,474
+vers des populations souvent oubliées.
+
+309
+00:09:54,280 --> 00:09:55,116
+Sixième thème :
+
+310
+00:09:55,309 --> 00:09:57,092
+les complications et la santé mentale.
+
+311
+00:09:57,285 --> 00:10:00,654
+Les recommandations de dépistage psychosocial sont élargies
+
+312
+00:10:00,629 --> 00:10:00,739
+:
+
+313
+00:10:01,161 --> 00:10:03,550
+anxiété, dépression, consommation de substances,
+
+314
+00:10:03,529 --> 00:10:05,673
+qualité du sommeil, peur de l'hypoglycémie et
+
+315
+00:10:05,628 --> 00:10:07,476
+troubles du comportement alimentaire.
+
+316
+00:10:07,827 --> 00:10:08,995
+Vivre avec un diabète,
+
+317
+00:10:08,969 --> 00:10:10,694
+c'est penser à sa maladie tous les
+
+318
+00:10:10,653 --> 00:10:12,706
+jours, et l'épuisement psychologique,
+
+319
+00:10:12,698 --> 00:10:15,189
+qu'on appelle parfois détresse liée au diabète,
+
+320
+00:10:15,163 --> 00:10:15,679
+est réel.
+
+321
+00:10:15,974 --> 00:10:17,104
+Le soin ne se limite pas à
+
+322
+00:10:17,057 --> 00:10:17,678
+la glycémie.
+
+323
+00:10:18,525 --> 00:10:20,318
+Pour les pieds, le guide est actualisé
+
+324
+00:10:20,293 --> 00:10:20,395
+:
+
+325
+00:10:20,624 --> 00:10:22,208
+évaluation du risque d'ulcère,
+
+326
+00:10:22,184 --> 00:10:24,981
+prévention, surveillance de la température à distance,
+
+327
+00:10:24,957 --> 00:10:27,225
+et orientation urgente en cas de complication
+
+328
+00:10:27,209 --> 00:10:27,589
+grave.
+
+329
+00:10:27,980 --> 00:10:29,727
+Un ulcère du pied diabétique est une
+
+330
+00:10:29,686 --> 00:10:30,813
+urgence potentielle :
+
+331
+00:10:31,039 --> 00:10:32,364
+il peut mener à l'infection,
+
+332
+00:10:32,346 --> 00:10:33,342
+puis à l'amputation.
+
+333
+00:10:33,829 --> 00:10:35,750
+Examiner ses pieds chaque jour fait partie
+
+334
+00:10:35,716 --> 00:10:36,418
+du traitement.
+
+335
+00:10:37,255 --> 00:10:38,209
+Pour les yeux et les nerfs,
+
+336
+00:10:38,171 --> 00:10:39,793
+la rétinopathie et la neuropathie sont aussi
+
+337
+00:10:39,754 --> 00:10:41,828
+actualisées, avec des intervalles de dépistage précisés
+
+338
+00:10:41,794 --> 00:10:43,129
+et des conseils sur le traitement des
+
+339
+00:10:43,085 --> 00:10:44,062
+douleurs neuropathiques.
+
+340
+00:10:44,275 --> 00:10:46,107
+Les intervalles exacts sont à vérifier dans
+
+341
+00:10:46,067 --> 00:10:46,870
+le texte officiel.
+
+342
+00:10:47,392 --> 00:10:50,384
+Septième thème :
+
+343
+00:10:51,186 --> 00:10:53,475
+les populations particulières.
+
+344
+00:10:53,857 --> 00:10:55,956
+Chez l'enfant et l'adolescent,
+
+345
+00:10:55,957 --> 00:10:58,414
+les recommandations sont étoffées :
+
+346
+00:10:58,720 --> 00:11:01,668
+sommeil, santé comportementale, interventions pour retarder l'apparition
+
+347
+00:11:01,645 --> 00:11:02,444
+du diabète de type 1,
+
+348
+00:11:02,398 --> 00:11:03,992
+protection du rein et transition vers les
+
+349
+00:11:03,949 --> 00:11:04,557
+soins adultes.
+
+350
+00:11:04,927 --> 00:11:06,136
+Chez la personne âgée,
+
+351
+00:11:06,101 --> 00:11:08,898
+de nouveaux conseils pour améliorer les transitions
+
+352
+00:11:08,882 --> 00:11:10,826
+de soins, par exemple lors du passage
+
+353
+00:11:10,798 --> 00:11:12,692
+de l'hôpital vers le domicile ou une
+
+354
+00:11:12,652 --> 00:11:15,044
+institution, et des conseils sur l'apport en
+
+355
+00:11:15,000 --> 00:11:15,637
+protéines.
+
+356
+00:11:15,793 --> 00:11:17,736
+Et à l'hôpital, l'ADA propose de revoir
+
+357
+00:11:17,703 --> 00:11:19,252
+plus tôt le traitement en cas de
+
+358
+00:11:19,208 --> 00:11:21,830
+glycémie basse, avec des précisions sur l'insuline,
+
+359
+00:11:21,812 --> 00:11:23,396
+la technologie et la nutrition.
+
+360
+00:11:24,214 --> 00:11:25,650
+Prenons un exemple fictif,
+
+361
+00:11:25,621 --> 00:11:26,735
+à titre pédagogique.
+
+362
+00:11:27,274 --> 00:11:28,629
+Une femme de 58 ans a un
+
+363
+00:11:28,586 --> 00:11:29,722
+diabète de type 2,
+
+364
+00:11:29,679 --> 00:11:32,463
+une obésité et une maladie rénale débutante.
+
+365
+00:11:32,926 --> 00:11:35,937
+Autrefois, on aurait surtout surveillé son HbA1c.
+
+366
+00:11:36,272 --> 00:11:38,076
+Avec l'esprit de ces recommandations,
+
+367
+00:11:38,069 --> 00:11:39,532
+l'équipe regarde l'ensemble :
+
+368
+00:11:39,707 --> 00:11:41,513
+le capteur de glucose pour comprendre ses
+
+369
+00:11:41,470 --> 00:11:43,818
+variations, un traitement choisi aussi pour protéger
+
+370
+00:11:43,788 --> 00:11:44,682
+son cœur et son rein,
+
+371
+00:11:44,645 --> 00:11:46,334
+un objectif de perte de poids réaliste,
+
+372
+00:11:46,307 --> 00:11:47,251
+un dépistage du foie,
+
+373
+00:11:47,214 --> 00:11:48,105
+un examen des pieds,
+
+374
+00:11:48,071 --> 00:11:49,619
+et une question simple sur son moral
+
+375
+00:11:49,582 --> 00:11:50,267
+et son sommeil.
+
+376
+00:11:50,547 --> 00:11:53,648
+Ce n'est plus un chiffre qu'on traite,
+
+377
+00:11:53,632 --> 00:11:55,278
+c'est une personne.
+
+378
+00:11:55,779 --> 00:11:57,781
+Le choix précis des médicaments reste une
+
+379
+00:11:57,739 --> 00:11:59,377
+décision médicale individuelle.
+
+380
+00:12:00,238 --> 00:12:01,579
+Que retenir pour la pratique ?
+
+381
+00:12:01,788 --> 00:12:02,986
+Voici six idées simples.
+
+382
+00:12:03,528 --> 00:12:06,414
+Un :
+
+383
+00:12:06,675 --> 00:12:07,320
+le capteur de glucose devient un outil
+
+384
+00:12:07,274 --> 00:12:07,691
+de plus en plus central,
+
+385
+00:12:07,649 --> 00:12:08,440
+pas seulement pour les patients sous insuline.
+
+386
+00:12:08,803 --> 00:12:09,151
+Deux :
+
+387
+00:12:09,346 --> 00:12:10,438
+la protection du cœur et des reins
+
+388
+00:12:10,397 --> 00:12:11,402
+est un objectif du traitement,
+
+389
+00:12:11,373 --> 00:12:12,344
+au même titre que la glycémie.
+
+390
+00:12:12,572 --> 00:12:14,070
+Trois :
+
+391
+00:12:14,264 --> 00:12:14,621
+le poids fait partie du traitement.
+
+392
+00:12:14,775 --> 00:12:16,169
+Quatre :
+
+393
+00:12:16,482 --> 00:12:18,231
+la santé mentale et les pieds ne
+
+394
+00:12:18,188 --> 00:12:19,393
+sont pas des détails.
+
+395
+00:12:19,754 --> 00:12:23,212
+Cinq :
+
+396
+00:12:23,373 --> 00:12:24,065
+la metformine reste un médicament utile et
+
+397
+00:12:24,017 --> 00:12:24,763
+accessible, mais elle n'est plus forcément le
+
+398
+00:12:24,714 --> 00:12:24,992
+premier choix.
+
+399
+00:12:25,390 --> 00:12:25,838
+Six :
+
+400
+00:12:26,036 --> 00:12:28,258
+le diabète est plus varié que les
+
+401
+00:12:28,221 --> 00:12:32,195
+trois grandes catégories que l'on enseignait autrefois.
+
+402
+00:12:32,442 --> 00:12:34,325
+Et dans un pays à ressources limitées
+
+403
+00:12:34,299 --> 00:12:34,406
+?
+
+404
+00:12:34,806 --> 00:12:35,618
+Ces recommandations décrivent un idéal.
+
+405
+00:12:35,816 --> 00:12:37,199
+Les capteurs, les pompes,
+
+406
+00:12:37,171 --> 00:12:39,343
+les agonistes du GLP-1 et les inhibiteurs
+
+407
+00:12:39,326 --> 00:12:41,156
+du SGLT2 ne sont pas disponibles ou
+
+408
+00:12:41,112 --> 00:12:42,246
+abordables partout.
+
+409
+00:12:42,664 --> 00:12:44,218
+Mais les bases restent universelles :
+
+410
+00:12:44,382 --> 00:12:46,235
+dépister tôt, mesurer la glycémie,
+
+411
+00:12:46,213 --> 00:12:47,651
+protéger le rein et le cœur,
+
+412
+00:12:47,616 --> 00:12:49,292
+soigner les pieds, bien manger,
+
+413
+00:12:49,264 --> 00:12:51,242
+bouger, et ne pas laisser les patients
+
+414
+00:12:51,217 --> 00:12:52,585
+seuls face à leur maladie.
+
+415
+00:12:53,408 --> 00:12:55,944
+Ces informations ont une visée éducative.
+
+416
+00:12:56,114 --> 00:12:58,299
+Elles ne remplacent pas une consultation médicale.
+
+417
+00:12:58,775 --> 00:12:59,137
+Si vous avez un diabète,
+
+418
+00:12:59,093 --> 00:12:59,775
+ne changez jamais votre traitement sans l'avis
+
+419
+00:12:59,730 --> 00:13:00,013
+de votre médecin.
+
+420
+00:13:00,136 --> 00:13:02,714
+Merci de votre attention.
+
+421
+00:13:02,887 --> 00:13:03,879
+Retrouvez d'autres vidéos sur MedEssentiel :
+
+422
+00:13:04,187 --> 00:13:08,854
+la médecine, clairement expliquée.
+

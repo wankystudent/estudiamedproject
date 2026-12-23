@@ -1401,5 +1401,28 @@
   "statut_miniature": "À créer",
   "statut_fb": "Programmée via Zernio (post 6b2aa3966f105a85f912087a, 25/12 12:00Z)",
   "statut_yt": "Programmée via Zernio (post 6b2aa3987721cc056c6edd70, 28/12 12:00Z)"
+ },
+ {
+  "vid": "VID-063",
+  "ep": 63,
+  "titre": "Diabète : ce qui change avec les recommandations ADA 2027",
+  "specialite": "Endocrinologie",
+  "categorie_yt": "Éducation",
+  "duree_s": 789,
+  "icone": "drop",
+  "miniature": "ADA 2027|ce qui change",
+  "accroche": "Les règles du diabète changent.",
+  "description": "Les points clés des Standards of Care in Diabetes 2027 de l’American Diabetes Association : capteurs de glucose, insuline automatisée, cœur et reins, obésité, place de la metformine, foie (MASH), nouveau type de diabète lié à la malnutrition. Sources : communiqué ADA du 14/12/2026 et section 9 des Standards of Care 2027 (PMC). Vidéo éducative, ne remplace pas un avis médical ; à valider par relecture médicale.",
+  "hashtags": "#Diabète #ADA2027 #Metformine #Médecine #MedEssentiel",
+  "statut_production": "Rendu en cours",
+  "vitesse": 1.0,
+  "plateformes": "FB+YT",
+  "date": "",
+  "heure_AST": "",
+  "scheduled_at_utc": "",
+  "lien": "",
+  "statut_miniature": "À créer",
+  "statut_fb": "Non programmée",
+  "statut_yt": "Non programmée"
  }
 ]
