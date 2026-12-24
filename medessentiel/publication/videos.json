@@ -1439,7 +1439,7 @@
   "accroche": "Un cancer presque entièrement évitable.",
   "description": "Cancer du col de l’utérus : rôle du HPV, vaccination, dépistage, signes d’alerte et traitements. Sources citées : revue The Lancet 2019, OMS. Vidéo éducative ; à valider par relecture médicale.",
   "hashtags": "#CancerDuCol #HPV #Dépistage #Médecine #MedEssentiel",
-  "statut_production": "Rendu en attente",
+  "statut_production": "Rendu terminé (B-roll Pixabay)",
   "vitesse": 1.0,
   "plateformes": "FB+YT",
   "date": "",
@@ -1448,6 +1448,7 @@
   "lien": "",
   "statut_miniature": "À créer",
   "statut_fb": "Non programmée",
-  "statut_yt": "Non programmée"
+  "statut_yt": "Non programmée",
+  "statut_publication": "Programmé FB 26/12 12:00Z (6b2c8786b4fe8574b7ad1e4c) ; YT 29/12 12:00Z (6b2c8789bfea284207cadb74)"
  }
 ]
