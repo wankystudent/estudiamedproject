@@ -1414,7 +1414,7 @@
   "accroche": "Les règles du diabète changent.",
   "description": "Les points clés des Standards of Care in Diabetes 2027 de l’American Diabetes Association : capteurs de glucose, insuline automatisée, cœur et reins, obésité, place de la metformine, foie (MASH), nouveau type de diabète lié à la malnutrition. Sources : communiqué ADA du 14/12/2026 et section 9 des Standards of Care 2027 (PMC). Vidéo éducative, ne remplace pas un avis médical ; à valider par relecture médicale.",
   "hashtags": "#Diabète #ADA2027 #Metformine #Médecine #MedEssentiel",
-  "statut_production": "Rendu en cours",
+  "statut_production": "Rendu terminé (B-roll Pixabay)",
   "vitesse": 1.0,
   "plateformes": "FB+YT",
   "date": "",
@@ -1424,7 +1424,8 @@
   "statut_miniature": "Créée (verticale + YouTube 16:9)",
   "statut_fb": "Non programmée",
   "statut_yt": "Non programmée",
-  "miniature_yt": "publication/thumbs/VID-063_yt.jpg (1280x720)"
+  "miniature_yt": "publication/thumbs/VID-063_yt.jpg (1280x720)",
+  "statut_publication": "Programmé FB 25/12 21:30Z (6b2c758ff5eb4748f2818dbd) ; YT 28/12 21:30Z (6b2c87175d0d1671ce1d0a01)"
  },
  {
   "vid": "VID-051",

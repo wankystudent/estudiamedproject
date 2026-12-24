@@ -384,3 +384,4 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 - 23/12 — VID-063 « ADA 2027 » : odyo reçu (788,9 s ≈ 13:09), aligné, 30 scènes validées en snapshot, miniature créée, rendu lancé. Prochaine étape : ffprobe, upload cdn, programmation Zernio FB+YT.
 - 23/12 — VID-051 : odyo reçu (248 s), aligné, 15 scènes validées, miniature créée ; rendu en file d'attente après VID-063 (script q51.sh). Programmation à faire après les deux rendus.
 - 23/12 — B-roll Pixabay ajouté par scène (VID-051, VID-063) via montage/broll_multi.mjs ; crédit « Plans de coupe : Pixabay » dans le générique ; rendus relancés (051 puis 063).
+- 24/12 — VID-063 rendu (788,9 s, B-roll Pixabay, compressé 92 Mo pour upload) ; programmé Zernio : FB 25/12 21:30Z (6b2c758ff5eb4748f2818dbd), YT 28/12 21:30Z (6b2c87175d0d1671ce1d0a01) avec miniature 16:9.
