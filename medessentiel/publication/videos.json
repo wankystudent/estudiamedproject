@@ -1517,14 +1517,14 @@
   "niveau_D4": "À valider : T-score, molécules, précautions dénosumab et bisphosphonates",
   "vitesse": 1.0,
   "plateformes": "FB+YT",
-  "date": "",
-  "heure_AST": "",
-  "scheduled_at_utc": "",
-  "lien": "",
-  "statut_production": "Rendu en cours",
-  "statut_miniature": "À créer",
-  "statut_fb": "Non programmée",
-  "statut_yt": "Non programmée"
+  "date": "2026-12-31",
+  "heure_AST": "08:00",
+  "scheduled_at_utc": "FB 2026-12-31T12:00Z / YT 2027-01-03T12:00Z",
+  "lien": "FB 6b34272a9491b992429b578f / YT 6b34272bc1c9984fe7cfb9a1",
+  "statut_production": "Rendu OK",
+  "statut_miniature": "Créée",
+  "statut_fb": "Programmée",
+  "statut_yt": "Programmée"
  },
  {
   "vid": "VID-068",
