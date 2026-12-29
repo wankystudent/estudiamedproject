@@ -1,0 +1,133 @@
+MEDESSENTIEL 3D — LOT DE 3 SCRIPTS (3D-01 à 3D-03)
+Format : voix off française (3 min minimum) + plan de shots pour le kit 3D.
+Personnages originaux : DR RIVIÈRE (urgentiste), MARC (patient), SOPHIE (infirmière). Décors du kit : lopital, kizin, chanm, lari.
+Rendu 3D : sur l'ordinateur de l'utilisateur (GPU). Lancer après validation des fiches personnages.
+
+======================================================================
+3D-01 — Brûlure : les bons gestes dans les premières minutes
+======================================================================
+
+A) NARRATION (à envoyer pour l'audio) — 668 mots ≈ 235 s
+
+Une casserole d'eau chaude renversée, une main sur une plaque brûlante : en quelques secondes, la peau est brûlée. Et ce que vous faites dans les premières minutes compte énormément. Bienvenue sur MedEssentiel : la médecine, clairement expliquée. Aujourd'hui : les brûlures et les bons gestes.
+
+Une brûlure est une lésion de la peau, et parfois des tissus plus profonds, causée par la chaleur, un produit chimique, l'électricité ou un rayonnement. Chez nous, la cause la plus fréquente à la maison est la brûlure par liquide chaud ou par flamme, surtout chez le jeune enfant.
+
+Voyons d'abord comment on évalue une brûlure. Il y a trois éléments : la profondeur, l'étendue et la localisation. La profondeur d'abord. Au premier degré, la peau est rouge et douloureuse, sans cloque, comme un coup de soleil. Au deuxième degré, des cloques, des phlyctènes, se forment, et la douleur est vive. Au troisième degré, la brûlure est profonde : la peau peut paraître blanche, brune ou noirâtre, et elle est souvent peu douloureuse, parce que les terminaisons nerveuses sont détruites. Ensuite l'étendue : pour la mesurer rapidement, on utilise la paume de la main de la personne brûlée, doigts compris, qui représente environ un pour cent de sa surface corporelle. Enfin la localisation : le visage, les mains, les pieds, les organes génitaux et les articulations sont des zones plus graves.
+
+Maintenant, les gestes. Premier geste : éloignez la personne de la source de chaleur, et protégez-vous. Si les vêtements sont en feu, étouffez les flammes avec une couverture, ou faites rouler la personne au sol. Deuxième geste : refroidissez. Faites couler de l'eau fraîche, tempérée, sur la brûlure, pendant environ quinze à vingt minutes. Ce refroidissement précoce diminue la douleur et limite la profondeur de la brûlure. Pas d'eau glacée, pas de glace : le froid extrême peut aggraver les lésions. Retirez doucement les vêtements et les bijoux, bagues, bracelets, montre, avant que la zone ne gonfle, sauf s'ils sont collés à la peau : dans ce cas, on ne tire pas, on laisse en place.
+
+Troisième geste : protégez. Après le refroidissement, couvrez la brûlure avec un linge propre ou un pansement non adhésif. À défaut, un film alimentaire propre, posé sans serrer, peut être utilisé en attendant les soins.
+
+Ce qu'il ne faut surtout pas faire. Ne mettez ni beurre, ni huile, ni dentifrice, ni toile d'araignée, ni produit traditionnel sur la brûlure : cela n'aide pas, favorise l'infection et gêne l'évaluation. Ne percez pas les cloques. Ne frottez pas.
+
+Quand faut-il aller aux urgences ? Quand la brûlure est profonde ou blanche ou noire ; plus grande que la paume de la personne ; située sur le visage, les mains, les pieds, les organes génitaux ou une articulation ; provoquée par un produit chimique ou par l'électricité ; ou si la personne est un nourrisson, un jeune enfant, une femme enceinte ou une personne âgée. Appelez aussi les secours si la personne a inhalé de la fumée : toux, voix rauque, suie autour de la bouche ou du nez, difficultés respiratoires. Une brûlure chimique se rince abondamment à l'eau, en retirant les vêtements imprégnés. Pour une brûlure électrique, coupez d'abord le courant, sans toucher la personne tant qu'elle est en contact avec la source.
+
+Pour la douleur, du paracétamol peut être utilisé aux doses habituelles. Pensez enfin à vérifier la vaccination contre le tétanos, car la peau brûlée est une porte d'entrée.
+
+Comment prévenir ? Tournez les manches des casseroles vers l'intérieur, gardez les liquides chauds hors de portée des enfants, ne laissez jamais un enfant seul près d'une cuisinière ou d'un feu, et réglez l'eau chaude du bain.
+
+Retenez : éloigner de la source, refroidir à l'eau tempérée environ vingt minutes, couvrir proprement, ne rien appliquer d'autre, et consulter rapidement si la brûlure est profonde, étendue ou à risque. Quelle question avez-vous ? Posez-la en commentaire.
+
+Cette vidéo est éducative : elle ne remplace pas une consultation ni un avis médical. Abonnez-vous, et à bientôt sur MedEssentiel.
+
+B) PLAN DE SHOTS (14 plans)
+N° | Plan | Décor (kit) | Personnages | Action / caméra | Début de phrase (synchro)
+01 | Hook | maison, cuisine (kizin) | MARC | Casserole renversée, main sur la plaque ; plan serré sur la main rougie, caméra qui tremble | « Une casserole d'eau chaude renversée »
+02 | Intro | urgences, nuit (lopital) | DR RIVIÈRE | Plan buste face caméra, geste « explique » | « Bienvenue sur MedEssentiel »
+03 | Définition | urgences (lopital) | DR RIVIÈRE, SOPHIE | Plan large : la médecin désigne une planche des 3 degrés (cartes 2D en surimpression) | « Une brûlure est une lésion »
+04 | Évaluer : profondeur | urgences (lopital) | DR RIVIÈRE, MARC | Plan taille : la médecin montre la main de Marc ; surimpression 1er / 2e / 3e degré | « Voyons d'abord comment on évalue »
+05 | Évaluer : étendue | urgences (lopital) | DR RIVIÈRE, MARC | Gros plan : paume de la main posée sur le bras (règle de la paume = 1 %) | « Pour la mesurer rapidement »
+06 | Geste 1 : éloigner | cuisine (kizin) | MARC, SOPHIE | Sophie éloigne Marc de la cuisinière, plan large | « Maintenant, les gestes »
+07 | Geste 2 : refroidir | cuisine (kizin) | MARC, SOPHIE | Main de Marc sous l'eau courante ; compteur 15–20 min en surimpression | « Deuxième geste : refroidissez »
+08 | À éviter | urgences (lopital) | DR RIVIÈRE | Plan buste, geste « stop » ; surimpression barrée : beurre, huile, dentifrice | « Ce qu'il ne faut surtout pas faire »
+09 | Geste 3 : couvrir | urgences (lopital) | SOPHIE, MARC | Sophie pose un pansement non adhésif, plan taille | « Troisième geste : protégez »
+10 | Quand aller aux urgences | urgences (lopital) | DR RIVIÈRE | Plan buste, liste de critères en surimpression (carte rouge) | « Quand faut-il aller aux urgences »
+11 | Brûlures chimique / électrique | urgences (lopital) | DR RIVIÈRE | Plan buste, deux cartes en surimpression : rincer / couper le courant | « Une brûlure chimique »
+12 | Prévenir | cuisine (kizin) | MARC | Marc tourne le manche de la casserole vers l'intérieur, plan taille | « Comment prévenir »
+13 | Retenez | urgences (lopital) | DR RIVIÈRE | Plan buste, 5 points en surimpression | « Retenez »
+14 | Fin | urgences (lopital) | DR RIVIÈRE | Plan buste, salut de la main, fondu au noir + disclaimer | « Cette vidéo est éducative »
+
+======================================================================
+3D-02 — Traumatisme crânien : quand faut-il s'inquiéter ?
+======================================================================
+
+A) NARRATION (à envoyer pour l'audio) — 594 mots ≈ 209 s
+
+Une chute de vélo, un choc contre une porte, un ballon reçu en pleine tête : après un coup sur la tête, tout semble parfois normal. Mais certains signes doivent alerter. Bienvenue sur MedEssentiel : la médecine, clairement expliquée. Aujourd'hui : le traumatisme crânien léger.
+
+Un traumatisme crânien est un choc sur la tête. La plupart sont légers. On parle souvent de commotion cérébrale lorsque le choc provoque un dysfonctionnement passager du cerveau, sans lésion visible aux examens d'imagerie habituels. Le cerveau est mobile dans la boîte crânienne : lors d'un choc brutal, il peut être secoué, ce qui perturbe temporairement son fonctionnement.
+
+Quels signes après un choc ? Les signes d'une commotion sont : un mal de tête, des vertiges, des nausées, une sensibilité à la lumière ou au bruit, un trouble de la concentration, une confusion brève, une fatigue, parfois une amnésie de l'événement. Ces symptômes disparaissent souvent en quelques jours à quelques semaines.
+
+Mais il existe des signes d'alerte, qui imposent une consultation en urgence. Une perte de connaissance, même brève. Des vomissements répétés. Une somnolence anormale ou une difficulté à réveiller la personne. Une confusion qui s'aggrave. Un mal de tête de plus en plus intense. Des convulsions. Une faiblesse d'un côté du corps, un trouble de la parole ou de la vue. Un écoulement de sang ou de liquide clair par le nez ou l'oreille. Une pupille plus grande que l'autre. Une plaie importante du crâne, ou une déformation de l'os.
+
+Certaines personnes sont plus à risque : les personnes âgées, celles qui prennent des anticoagulants ou des antiagrégants, celles qui ont un trouble de la coagulation, et celles qui ont consommé de l'alcool ou des drogues, ce qui complique la surveillance. Chez le nourrisson et le jeune enfant, soyez particulièrement vigilant : pleurs inconsolables, refus de manger, vomissements répétés, bosse volumineuse ou enfant anormalement endormi doivent faire consulter. Toute chute de haut, accident de la route ou choc à grande vitesse justifie une évaluation médicale.
+
+Que fait le médecin ? Il examine la personne, vérifie la conscience, la force, la sensibilité et les pupilles. Il décide d'un scanner cérébral selon des règles de décision, qui reposent sur des critères cliniques comme l'âge, les vomissements, les anticoagulants ou l'amnésie. Le scanner n'est pas systématique.
+
+Si tout est rassurant, comment faire à la maison ? Une personne de l'entourage doit rester auprès de la personne blessée et la surveiller pendant les vingt-quatre premières heures, et appeler les secours en cas de signe d'alerte. On peut utiliser du paracétamol en cas de mal de tête. On évite l'alcool, les sports de contact et l'activité intense. Le repos est conseillé les premiers jours, puis la reprise des activités se fait progressivement, selon les symptômes. Une reprise trop précoce du sport expose à un nouveau choc alors que le cerveau n'a pas récupéré, ce qui peut être plus grave. Si les symptômes durent plus de quelques semaines, consultez.
+
+Pour prévenir : le casque à vélo et à moto, la ceinture et le siège enfant en voiture, la sécurisation des escaliers pour les petits enfants.
+
+Retenez : un choc à la tête, même léger, mérite une surveillance ; perte de connaissance, vomissements répétés, somnolence, confusion, convulsions ou faiblesse sont des signes d'alerte ; les personnes sous anticoagulants, les âgés et les jeunes enfants sont plus à risque ; et la reprise du sport doit être progressive. Quelle question avez-vous ? Posez-la en commentaire.
+
+Cette vidéo est éducative : elle ne remplace pas une consultation ni un avis médical. Abonnez-vous, et à bientôt sur MedEssentiel.
+
+B) PLAN DE SHOTS (12 plans)
+N° | Plan | Décor (kit) | Personnages | Action / caméra | Début de phrase (synchro)
+01 | Hook | rue (lari) | MARC | Marc à vélo trébuche, plan large puis chute ; plan serré sur son visage étourdi | « Une chute de vélo »
+02 | Intro | urgences, nuit (lopital) | DR RIVIÈRE | Plan buste face caméra | « Bienvenue sur MedEssentiel »
+03 | Définition | urgences (lopital) | DR RIVIÈRE | Plan taille ; schéma du cerveau dans le crâne (2D en surimpression) | « Un traumatisme crânien est un choc »
+04 | Signes de commotion | urgences (lopital) | MARC, DR RIVIÈRE | Marc assis sur le lit, main sur le front ; la médecin l'interroge | « Quels signes après un choc »
+05 | Signes d'alerte | urgences (lopital) | DR RIVIÈRE | Carte rouge en surimpression : 8 signes d'alerte | « Mais il existe des signes d'alerte »
+06 | Personnes à risque | urgences (lopital) | DR RIVIÈRE, MARC | Plan large ; icônes : âgé, anticoagulant, enfant | « Certaines personnes sont plus à risque »
+07 | Examen | urgences (lopital) | DR RIVIÈRE, MARC | Gros plan : lampe devant les pupilles, plan taille | « Que fait le médecin »
+08 | Surveillance à la maison | chambre (chanm) | MARC, SOPHIE | Marc au lit, Sophie assise près de lui, lampe allumée | « À la maison »
+09 | Reprise progressive | rue (lari) | MARC | Marc marche lentement puis casque posé sur le guidon | « Une reprise trop précoce »
+10 | Prévenir | rue (lari) | MARC | Marc met son casque, plan taille | « Pour prévenir »
+11 | Retenez | urgences (lopital) | DR RIVIÈRE | Plan buste, 4 points en surimpression | « Retenez »
+12 | Fin | urgences (lopital) | DR RIVIÈRE | Salut, fondu au noir + disclaimer | « Cette vidéo est éducative »
+
+======================================================================
+3D-03 — Entorse de cheville : que faire, et quand faire une radio ?
+======================================================================
+
+A) NARRATION (à envoyer pour l'audio) — 584 mots ≈ 206 s
+
+Un pied qui se tord sur un terrain irrégulier, une cheville qui gonfle en quelques minutes : l'entorse de cheville est l'une des blessures les plus fréquentes. Mais faut-il toujours une radio ? Bienvenue sur MedEssentiel : la médecine, clairement expliquée. Aujourd'hui : l'entorse de cheville.
+
+Une entorse est une lésion des ligaments, ces bandes de tissu résistant qui relient les os entre eux et stabilisent l'articulation. À la cheville, le mécanisme classique est l'inversion du pied : la plante du pied se tourne vers l'intérieur, et les ligaments situés sur le côté externe de la cheville sont étirés, voire rompus.
+
+On distingue trois grades. Au grade un, le ligament est simplement étiré : douleur modérée, peu de gonflement, marche possible. Au grade deux, il est partiellement déchiré : gonflement, ecchymose, douleur plus marquée, marche difficile. Au grade trois, la rupture est complète : gonflement important, hématome étendu, instabilité de la cheville.
+
+Quels signes ? Une douleur au moment de l'accident, parfois un craquement, un gonflement rapide, un hématome qui apparaît dans les heures ou les jours suivants, et une difficulté à appuyer sur le pied.
+
+Comment faire la différence avec une fracture ? Les règles d'Ottawa de la cheville aident les médecins à décider d'une radiographie. Une radio est indiquée en cas de douleur au niveau de la cheville ou du pied, associée à l'un de ces signes : une douleur à la pression de l'arrière ou de la pointe de l'os de chaque côté de la cheville, une douleur à la pression de la base du cinquième métatarsien ou de l'os naviculaire, sur le pied, ou une incapacité à faire quatre pas, tout de suite après le traumatisme et au moment de l'examen. En l'absence de ces critères, une fracture est très peu probable, et la radio n'est pas nécessaire.
+
+Que faire dans les premières heures ? On applique des mesures simples. Protéger l'articulation et éviter les efforts. Appliquer du froid, par exemple de la glace dans un linge, pendant quinze à vingt minutes, plusieurs fois par jour, sans poser la glace directement sur la peau. Utiliser une compression, avec une bande ou une attelle, et surélever la jambe pour limiter le gonflement. Des antalgiques comme le paracétamol, ou des anti-inflammatoires s'il n'y a pas de contre-indication, peuvent soulager.
+
+Un point important : il ne faut pas immobiliser longtemps. Pour la plupart des entorses, une mobilisation précoce et une reprise progressive de l'appui améliorent la récupération. Une orthèse ou une attelle de soutien peut aider quelques semaines. Pour les formes plus sévères, un avis spécialisé peut être nécessaire, et la kinésithérapie est utile pour récupérer la mobilité, la force et l'équilibre, ce qu'on appelle la proprioception.
+
+Consultez rapidement en cas de douleur intense, de déformation, d'impossibilité d'appuyer, d'engourdissement ou de pied froid et pâle. Si la douleur persiste après plusieurs semaines, ou si la cheville se dérobe, il peut y avoir une instabilité ou une lésion associée.
+
+Pour prévenir une récidive : renforcer les muscles, travailler l'équilibre, choisir des chaussures adaptées et reprendre le sport progressivement.
+
+Retenez : une entorse est une lésion des ligaments ; les règles d'Ottawa évitent des radios inutiles ; protéger, refroidir, comprimer et surélever dans les premières heures ; remobiliser tôt ; et consulter si la douleur est forte, si l'appui est impossible ou si la cheville reste instable. Quelle question avez-vous ? Posez-la en commentaire.
+
+Cette vidéo est éducative : elle ne remplace pas une consultation ni un avis médical. Abonnez-vous, et à bientôt sur MedEssentiel.
+
+B) PLAN DE SHOTS (12 plans)
+N° | Plan | Décor (kit) | Personnages | Action / caméra | Début de phrase (synchro)
+01 | Hook | terrain / rue (lari) | MARC | Marc court, son pied se tord sur le sol irrégulier, plan serré sur la cheville | « Un pied qui se tord »
+02 | Intro | urgences (lopital) | DR RIVIÈRE | Plan buste face caméra | « Bienvenue sur MedEssentiel »
+03 | Définition | urgences (lopital) | DR RIVIÈRE | Schéma 2D des ligaments de la cheville en surimpression | « Une entorse est une lésion des ligaments »
+04 | 3 grades | urgences (lopital) | DR RIVIÈRE, MARC | Plan taille, 3 cartes grade 1/2/3 | « On distingue trois grades »
+05 | Signes | urgences (lopital) | MARC | Marc assis, cheville gonflée en gros plan | « Quels signes »
+06 | Règles d'Ottawa | urgences (lopital) | DR RIVIÈRE, MARC | La médecin palpe la cheville ; surimpression des points de pression | « Les règles d'Ottawa »
+07 | Premières heures | urgences (lopital) | SOPHIE, MARC | Sophie pose de la glace dans un linge puis une bande de compression | « Que faire dans les premières heures »
+08 | Remobiliser | urgences (lopital) | DR RIVIÈRE, MARC | Marc fait ses premiers pas avec une orthèse, plan large | « Il ne faut pas immobiliser longtemps »
+09 | Quand consulter | urgences (lopital) | DR RIVIÈRE | Carte rouge en surimpression | « Consultez rapidement »
+10 | Prévenir la récidive | rue (lari) | MARC | Marc fait un exercice d'équilibre, plan large | « Pour prévenir une récidive »
+11 | Retenez | urgences (lopital) | DR RIVIÈRE | Plan buste, 5 points | « Retenez »
+12 | Fin | urgences (lopital) | DR RIVIÈRE | Salut, fondu au noir + disclaimer | « Cette vidéo est éducative »
