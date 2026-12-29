@@ -394,3 +394,4 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 - VID-064 BPCO : rendu OK (254,6 s), programmée FB 30/12 12:00Z (6b341ebb4ab170bfebbef730), YT 02/01 12:00Z (6b341ebb33507634224db58a).
 - VID-065 Dépression : rendu OK (237,2 s), programmée FB 30/12 21:30Z (6b3423257d7a043cd4e4d1d9), YT 02/01 21:30Z (6b3423266ddc09b31caed8ab).
 - VID-066 Ostéoporose : rendu OK (231,7 s), programmée FB 31/12 12:00Z (6b34272a9491b992429b578f), YT 03/01 12:00Z (6b34272bc1c9984fe7cfb9a1).
+- VID-068 Glaucome : rendu OK (219,7 s), programmée FB 31/12 21:30Z (6b342b21ae7b870cd06919c1), YT 03/01 21:30Z (6b342b228731904a3eb84d10).
