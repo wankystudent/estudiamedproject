@@ -1667,13 +1667,13 @@
   "niveau_D4": "À valider : traitements de fond",
   "vitesse": 1.0,
   "plateformes": "FB+YT",
-  "date": "",
-  "heure_AST": "",
-  "scheduled_at_utc": "",
-  "lien": "",
-  "statut_production": "Rendu en cours",
-  "statut_miniature": "À créer",
-  "statut_fb": "Non programmée",
-  "statut_yt": "Non programmée"
+  "date": "2027-01-03",
+  "heure_AST": "08:00",
+  "scheduled_at_utc": "FB 2027-01-03T12:00Z / YT 2027-01-06T12:00Z",
+  "lien": "FB 6b344085ec090e7a09df9f54 / YT 6b344086e35f07b40e7c85ca",
+  "statut_production": "Rendu OK",
+  "statut_miniature": "Créée",
+  "statut_fb": "Programmée",
+  "statut_yt": "Programmée"
  }
 ]
