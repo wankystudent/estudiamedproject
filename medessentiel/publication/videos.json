@@ -1467,14 +1467,14 @@
   "niveau_D4": "À valider : critère spirométrique, indications des corticoïdes inhalés, vaccinations",
   "vitesse": 1.0,
   "plateformes": "FB+YT",
-  "date": "",
-  "heure_AST": "",
-  "scheduled_at_utc": "",
-  "lien": "",
-  "statut_production": "Rendu en cours",
-  "statut_miniature": "À créer",
-  "statut_fb": "Non programmée",
-  "statut_yt": "Non programmée"
+  "date": "2026-12-30",
+  "heure_AST": "08:00",
+  "scheduled_at_utc": "FB 2026-12-30T12:00Z / YT 2027-01-02T12:00Z",
+  "lien": "FB 6b341ebb4ab170bfebbef730 / YT 6b341ebb33507634224db58a",
+  "statut_production": "Rendu OK",
+  "statut_miniature": "Créée",
+  "statut_fb": "Programmée",
+  "statut_yt": "Programmée"
  },
  {
   "vid": "VID-065",
