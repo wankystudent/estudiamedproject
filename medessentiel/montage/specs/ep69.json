@@ -1,0 +1,11 @@
+{"ep":"69","nom":"Cirrhose","hook":["Elle reste<br>longtemps<br>silencieuse.","Puis le foie<div style=\"color:#13A8A8;margin-top:12px\">se décompense.</div>"],"titre":"La <span style=\"color:#13A8A8\">cirrhose</span>",
+"cartes":[
+{"ph":"La cirrhose est le stade avancé","chip":"DÉFINITION","titre":"Un foie cicatriciel","rows":[["Fibrose","stade avancé","r"],["Foie","dur, nodulaire","o"],["Veine porte","hypertension portale","t"]]},
+{"ph":"Quelles sont les causes","chip":"CAUSES","titre":"Les grandes causes","rows":[["Alcool","excessif, prolongé","r"],["Hépatites","virales B et C","o"],["Foie gras","stéatopathie métabolique","o"],["Autres","auto-immune, biliaire","t"]]},
+{"ph":"Les signes dépendent du stade","chip":"COMPLICATIONS","titre":"La décompensation","rows":[["Ascite","ventre gonflé","o"],["Ictère","peau et yeux jaunes","o"],["Encéphalopathie","confusion, somnolence","r"],["Varices","vomissements de sang","r"]],"red":true},
+{"ph":"Comment fait-on le diagnostic","chip":"DIAGNOSTIC","titre":"Les examens","rows":[["Prise de sang","bilirubine, albumine, plaquettes","t"],["Échographie","foie irrégulier","t"],["Élastométrie","dureté du foie","g"],["Fibroscopie","recherche des varices","o"]]},
+{"ph":"Que peut-on faire","chip":"TRAITEMENT","titre":"Traiter la cause d'abord","rows":[["Cause","zéro alcool, antiviraux","g"],["Varices","bêtabloquants, ligature","t"],["Ascite","sel modéré, diurétiques","t"],["Cerveau","lactulose","o"]]},
+{"ph":"Quelques précautions à connaître","chip":"PRÉCAUTIONS","titre":"Protéger le foie","rows":[["Médicaments","jamais sans avis","r"],["Paracétamol","dose limitée","o"],["Échographie","tous les 6 mois","t"]]},
+{"ph":"Consultez en urgence","chip":"URGENCE","titre":"Signes d'urgence","rows":[["Vomissements","de sang","r"],["Selles","noires","r"],["Confusion","ou somnolence","r"],["Fièvre","avec ventre gonflé","r"]],"red":true}
+],
+"retenez_titre":"Cinq idées","retenez":[["fibrose avancée du foie","t"],["alcool, hépatites, foie gras","o"],["longtemps silencieuse","o"],["traiter la cause change le pronostic","g"],["sang vomi ou confusion : urgence","r"]],"ph_retenez":"Retenez_:_la_cirrhose","sources":"EASL ; OMS ; recommandations nationales"}

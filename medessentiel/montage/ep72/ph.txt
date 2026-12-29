@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=La_thyroïde_est_une_glande x04=Quelles_sont_les_causes x05=Quels_signes x06=Comment_confirme-t-on x07=Quel_traitement x08=Pourquoi_traiter x09=Que_se_passe-t-il_après_le_traitement x10=Retenez_:_l'hyperthyroïdie x11=Cette_vidéo_est_éducative

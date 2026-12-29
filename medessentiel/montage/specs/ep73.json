@@ -1,0 +1,10 @@
+{"ep":"73","nom":"Polyarthrite rhumatoïde","hook":["Mains raides au réveil,<br>articulations gonflées.","Ce n'est pas toujours<div style=\"color:#13A8A8;margin-top:12px\">de l'arthrose.</div>"],"titre":"La <span style=\"color:#13A8A8\">polyarthrite rhumatoïde</span>",
+"cartes":[
+{"ph":"La polyarthrite rhumatoïde est la plus fréquente","chip":"DÉFINITION","titre":"Une maladie auto-immune","rows":[["Cible","membrane des articulations","r"],["Évolution","destruction cartilage et os","o"],["Plus touchées","les femmes, 30 à 60 ans","t"]]},
+{"ph":"Quels signes doivent alerter","chip":"SIGNES","titre":"Douleur inflammatoire","rows":[["Douleur","la nuit, au repos","o"],["Raideur matinale","> 30 minutes","r"],["Gonflement","petites articulations, symétrique","o"],["Aussi","fatigue","t"]]},
+{"ph":"Comment pose-t-on le diagnostic","chip":"DIAGNOSTIC","titre":"Bilan","rows":[["Sang","CRP, facteur rhumatoïde","t"],["Anti-CCP","assez spécifiques","t"],["Imagerie","radio, échographie, IRM","g"],["Vite","fenêtre d'opportunité","r"]]},
+{"ph":"Comment traite-t-on","chip":"TRAITEMENT","titre":"Viser la rémission","rows":[["Méthotrexate","1 fois par semaine","g"],["Biothérapies","anti-TNF, inhibiteurs JAK","t"],["Corticoïdes","faible dose, courte durée","o"],["Aussi","kiné, arrêt du tabac","t"]]},
+{"ph":"Attention aux infections","chip":"SÉCURITÉ","titre":"Immunité et infections","rows":[["Avant biothérapie","tuberculose, hépatites","r"],["Fièvre sous traitement","consulter","r"],["Méthotrexate","contraception, surveillance","o"]],"red":true},
+{"ph":"Quelques points pratiques","chip":"AU QUOTIDIEN","titre":"Conseils pratiques","rows":[["Traitement","ne pas interrompre","r"],["Activité","natation, marche","g"],["Articulations","orthèses, ergothérapie","t"],["Cœur","tension, cholestérol","o"]]}
+],
+"retenez_titre":"Cinq idées","retenez":[["maladie auto-immune des articulations","t"],["raideur matinale, gonflement symétrique","o"],["traitement précoce","g"],["suivi régulier","t"],["fièvre sous traitement : consulter","r"]],"ph_retenez":"Retenez_:_la_polyarthrite","sources":"EULAR ; recommandations de rhumatologie"}

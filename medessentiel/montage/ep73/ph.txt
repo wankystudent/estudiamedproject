@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=La_polyarthrite_rhumatoïde_est_la_plus_fréquente x04=Quels_signes_doivent_alerter x05=Comment_pose-t-on_le_diagnostic x06=Comment_traite-t-on x07=Attention_aux_infections x08=Quelques_points_pratiques x09=Retenez_:_la_polyarthrite x10=Cette_vidéo_est_éducative

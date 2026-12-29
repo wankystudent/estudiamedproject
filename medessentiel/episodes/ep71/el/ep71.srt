@@ -1,0 +1,524 @@
+1
+00:00:00,000 --> 00:00:01,032
+Un tremblement de la main au repos,
+
+2
+00:00:00,992 --> 00:00:01,990
+des gestes qui deviennent lents,
+
+3
+00:00:01,950 --> 00:00:02,982
+une écriture de plus en plus petite
+
+4
+00:00:02,942 --> 00:00:03,025
+:
+
+5
+00:00:03,216 --> 00:00:07,096
+ces signes évoquent la maladie de Parkinson.
+
+6
+00:00:07,591 --> 00:00:09,449
+Bienvenue sur MedEssentiel :
+
+7
+00:00:09,502 --> 00:00:10,693
+la médecine, clairement expliquée.
+
+8
+00:00:10,964 --> 00:00:11,944
+Aujourd'hui :
+
+9
+00:00:11,998 --> 00:00:12,731
+la maladie de Parkinson.
+
+10
+00:00:13,536 --> 00:00:15,359
+La maladie de Parkinson est une maladie
+
+11
+00:00:15,328 --> 00:00:16,353
+neurodégénérative :
+
+12
+00:00:16,406 --> 00:00:19,010
+certains neurones du cerveau meurent progressivement.
+
+13
+00:00:19,525 --> 00:00:21,080
+Ce sont surtout les neurones de la
+
+14
+00:00:21,036 --> 00:00:23,238
+substance noire, une petite région profonde du
+
+15
+00:00:23,193 --> 00:00:24,945
+cerveau, qui fabriquent la dopamine.
+
+16
+00:00:25,306 --> 00:00:27,554
+La dopamine est un messager chimique indispensable
+
+17
+00:00:27,537 --> 00:00:28,777
+au contrôle des mouvements.
+
+18
+00:00:29,177 --> 00:00:32,372
+Quand elle manque, les mouvements deviennent plus
+
+19
+00:00:32,337 --> 00:00:34,636
+lents, plus raides et moins fluides.
+
+20
+00:00:34,802 --> 00:00:35,414
+La maladie évolue lentement,
+
+21
+00:00:35,375 --> 00:00:35,921
+sur de nombreuses années.
+
+22
+00:00:36,743 --> 00:00:38,483
+Quels sont les signes moteurs principaux ?
+
+23
+00:00:38,630 --> 00:00:39,285
+Trois dominent.
+
+24
+00:00:39,801 --> 00:00:40,950
+Le tremblement de repos :
+
+25
+00:00:41,135 --> 00:00:43,023
+il apparaît quand le membre est immobile,
+
+26
+00:00:42,997 --> 00:00:44,468
+souvent d'un seul côté au début,
+
+27
+00:00:44,434 --> 00:00:45,947
+et diminue pendant le mouvement.
+
+28
+00:00:46,474 --> 00:00:47,353
+La rigidité :
+
+29
+00:00:47,532 --> 00:00:49,588
+une résistance du muscle à la mobilisation
+
+30
+00:00:49,572 --> 00:00:50,053
+passive.
+
+31
+00:00:50,420 --> 00:00:52,933
+Et la bradykinésie, c'est-à-dire la lenteur et
+
+32
+00:00:52,890 --> 00:00:55,252
+la réduction de l'amplitude des mouvements,
+
+33
+00:00:55,236 --> 00:00:56,799
+avec un visage peu expressif,
+
+34
+00:00:56,779 --> 00:00:59,145
+une voix faible, une écriture qui rapetisse,
+
+35
+00:00:59,126 --> 00:01:00,772
+une marche à petits pas avec une
+
+36
+00:01:00,731 --> 00:01:02,680
+diminution du balancement des bras.
+
+37
+00:01:03,072 --> 00:01:05,063
+Plus tard, peuvent apparaître des troubles de
+
+38
+00:01:05,018 --> 00:01:06,198
+l'équilibre et des chutes.
+
+39
+00:01:06,979 --> 00:01:08,822
+La maladie n'est pas seulement motrice.
+
+40
+00:01:08,959 --> 00:01:11,425
+Des signes non moteurs peuvent précéder les
+
+41
+00:01:11,385 --> 00:01:13,662
+symptômes moteurs de plusieurs années :
+
+42
+00:01:13,865 --> 00:01:15,332
+perte de l'odorat, constipation,
+
+43
+00:01:15,315 --> 00:01:17,397
+troubles du sommeil avec des mouvements pendant
+
+44
+00:01:17,365 --> 00:01:18,795
+les rêves, dépression, anxiété.
+
+45
+00:01:19,190 --> 00:01:20,763
+Plus tard, des troubles cognitifs,
+
+46
+00:01:20,739 --> 00:01:22,229
+de la pression artérielle ou de la
+
+47
+00:01:22,185 --> 00:01:23,704
+déglutition peuvent apparaître.
+
+48
+00:01:24,559 --> 00:01:28,479
+Comment pose-t-on le diagnostic ?
+
+49
+00:01:28,621 --> 00:01:29,595
+Il est avant tout clinique :
+
+50
+00:01:30,190 --> 00:01:31,079
+c'est l'examen par un médecin,
+
+51
+00:01:31,043 --> 00:01:32,457
+souvent un neurologue, qui reconnaît le syndrome
+
+52
+00:01:32,420 --> 00:01:34,085
+parkinsonien et sa réponse au traitement dopaminergique.
+
+53
+00:01:34,474 --> 00:01:36,145
+L'imagerie, par exemple l'IRM,
+
+54
+00:01:36,113 --> 00:01:38,268
+sert surtout à éliminer d'autres causes.
+
+55
+00:01:38,756 --> 00:01:40,111
+Dans certains cas douteux,
+
+56
+00:01:40,084 --> 00:01:42,087
+un examen d'imagerie de la dopamine peut
+
+57
+00:01:42,048 --> 00:01:42,428
+aider.
+
+58
+00:01:42,806 --> 00:01:44,921
+Il faut aussi chercher une cause médicamenteuse
+
+59
+00:01:44,907 --> 00:01:45,005
+:
+
+60
+00:01:45,184 --> 00:01:47,349
+certains médicaments, comme les neuroleptiques,
+
+61
+00:01:47,336 --> 00:01:49,811
+peuvent provoquer un syndrome parkinsonien réversible.
+
+62
+00:01:50,610 --> 00:01:51,608
+Quels sont les traitements ?
+
+63
+00:01:52,321 --> 00:01:54,320
+Il n'existe pas aujourd'hui de traitement qui
+
+64
+00:01:54,278 --> 00:01:56,255
+guérisse la maladie ou arrête sa progression,
+
+65
+00:01:56,235 --> 00:01:59,170
+mais plusieurs traitements soulagent efficacement les symptômes.
+
+66
+00:01:59,561 --> 00:02:01,949
+Le médicament le plus efficace est la
+
+67
+00:02:01,906 --> 00:02:04,967
+lévodopa, qui est transformée en dopamine dans
+
+68
+00:02:04,932 --> 00:02:05,709
+le cerveau.
+
+69
+00:02:06,227 --> 00:02:07,990
+D'autres médicaments existent :
+
+70
+00:02:08,205 --> 00:02:10,660
+les agonistes dopaminergiques, des inhibiteurs enzymatiques,
+
+71
+00:02:10,639 --> 00:02:12,012
+comme les inhibiteurs de la MAO-B ou
+
+72
+00:02:11,967 --> 00:02:12,404
+de la COMT.
+
+73
+00:02:12,778 --> 00:02:15,280
+Avec les années, des fluctuations de l'efficacité
+
+74
+00:02:15,265 --> 00:02:16,952
+et des mouvements involontaires,
+
+75
+00:02:16,942 --> 00:02:19,100
+appelés dyskinésies, peuvent apparaître.
+
+76
+00:02:19,489 --> 00:02:21,285
+Dans certains cas bien sélectionnés,
+
+77
+00:02:21,271 --> 00:02:23,022
+la stimulation cérébrale profonde,
+
+78
+00:02:22,997 --> 00:02:24,974
+une électrode implantée dans le cerveau,
+
+79
+00:02:24,947 --> 00:02:26,879
+ou des pompes à médicaments peuvent être
+
+80
+00:02:26,840 --> 00:02:27,419
+proposées.
+
+81
+00:02:28,277 --> 00:02:31,509
+Les traitements non médicamenteux sont essentiels :
+
+82
+00:02:31,693 --> 00:02:33,972
+kinésithérapie, activité physique régulière,
+
+83
+00:02:33,949 --> 00:02:36,002
+orthophonie pour la voix et la déglutition,
+
+84
+00:02:35,985 --> 00:02:39,315
+ergothérapie, soutien psychologique et accompagnement des aidants.
+
+85
+00:02:39,713 --> 00:02:41,407
+Il ne faut pas arrêter brutalement les
+
+86
+00:02:41,364 --> 00:02:42,944
+médicaments, ni sauter des prises,
+
+87
+00:02:42,912 --> 00:02:45,060
+car cela peut provoquer une aggravation sévère.
+
+88
+00:02:45,875 --> 00:02:47,889
+Consultez en cas de tremblement de repos,
+
+89
+00:02:47,856 --> 00:02:49,919
+de lenteur nouvelle ou de chutes répétées.
+
+90
+00:02:50,067 --> 00:02:50,905
+Et attention :
+
+91
+00:02:51,032 --> 00:02:52,521
+tous les tremblements ne sont pas la
+
+92
+00:02:52,476 --> 00:02:53,416
+maladie de Parkinson.
+
+93
+00:02:53,854 --> 00:02:55,649
+Le tremblement essentiel, par exemple,
+
+94
+00:02:55,619 --> 00:02:57,253
+survient surtout lors du mouvement.
+
+95
+00:02:58,103 --> 00:02:59,323
+Quelques conseils pratiques.
+
+96
+00:02:59,610 --> 00:03:01,335
+Pour la marche, des repères visuels au
+
+97
+00:03:01,291 --> 00:03:02,898
+sol, un rythme donné par une musique
+
+98
+00:03:02,866 --> 00:03:04,629
+ou un comptage peuvent aider à franchir
+
+99
+00:03:04,600 --> 00:03:05,256
+les blocages.
+
+100
+00:03:05,647 --> 00:03:07,063
+Pour prévenir les chutes,
+
+101
+00:03:07,035 --> 00:03:08,698
+il faut sécuriser le domicile,
+
+102
+00:03:08,676 --> 00:03:10,789
+éviter les tapis, et utiliser au besoin
+
+103
+00:03:10,758 --> 00:03:11,859
+une aide à la marche.
+
+104
+00:03:12,270 --> 00:03:14,750
+Les prises de médicaments doivent être régulières
+
+105
+00:03:14,729 --> 00:03:15,619
+et à heures fixes,
+
+106
+00:03:15,586 --> 00:03:17,666
+car un retard peut aggraver les symptômes.
+
+107
+00:03:18,052 --> 00:03:20,667
+Les protéines en grande quantité au moment
+
+108
+00:03:20,639 --> 00:03:23,035
+de la prise de lévodopa peuvent réduire
+
+109
+00:03:23,010 --> 00:03:25,499
+son absorption chez certains patients :
+
+110
+00:03:25,881 --> 00:03:26,344
+un avis diététique peut aider.
+
+111
+00:03:26,466 --> 00:03:28,124
+Enfin, l'aidant a aussi besoin de soutien
+
+112
+00:03:28,091 --> 00:03:28,185
+:
+
+113
+00:03:28,303 --> 00:03:30,213
+des associations de patients et de familles
+
+114
+00:03:30,184 --> 00:03:31,593
+existent dans de nombreux pays.
+
+115
+00:03:32,427 --> 00:03:33,064
+Retenez :
+
+116
+00:03:33,278 --> 00:03:34,844
+la maladie de Parkinson vient d'un manque
+
+117
+00:03:34,807 --> 00:03:35,335
+de dopamine ;
+
+118
+00:03:35,287 --> 00:03:36,635
+elle associe tremblement de repos,
+
+119
+00:03:36,598 --> 00:03:37,432
+rigidité et lenteur ;
+
+120
+00:03:37,384 --> 00:03:38,991
+elle comporte aussi des signes non moteurs
+
+121
+00:03:38,956 --> 00:03:39,048
+;
+
+122
+00:03:39,000 --> 00:03:40,878
+les traitements soulagent mais ne guérissent pas
+
+123
+00:03:40,835 --> 00:03:40,926
+;
+
+124
+00:03:40,878 --> 00:03:42,477
+et la rééducation est une part essentielle
+
+125
+00:03:42,451 --> 00:03:43,272
+de la prise en charge.
+
+126
+00:03:43,630 --> 00:03:47,632
+Quelle question avez-vous ?
+
+127
+00:03:47,965 --> 00:03:48,956
+Posez-la en commentaire.
+
+128
+00:03:49,763 --> 00:03:51,207
+Cette vidéo est éducative :
+
+129
+00:03:51,432 --> 00:03:53,344
+elle ne remplace pas une consultation ni
+
+130
+00:03:53,299 --> 00:03:54,096
+un avis médical.
+
+131
+00:03:54,539 --> 00:03:57,166
+Abonnez-vous, et à bientôt sur MedEssentiel.
+

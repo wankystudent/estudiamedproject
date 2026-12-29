@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=La_cirrhose_est_le_stade_avancé x04=Quelles_sont_les_causes x05=Les_signes_dépendent_du_stade x06=Comment_fait-on_le_diagnostic x07=Que_peut-on_faire x08=Quelques_précautions_à_connaître x09=Consultez_en_urgence x10=Retenez_:_la_cirrhose x11=Cette_vidéo_est_éducative

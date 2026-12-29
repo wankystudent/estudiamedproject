@@ -1,0 +1,500 @@
+1
+00:00:00,000 --> 00:00:02,137
+Un cœur qui s'emballe de façon irrégulière,
+
+2
+00:00:02,121 --> 00:00:03,578
+parfois sans aucun symptôme,
+
+3
+00:00:03,554 --> 00:00:06,218
+et pourtant un risque d'accident vasculaire cérébral
+
+4
+00:00:06,191 --> 00:00:06,296
+:
+
+5
+00:00:06,718 --> 00:00:08,255
+voilà la fibrillation atriale.
+
+6
+00:00:08,534 --> 00:00:10,170
+Bienvenue sur MedEssentiel :
+
+7
+00:00:10,224 --> 00:00:11,351
+la médecine, clairement expliquée.
+
+8
+00:00:11,670 --> 00:00:13,390
+Aujourd'hui :
+
+9
+00:00:14,178 --> 00:00:18,438
+la fibrillation atriale.
+
+10
+00:00:18,899 --> 00:00:19,296
+La fibrillation atriale est le trouble du
+
+11
+00:00:19,247 --> 00:00:19,694
+rythme cardiaque soutenu le plus fréquent chez
+
+12
+00:00:19,646 --> 00:00:19,781
+l'adulte.
+
+13
+00:00:19,999 --> 00:00:21,798
+Normalement, le cœur bat sous l'impulsion d'un
+
+14
+00:00:21,757 --> 00:00:22,886
+signal électrique régulier.
+
+15
+00:00:23,278 --> 00:00:24,601
+Dans la fibrillation atriale,
+
+16
+00:00:24,570 --> 00:00:27,101
+les oreillettes, c'est-à-dire les cavités supérieures du
+
+17
+00:00:27,055 --> 00:00:29,218
+cœur, sont parcourues par une activité électrique
+
+18
+00:00:29,193 --> 00:00:29,809
+désordonnée.
+
+19
+00:00:30,225 --> 00:00:33,354
+Elles ne se contractent plus efficacement,
+
+20
+00:00:33,360 --> 00:00:37,260
+et les ventricules reçoivent des signaux irréguliers
+
+21
+00:00:37,257 --> 00:00:37,387
+:
+
+22
+00:00:38,214 --> 00:00:38,747
+le pouls devient irrégulier,
+
+23
+00:00:38,708 --> 00:00:39,027
+souvent rapide.
+
+24
+00:00:39,194 --> 00:00:40,860
+Qui est concerné ?
+
+25
+00:00:41,096 --> 00:00:43,517
+Sa fréquence augmente avec l'âge.
+
+26
+00:00:43,668 --> 00:00:46,411
+Les facteurs favorisants sont l'hypertension artérielle,
+
+27
+00:00:46,390 --> 00:00:48,641
+l'insuffisance cardiaque, les valvulopathies,
+
+28
+00:00:48,631 --> 00:00:50,635
+le diabète, l'obésité, l'apnée du sommeil,
+
+29
+00:00:50,606 --> 00:00:52,340
+la consommation excessive d'alcool,
+
+30
+00:00:52,314 --> 00:00:55,024
+l'hyperthyroïdie, et certaines maladies aiguës comme une
+
+31
+00:00:54,982 --> 00:00:56,286
+infection ou une chirurgie.
+
+32
+00:00:57,132 --> 00:00:58,055
+Quels sont les signes ?
+
+33
+00:00:58,363 --> 00:01:00,766
+Palpitations, sensation de cœur irrégulier,
+
+34
+00:01:00,750 --> 00:01:04,622
+essoufflement, fatigue, étourdissements, parfois douleur thoracique.
+
+35
+00:01:05,094 --> 00:01:07,472
+Mais beaucoup de personnes n'ont aucun symptôme,
+
+36
+00:01:07,447 --> 00:01:09,383
+et la maladie est découverte par hasard,
+
+37
+00:01:09,353 --> 00:01:10,224
+lors d'un examen.
+
+38
+00:01:10,607 --> 00:01:13,099
+Le diagnostic repose sur l'électrocardiogramme :
+
+39
+00:01:13,281 --> 00:01:15,154
+il montre l'absence d'onde P régulière et
+
+40
+00:01:15,110 --> 00:01:17,380
+des intervalles irréguliers entre les complexes.
+
+41
+00:01:17,865 --> 00:01:19,081
+Si la crise est passagère,
+
+42
+00:01:19,058 --> 00:01:21,205
+un enregistrement prolongé, comme un Holter,
+
+43
+00:01:21,174 --> 00:01:22,225
+peut être nécessaire.
+
+44
+00:01:23,049 --> 00:01:24,038
+Pourquoi est-ce important ?
+
+45
+00:01:24,290 --> 00:01:25,484
+Parce que le sang stagne dans les
+
+46
+00:01:25,440 --> 00:01:26,963
+oreillettes et peut former des caillots.
+
+47
+00:01:27,498 --> 00:01:29,317
+Un caillot peut migrer vers le cerveau
+
+48
+00:01:29,287 --> 00:01:32,101
+et provoquer un accident vasculaire cérébral ischémique.
+
+49
+00:01:32,450 --> 00:01:35,427
+La fibrillation atriale augmente nettement ce risque.
+
+50
+00:01:35,805 --> 00:01:38,541
+D'où l'enjeu majeur du traitement :
+
+51
+00:01:38,596 --> 00:01:39,543
+prévenir les accidents vasculaires cérébraux.
+
+52
+00:01:40,374 --> 00:01:45,909
+Comment évalue-t-on le risque ?
+
+53
+00:01:46,437 --> 00:01:47,545
+Avec un score comme le CHA2DS2-VASc,
+
+54
+00:01:47,518 --> 00:01:48,946
+qui tient compte de l'insuffisance cardiaque,
+
+55
+00:01:48,913 --> 00:01:49,824
+de l'hypertension, de l'âge,
+
+56
+00:01:49,785 --> 00:01:50,870
+du diabète, d'un antécédent d'AVC,
+
+57
+00:01:50,831 --> 00:01:51,953
+d'une maladie vasculaire et du sexe.
+
+58
+00:01:52,130 --> 00:01:53,256
+Plus le score est élevé,
+
+59
+00:01:53,222 --> 00:01:55,205
+plus l'anticoagulation est recommandée.
+
+60
+00:01:55,469 --> 00:01:59,150
+Les anticoagulants oraux, notamment les anticoagulants oraux
+
+61
+00:01:59,117 --> 00:02:01,849
+directs, réduisent fortement le risque d'AVC,
+
+62
+00:02:01,819 --> 00:02:03,791
+au prix d'un risque de saignement,
+
+63
+00:02:03,778 --> 00:02:05,415
+qui est évalué et surveillé.
+
+64
+00:02:06,028 --> 00:02:09,222
+L'aspirine n'est pas considérée comme une bonne
+
+65
+00:02:09,191 --> 00:02:12,080
+alternative pour la prévention des AVC dans
+
+66
+00:02:12,045 --> 00:02:12,909
+ce contexte.
+
+67
+00:02:13,769 --> 00:02:15,499
+Le deuxième volet est le contrôle du
+
+68
+00:02:15,454 --> 00:02:15,771
+cœur.
+
+69
+00:02:16,272 --> 00:02:18,340
+On peut ralentir la fréquence cardiaque avec
+
+70
+00:02:18,301 --> 00:02:20,961
+des bêtabloquants, certains inhibiteurs calciques ou la
+
+71
+00:02:20,917 --> 00:02:21,423
+digoxine.
+
+72
+00:02:21,824 --> 00:02:23,313
+On peut aussi chercher à rétablir le
+
+73
+00:02:23,268 --> 00:02:25,178
+rythme normal, par un choc électrique externe
+
+74
+00:02:25,145 --> 00:02:26,845
+sous anesthésie, appelé cardioversion,
+
+75
+00:02:26,829 --> 00:02:28,429
+par des médicaments antiarythmiques,
+
+76
+00:02:28,417 --> 00:02:29,264
+ou par une ablation,
+
+77
+00:02:29,235 --> 00:02:30,534
+un geste qui détruit les zones à
+
+78
+00:02:30,487 --> 00:02:31,432
+l'origine du trouble.
+
+79
+00:02:31,623 --> 00:02:34,214
+Le choix dépend des symptômes,
+
+80
+00:02:34,214 --> 00:02:36,909
+de l'âge et des autres maladies.
+
+81
+00:02:37,770 --> 00:02:39,621
+Le troisième volet, souvent oublié,
+
+82
+00:02:39,592 --> 00:02:41,440
+est de traiter les causes et facteurs
+
+83
+00:02:41,413 --> 00:02:41,989
+associés :
+
+84
+00:02:42,102 --> 00:02:43,931
+contrôler la tension, perdre du poids,
+
+85
+00:02:43,897 --> 00:02:46,102
+réduire l'alcool, traiter l'apnée du sommeil,
+
+86
+00:02:46,074 --> 00:02:48,164
+pratiquer une activité physique régulière.
+
+87
+00:02:48,966 --> 00:02:50,804
+Consultez en urgence si vous avez une
+
+88
+00:02:50,763 --> 00:02:52,244
+faiblesse d'un côté du corps,
+
+89
+00:02:52,211 --> 00:02:53,400
+un trouble de la parole,
+
+90
+00:02:53,370 --> 00:02:54,446
+une bouche qui dévie,
+
+91
+00:02:54,414 --> 00:02:56,428
+une douleur thoracique, un malaise ou un
+
+92
+00:02:56,384 --> 00:02:57,738
+essoufflement important.
+
+93
+00:02:57,992 --> 00:02:58,842
+Pour un AVC, chaque minute compte.
+
+94
+00:02:58,991 --> 00:03:02,964
+Quelques idées reçues méritent d'être corrigées.
+
+95
+00:03:03,573 --> 00:03:05,858
+Non, une fibrillation atriale qui ne donne
+
+96
+00:03:05,823 --> 00:03:07,683
+aucun symptôme n'est pas anodine :
+
+97
+00:03:07,891 --> 00:03:10,316
+le risque d'AVC existe même sans palpitations.
+
+98
+00:03:10,711 --> 00:03:10,943
+Non, un pouls irrégulier n'est pas toujours
+
+99
+00:03:10,895 --> 00:03:11,059
+une fibrillation atriale :
+
+100
+00:03:11,182 --> 00:03:13,958
+seul l'électrocardiogramme permet de trancher.
+
+101
+00:03:14,109 --> 00:03:14,948
+Et non, une fois la crise passée,
+
+102
+00:03:14,908 --> 00:03:15,991
+on ne peut pas arrêter l'anticoagulant de
+
+103
+00:03:15,944 --> 00:03:16,259
+soi-même :
+
+104
+00:03:16,628 --> 00:03:21,169
+la décision dépend du risque embolique,
+
+105
+00:03:21,186 --> 00:03:23,314
+pas des symptômes.
+
+106
+00:03:23,746 --> 00:03:26,557
+Sous anticoagulant, signalez-le à tout soignant avant
+
+107
+00:03:26,521 --> 00:03:28,375
+un geste ou une extraction dentaire,
+
+108
+00:03:28,352 --> 00:03:30,673
+et consultez en cas de saignement inhabituel.
+
+109
+00:03:31,153 --> 00:03:33,183
+La surveillance régulière du traitement,
+
+110
+00:03:33,164 --> 00:03:34,549
+de la fonction rénale et de la
+
+111
+00:03:34,505 --> 00:03:36,113
+tension fait partie de la prise en
+
+112
+00:03:36,069 --> 00:03:36,490
+charge.
+
+113
+00:03:37,311 --> 00:03:37,659
+Retenez :
+
+114
+00:03:37,711 --> 00:03:40,130
+la fibrillation atriale est un rythme irrégulier
+
+115
+00:03:40,108 --> 00:03:41,012
+des oreillettes ;
+
+116
+00:03:40,964 --> 00:03:42,438
+elle peut être sans symptôme ;
+
+117
+00:03:42,391 --> 00:03:43,979
+son danger principal est l'AVC ;
+
+118
+00:03:43,932 --> 00:03:45,749
+les anticoagulants le préviennent ;
+
+119
+00:03:45,702 --> 00:03:47,444
+et il faut traiter aussi les causes.
+
+120
+00:03:47,684 --> 00:03:48,568
+Quelle question avez-vous ?
+
+121
+00:03:48,954 --> 00:03:50,065
+Posez-la en commentaire.
+
+122
+00:03:50,892 --> 00:03:52,333
+Cette vidéo est éducative :
+
+123
+00:03:52,504 --> 00:03:55,178
+elle ne remplace pas une consultation ni
+
+124
+00:03:55,136 --> 00:03:56,239
+un avis médical.
+
+125
+00:03:56,497 --> 00:03:58,408
+Abonnez-vous, et à bientôt sur MedEssentiel.
+

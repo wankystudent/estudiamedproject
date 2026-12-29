@@ -1,0 +1,11 @@
+{"ep":"72","nom":"Hyperthyroïdie","hook":["Vous perdez du poids,<br>le cœur s'emballe.","Et si c'était<div style=\"color:#13A8A8;margin-top:12px\">la thyroïde ?</div>"],"titre":"L'<span style=\"color:#13A8A8\">hyperthyroïdie</span>",
+"cartes":[
+{"ph":"La thyroïde est une glande","chip":"DÉFINITION","titre":"Trop d'hormones","rows":[["Thyroïde","glande à la base du cou","t"],["Hormones","règlent le métabolisme","t"],["Excès","tout va en accéléré","r"]]},
+{"ph":"Quelles sont les causes","chip":"CAUSES","titre":"Les causes","rows":[["Basedow","auto-immune, la plus fréquente","r"],["Nodules","sécrétion autonome","o"],["Thyroïdites","libération temporaire","t"],["Excès d'iode","amiodarone","o"]]},
+{"ph":"Quels signes","chip":"SIGNES","titre":"Un organisme accéléré","rows":[["Poids","perte malgré l'appétit","o"],["Cœur","palpitations, tachycardie","r"],["Chaleur","sueurs, tremblements","o"],["Humeur","nervosité, insomnie","o"]]},
+{"ph":"Comment confirme-t-on","chip":"DIAGNOSTIC","titre":"La prise de sang","rows":[["TSH","basse","t"],["T4 libre","élevée","r"],["Anticorps","anti-récepteur TSH","o"],["Imagerie","échographie, scintigraphie","g"]]},
+{"ph":"Quel traitement","chip":"TRAITEMENT","titre":"Selon la cause","rows":[["Antithyroïdiens","freinent la production","g"],["Bêtabloquants","palpitations, tremblement","t"],["Si besoin","iode radioactif, chirurgie","t"],["Attention","fièvre : consulter vite","r"]]},
+{"ph":"Pourquoi traiter","chip":"RISQUES","titre":"Si on ne traite pas","rows":[["Rythme","fibrillation atriale","r"],["Cœur","insuffisance cardiaque","r"],["Os","fragilité","o"],["Urgence","crise thyrotoxique","r"]],"red":true},
+{"ph":"Que se passe-t-il après le traitement","chip":"SUIVI","titre":"Après le traitement","rows":[["Basedow","rechutes possibles","o"],["Après iode ou chirurgie","lévothyroxine à vie","t"],["Tabac","aggrave les yeux","r"],["Iode, algues","jamais sans avis","r"]]}
+],
+"retenez_titre":"Cinq idées","retenez":[["excès d'hormones thyroïdiennes","t"],["Basedow : première cause","o"],["TSH basse + T4 libre haute","t"],["traitements efficaces","g"],["fièvre sous traitement : consulter","r"]],"ph_retenez":"Retenez_:_l'hyperthyroïdie","sources":"ATA / ETA ; OMS ; recommandations nationales"}

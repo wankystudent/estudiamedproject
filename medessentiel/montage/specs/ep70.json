@@ -1,0 +1,13 @@
+{"ep":"70","nom":"Fibrillation atriale","hook":["Un cœur<br>qui s'emballe,<br>de façon irrégulière.","Le vrai risque :<div style=\"color:#13A8A8;margin-top:12px\">l'AVC.</div>"],"titre":"La <span style=\"color:#13A8A8\">fibrillation atriale</span>",
+"cartes":[
+{"ph":"La fibrillation atriale est le trouble","chip":"DÉFINITION","titre":"Des oreillettes désordonnées","rows":[["Oreillettes","activité désordonnée","r"],["Pouls","irrégulier, souvent rapide","o"],["Fréquence","trouble du rythme le plus courant","t"]]},
+{"ph":"Qui est concerné","chip":"FACTEURS","titre":"Qui est concerné","rows":[["Âge","fréquence croissante","t"],["Cœur","hypertension, insuffisance, valvulopathie","o"],["Métabolisme","diabète, obésité, apnée","o"],["Autres","alcool, hyperthyroïdie","r"]]},
+{"ph":"Quels sont les signes","chip":"SIGNES","titre":"Parfois aucun signe","rows":[["Palpitations","cœur irrégulier","t"],["Essoufflement","fatigue, vertiges","o"],["Parfois","aucun symptôme","r"],["Diagnostic","électrocardiogramme","g"]]},
+{"ph":"Pourquoi est-ce important","chip":"LE RISQUE","titre":"Le danger : l'AVC","rows":[["Sang","stagne dans les oreillettes","o"],["Caillot","peut migrer au cerveau","r"],["Résultat","AVC ischémique","r"]],"red":true},
+{"ph":"Comment évalue-t-on le risque","chip":"PRÉVENIR L'AVC","titre":"Anticoaguler","rows":[["Score","CHA2DS2-VASc","t"],["Anticoagulants","oraux (AOD)","g"],["Saignement","évalué et surveillé","o"],["Aspirine","pas une bonne alternative","r"]]},
+{"ph":"Le deuxième volet","chip":"CONTRÔLER LE CŒUR","titre":"Fréquence ou rythme","rows":[["Ralentir","bêtabloquants, digoxine","t"],["Rétablir","cardioversion, médicaments","g"],["Ablation","zones responsables","t"]]},
+{"ph":"Le troisième volet","chip":"CAUSES ASSOCIÉES","titre":"Traiter les facteurs","rows":[["Tension","à contrôler","t"],["Poids","à réduire","g"],["Alcool","à limiter","r"],["Apnée du sommeil","à traiter","o"]]},
+{"ph":"Consultez en urgence","chip":"URGENCE","titre":"Signes d'AVC","rows":[["Faiblesse","d'un côté du corps","r"],["Parole","trouble, bouche qui dévie","r"],["Cœur","douleur thoracique, malaise","r"],["Action","appelez les secours","r"]],"red":true},
+{"ph":"Quelques idées reçues","chip":"IDÉES REÇUES","titre":"À corriger","rows":[["Sans symptôme","pas anodin","r"],["Pouls irrégulier","l'ECG tranche","t"],["Anticoagulant","ne pas arrêter seul","o"]]}
+],
+"retenez_titre":"Cinq idées","retenez":[["rythme irrégulier des oreillettes","t"],["peut être sans symptôme","o"],["danger principal : l'AVC","r"],["les anticoagulants le préviennent","g"],["traiter aussi les causes","g"]],"ph_retenez":"Retenez_:_la_fibrillation","sources":"ESC ; OMS ; recommandations nationales"}

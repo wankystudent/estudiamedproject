@@ -1,0 +1,472 @@
+1
+00:00:00,000 --> 00:00:01,260
+Des mains raides au réveil,
+
+2
+00:00:01,229 --> 00:00:03,241
+des articulations gonflées des deux côtés,
+
+3
+00:00:03,207 --> 00:00:04,537
+une fatigue qui s'installe :
+
+4
+00:00:04,682 --> 00:00:05,984
+ce n'est pas toujours de l'arthrose.
+
+5
+00:00:06,287 --> 00:00:08,341
+Ce peut être une polyarthrite rhumatoïde.
+
+6
+00:00:08,609 --> 00:00:10,060
+Bienvenue sur MedEssentiel :
+
+7
+00:00:10,247 --> 00:00:10,897
+la médecine, clairement expliquée.
+
+8
+00:00:11,095 --> 00:00:11,988
+Aujourd'hui :
+
+9
+00:00:12,375 --> 00:00:14,667
+la polyarthrite rhumatoïde.
+
+10
+00:00:15,554 --> 00:00:17,843
+La polyarthrite rhumatoïde est la plus fréquente
+
+11
+00:00:17,817 --> 00:00:20,631
+des maladies inflammatoires chroniques des articulations.
+
+12
+00:00:21,222 --> 00:00:26,708
+C'est une maladie auto-immune :
+
+13
+00:00:27,231 --> 00:00:27,630
+le système immunitaire s'attaque à la membrane
+
+14
+00:00:27,584 --> 00:00:27,962
+qui tapisse l'intérieur des articulations,
+
+15
+00:00:27,919 --> 00:00:28,070
+la synoviale.
+
+16
+00:00:28,422 --> 00:00:29,832
+Elle s'enflamme et s'épaissit,
+
+17
+00:00:29,811 --> 00:00:31,596
+puis peut détruire le cartilage et l'os.
+
+18
+00:00:31,801 --> 00:00:33,851
+Sans traitement, les déformations et le handicap
+
+19
+00:00:33,820 --> 00:00:34,754
+peuvent s'installer.
+
+20
+00:00:35,332 --> 00:00:36,953
+Elle touche plus souvent les femmes,
+
+21
+00:00:36,921 --> 00:00:38,796
+et débute souvent entre trente et soixante
+
+22
+00:00:38,766 --> 00:00:39,011
+ans.
+
+23
+00:00:39,843 --> 00:00:41,160
+Quels signes doivent alerter ?
+
+24
+00:00:41,356 --> 00:00:44,715
+Des douleurs articulaires de type inflammatoire :
+
+25
+00:00:44,897 --> 00:00:45,895
+elles réveillent la nuit et sont plus
+
+26
+00:00:45,851 --> 00:00:46,600
+fortes au repos et le matin.
+
+27
+00:00:47,082 --> 00:00:48,634
+Une raideur matinale prolongée,
+
+28
+00:00:48,611 --> 00:00:50,223
+souvent de plus de trente minutes.
+
+29
+00:00:50,577 --> 00:00:52,786
+Un gonflement des articulations,
+
+30
+00:00:52,789 --> 00:00:55,790
+surtout les petites articulations des mains,
+
+31
+00:00:55,763 --> 00:00:58,624
+comme les poignets et les articulations des
+
+32
+00:00:58,585 --> 00:00:59,985
+doigts, et des pieds,
+
+33
+00:00:59,958 --> 00:01:02,177
+de façon typiquement symétrique,
+
+34
+00:01:02,169 --> 00:01:04,637
+c'est-à-dire des deux côtés du corps.
+
+35
+00:01:05,034 --> 00:01:06,719
+S'y ajoutent souvent une fatigue,
+
+36
+00:01:06,692 --> 00:01:08,036
+parfois une fièvre légère,
+
+37
+00:01:08,006 --> 00:01:09,057
+une perte d'appétit.
+
+38
+00:01:09,299 --> 00:01:10,987
+Contrairement à l'arthrose, où la douleur augmente
+
+39
+00:01:10,952 --> 00:01:12,080
+avec l'effort et diminue au repos,
+
+40
+00:01:12,042 --> 00:01:13,629
+ici la douleur inflammatoire s'améliore avec le
+
+41
+00:01:13,582 --> 00:01:13,989
+mouvement.
+
+42
+00:01:14,304 --> 00:01:16,884
+Comment pose-t-on le diagnostic ?
+
+43
+00:01:17,267 --> 00:01:18,489
+Par l'examen d'un médecin,
+
+44
+00:01:18,459 --> 00:01:19,647
+avec des analyses de sang :
+
+45
+00:01:19,795 --> 00:01:21,954
+les marqueurs d'inflammation comme la CRP,
+
+46
+00:01:21,915 --> 00:01:24,114
+et des anticorps comme le facteur rhumatoïde
+
+47
+00:01:24,092 --> 00:01:25,434
+et les anticorps anti-CCP.
+
+48
+00:01:25,828 --> 00:01:27,492
+Ces derniers sont assez spécifiques.
+
+49
+00:01:27,686 --> 00:01:29,691
+L'imagerie, radiographies, échographie ou IRM,
+
+50
+00:01:29,650 --> 00:01:30,476
+évalue les lésions.
+
+51
+00:01:31,091 --> 00:01:34,238
+Il est important de consulter vite :
+
+52
+00:01:34,433 --> 00:01:35,298
+un traitement débuté tôt,
+
+53
+00:01:35,256 --> 00:01:36,450
+dans les premiers mois de la maladie,
+
+54
+00:01:36,415 --> 00:01:37,530
+améliore nettement le pronostic.
+
+55
+00:01:37,854 --> 00:01:39,535
+On parle de fenêtre d'opportunité.
+
+56
+00:01:40,395 --> 00:01:41,184
+Comment traite-t-on ?
+
+57
+00:01:41,411 --> 00:01:42,951
+L'objectif est la rémission,
+
+58
+00:01:42,931 --> 00:01:44,678
+ou au moins une faible activité de
+
+59
+00:01:44,634 --> 00:01:46,563
+la maladie, avec un suivi régulier et
+
+60
+00:01:46,519 --> 00:01:48,056
+un ajustement du traitement.
+
+61
+00:01:48,439 --> 00:01:50,448
+Le traitement de fond de première intention
+
+62
+00:01:50,422 --> 00:01:52,099
+est le plus souvent le méthotrexate,
+
+63
+00:01:52,084 --> 00:01:53,292
+pris une fois par semaine,
+
+64
+00:01:53,263 --> 00:01:54,418
+avec de l'acide folique.
+
+65
+00:01:54,929 --> 00:01:56,801
+Il demande une surveillance biologique,
+
+66
+00:01:56,780 --> 00:01:58,234
+et une contraception efficace,
+
+67
+00:01:58,208 --> 00:02:00,400
+car il est contre-indiqué pendant la grossesse.
+
+68
+00:02:00,777 --> 00:02:02,189
+Si la maladie reste active,
+
+69
+00:02:02,160 --> 00:02:03,944
+on peut ajouter ou changer pour des
+
+70
+00:02:03,903 --> 00:02:05,729
+biothérapies, comme les anti-TNF,
+
+71
+00:02:05,706 --> 00:02:07,421
+ou des traitements ciblés oraux,
+
+72
+00:02:07,390 --> 00:02:08,630
+les inhibiteurs de JAK,
+
+73
+00:02:08,592 --> 00:02:11,365
+dont l'usage demande des précautions particulières.
+
+74
+00:02:11,751 --> 00:02:14,184
+Les corticoïdes sont utilisés à faible dose
+
+75
+00:02:14,147 --> 00:02:16,434
+et sur de courtes périodes pour contrôler
+
+76
+00:02:16,413 --> 00:02:19,665
+les poussées, et les anti-inflammatoires non stéroïdiens
+
+77
+00:02:19,651 --> 00:02:22,576
+pour soulager, avec leurs précautions habituelles.
+
+78
+00:02:22,811 --> 00:02:25,445
+La kinésithérapie, l'activité physique adaptée et l'arrêt
+
+79
+00:02:25,413 --> 00:02:26,734
+du tabac, qui est un facteur de
+
+80
+00:02:26,689 --> 00:02:28,826
+risque et d'aggravation, complètent la prise en
+
+81
+00:02:28,781 --> 00:02:29,170
+charge.
+
+82
+00:02:29,999 --> 00:02:31,211
+Attention aux infections :
+
+83
+00:02:31,361 --> 00:02:35,477
+certains traitements diminuent les défenses immunitaires.
+
+84
+00:02:35,763 --> 00:02:37,369
+Avant une biothérapie, on recherche par exemple
+
+85
+00:02:37,332 --> 00:02:38,705
+une tuberculose latente ou une hépatite.
+
+86
+00:02:38,995 --> 00:02:41,008
+Une fièvre sous traitement doit faire consulter.
+
+87
+00:02:41,843 --> 00:02:42,956
+Quelques points pratiques.
+
+88
+00:02:43,244 --> 00:02:46,070
+Les poussées peuvent être déclenchées par une
+
+89
+00:02:46,031 --> 00:02:48,292
+infection ou un arrêt du traitement :
+
+90
+00:02:48,687 --> 00:02:50,515
+ne l'interrompez pas sans avis.
+
+91
+00:02:50,669 --> 00:02:52,955
+L'activité physique adaptée, la natation,
+
+92
+00:02:52,932 --> 00:02:54,793
+la marche, aide à garder la mobilité
+
+93
+00:02:54,768 --> 00:02:56,007
+et la force musculaire.
+
+94
+00:02:56,211 --> 00:02:57,936
+Les semelles, les orthèses et les conseils
+
+95
+00:02:57,905 --> 00:03:00,331
+d'ergothérapie protègent les articulations au quotidien.
+
+96
+00:03:00,866 --> 00:03:03,780
+La maladie augmente aussi le risque cardiovasculaire
+
+97
+00:03:03,781 --> 00:03:03,891
+:
+
+98
+00:03:03,944 --> 00:03:05,566
+il faut donc surveiller la tension,
+
+99
+00:03:05,537 --> 00:03:07,164
+le cholestérol et arrêter de fumer.
+
+100
+00:03:07,516 --> 00:03:09,828
+La polyarthrite rhumatoïde n'est pas une maladie
+
+101
+00:03:09,797 --> 00:03:11,199
+de la vieillesse, et elle ne se
+
+102
+00:03:11,154 --> 00:03:12,396
+résume pas à de la douleur :
+
+103
+00:03:12,852 --> 00:03:14,272
+la fatigue est un symptôme à part
+
+104
+00:03:14,232 --> 00:03:16,153
+entière, qu'il faut signaler à son médecin.
+
+105
+00:03:16,934 --> 00:03:21,236
+Retenez :
+
+106
+00:03:21,451 --> 00:03:23,568
+la polyarthrite rhumatoïde est une maladie auto-immune
+
+107
+00:03:23,542 --> 00:03:24,330
+des articulations ;
+
+108
+00:03:24,282 --> 00:03:25,693
+elle donne douleurs inflammatoires,
+
+109
+00:03:25,676 --> 00:03:27,758
+raideur matinale et gonflement symétrique des petites
+
+110
+00:03:27,723 --> 00:03:28,381
+articulations ;
+
+111
+00:03:28,333 --> 00:03:30,254
+un traitement précoce protège les articulations ;
+
+112
+00:03:30,206 --> 00:03:31,707
+et un suivi régulier est indispensable.
+
+113
+00:03:31,943 --> 00:03:32,948
+Quelle question avez-vous ?
+
+114
+00:03:33,160 --> 00:03:34,168
+Posez-la en commentaire.
+
+115
+00:03:34,990 --> 00:03:36,412
+Cette vidéo est éducative :
+
+116
+00:03:36,594 --> 00:03:39,153
+elle ne remplace pas une consultation ni
+
+117
+00:03:39,110 --> 00:03:40,166
+un avis médical.
+
+118
+00:03:40,422 --> 00:03:42,358
+Abonnez-vous, et à bientôt sur MedEssentiel.
+

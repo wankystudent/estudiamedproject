@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=La_fibrillation_atriale_est_le_trouble x04=Qui_est_concerné x05=Quels_sont_les_signes x06=Pourquoi_est-ce_important x07=Comment_évalue-t-on_le_risque x08=Le_deuxième_volet x09=Le_troisième_volet x10=Consultez_en_urgence x11=Quelques_idées_reçues x12=Retenez_:_la_fibrillation x13=Cette_vidéo_est_éducative
