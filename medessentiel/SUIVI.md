@@ -396,3 +396,4 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 - VID-066 Ostéoporose : rendu OK (231,7 s), programmée FB 31/12 12:00Z (6b34272a9491b992429b578f), YT 03/01 12:00Z (6b34272bc1c9984fe7cfb9a1).
 - VID-068 Glaucome : rendu OK (219,7 s), programmée FB 31/12 21:30Z (6b342b21ae7b870cd06919c1), YT 03/01 21:30Z (6b342b228731904a3eb84d10).
 - VID-069 Cirrhose : rendu OK (216,5 s), programmée FB 01/01 12:00Z (6b342f217f29b9b1c8fcff1c), YT 04/01 12:00Z (6b342f22078efc1c04b03f95).
+- VID-070 Fibrillation atriale : rendu OK (238,4 s), programmée FB 01/01 21:30Z (6b3433d11cdc4ae84716b670), YT 04/01 21:30Z (6b3433d2ce86eae2982ab6da).

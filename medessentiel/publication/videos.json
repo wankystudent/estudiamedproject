@@ -1592,14 +1592,14 @@
   "niveau_D4": "À valider : scores de risque et choix thérapeutiques",
   "vitesse": 1.0,
   "plateformes": "FB+YT",
-  "date": "",
-  "heure_AST": "",
-  "scheduled_at_utc": "",
-  "lien": "",
-  "statut_production": "Rendu en cours",
-  "statut_miniature": "À créer",
-  "statut_fb": "Non programmée",
-  "statut_yt": "Non programmée"
+  "date": "2027-01-01",
+  "heure_AST": "17:30",
+  "scheduled_at_utc": "FB 2027-01-01T21:30Z / YT 2027-01-04T21:30Z",
+  "lien": "FB 6b3433d11cdc4ae84716b670 / YT 6b3433d2ce86eae2982ab6da",
+  "statut_production": "Rendu OK",
+  "statut_miniature": "Créée",
+  "statut_fb": "Programmée",
+  "statut_yt": "Programmée"
  },
  {
   "vid": "VID-071",
