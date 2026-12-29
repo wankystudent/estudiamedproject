@@ -1,0 +1,512 @@
+1
+00:00:00,000 --> 00:00:01,762
+Une maladie des yeux qui vole la
+
+2
+00:00:01,718 --> 00:00:02,812
+vue sans faire mal,
+
+3
+00:00:02,776 --> 00:00:05,390
+sans prévenir, et qu'on découvre souvent trop
+
+4
+00:00:05,353 --> 00:00:05,730
+tard :
+
+5
+00:00:06,201 --> 00:00:08,254
+le glaucome.
+
+6
+00:00:08,479 --> 00:00:09,417
+Bienvenue sur MedEssentiel :
+
+7
+00:00:09,816 --> 00:00:10,456
+la médecine, clairement expliquée.
+
+8
+00:00:10,729 --> 00:00:12,239
+Aujourd'hui, on parle de la vision,
+
+9
+00:00:12,206 --> 00:00:13,523
+et de ce nerf précieux qui relie
+
+10
+00:00:13,485 --> 00:00:14,254
+l'œil au cerveau.
+
+11
+00:00:15,092 --> 00:00:16,783
+Le glaucome est une maladie du nerf
+
+12
+00:00:16,744 --> 00:00:17,247
+optique :
+
+13
+00:00:17,421 --> 00:00:18,644
+ce nerf, qui transmet les images de
+
+14
+00:00:18,598 --> 00:00:20,158
+l'œil au cerveau, s'abîme progressivement.
+
+15
+00:00:20,338 --> 00:00:21,534
+Les lésions sont irréversibles.
+
+16
+00:00:22,053 --> 00:00:24,325
+C'est l'une des principales causes de cécité
+
+17
+00:00:24,293 --> 00:00:25,740
+irréversible dans le monde,
+
+18
+00:00:25,708 --> 00:00:27,379
+d'où l'importance du dépistage.
+
+19
+00:00:27,580 --> 00:00:29,097
+Quel est le mécanisme ?
+
+20
+00:00:29,902 --> 00:00:33,132
+L'œil produit en permanence un liquide transparent,
+
+21
+00:00:33,125 --> 00:00:35,819
+l'humeur aqueuse, qui doit s'évacuer par un
+
+22
+00:00:35,776 --> 00:00:38,312
+petit filtre situé à l'angle entre l'iris
+
+23
+00:00:38,283 --> 00:00:39,096
+et la cornée.
+
+24
+00:00:39,487 --> 00:00:40,244
+Quand ce drainage est insuffisant,
+
+25
+00:00:40,208 --> 00:00:41,162
+la pression à l'intérieur de l'œil augmente.
+
+26
+00:00:41,349 --> 00:00:43,821
+Cette pression élevée est le principal facteur
+
+27
+00:00:43,792 --> 00:00:45,650
+de risque de lésion du nerf optique,
+
+28
+00:00:45,625 --> 00:00:47,067
+et le seul sur lequel on sait
+
+29
+00:00:47,029 --> 00:00:47,369
+agir.
+
+30
+00:00:47,626 --> 00:00:48,953
+Il existe toutefois des glaucomes à pression
+
+31
+00:00:48,917 --> 00:00:49,237
+normale :
+
+32
+00:00:49,743 --> 00:00:52,251
+la pression n'est pas la seule explication.
+
+33
+00:00:52,486 --> 00:00:54,213
+On distingue deux grandes formes.
+
+34
+00:00:55,067 --> 00:00:57,413
+La plus fréquente est le glaucome à
+
+35
+00:00:57,367 --> 00:01:00,257
+angle ouvert, qui évolue lentement et sans
+
+36
+00:01:00,223 --> 00:01:00,876
+douleur.
+
+37
+00:01:01,250 --> 00:01:02,476
+Le champ visuel se rétrécit d'abord sur
+
+38
+00:01:02,431 --> 00:01:04,011
+les bords, la vision périphérique disparaît petit
+
+39
+00:01:03,970 --> 00:01:05,150
+à petit, tandis que la vision centrale
+
+40
+00:01:05,115 --> 00:01:06,005
+reste longtemps conservée.
+
+41
+00:01:06,300 --> 00:01:08,655
+Le patient ne s'en aperçoit pas :
+
+42
+00:01:09,172 --> 00:01:11,029
+son cerveau compense, et il lit toujours
+
+43
+00:01:11,000 --> 00:01:11,663
+normalement.
+
+44
+00:01:11,964 --> 00:01:14,049
+Quand il remarque un trou dans son
+
+45
+00:01:14,010 --> 00:01:16,590
+champ de vision, les lésions sont souvent
+
+46
+00:01:16,566 --> 00:01:17,533
+déjà avancées.
+
+47
+00:01:18,383 --> 00:01:20,389
+L'autre forme est le glaucome aigu par
+
+48
+00:01:20,348 --> 00:01:21,540
+fermeture de l'angle.
+
+49
+00:01:21,922 --> 00:01:23,615
+Là, le tableau est très différent et
+
+50
+00:01:23,570 --> 00:01:24,002
+brutal :
+
+51
+00:01:24,244 --> 00:01:25,803
+une douleur oculaire intense,
+
+52
+00:01:25,776 --> 00:01:27,341
+un œil rouge, une vision floue,
+
+53
+00:01:27,309 --> 00:01:29,278
+des halos colorés autour des lumières,
+
+54
+00:01:29,254 --> 00:01:30,651
+parfois un mal de tête et des
+
+55
+00:01:30,610 --> 00:01:32,095
+nausées ou des vomissements.
+
+56
+00:01:32,507 --> 00:01:35,229
+C'est une urgence ophtalmologique :
+
+57
+00:01:35,357 --> 00:01:36,841
+sans traitement rapide, la perte de vision
+
+58
+00:01:36,803 --> 00:01:38,295
+peut être définitive en quelques heures ou
+
+59
+00:01:38,249 --> 00:01:38,850
+quelques jours.
+
+60
+00:01:39,682 --> 00:01:40,534
+Qui est à risque ?
+
+61
+00:01:40,747 --> 00:01:42,338
+L'âge, les antécédents familiaux de glaucome,
+
+62
+00:01:42,306 --> 00:01:43,355
+une pression oculaire élevée,
+
+63
+00:01:43,319 --> 00:01:44,328
+une forte myopie, le diabète,
+
+64
+00:01:44,293 --> 00:01:45,723
+l'utilisation prolongée de corticoïdes,
+
+65
+00:01:45,696 --> 00:01:46,896
+certains traumatismes oculaires.
+
+66
+00:01:47,410 --> 00:01:49,484
+Le glaucome à angle ouvert est aussi
+
+67
+00:01:49,451 --> 00:01:52,665
+plus fréquent chez les personnes d'origine africaine,
+
+68
+00:01:52,649 --> 00:01:55,241
+ce qui justifie une vigilance particulière.
+
+69
+00:01:55,475 --> 00:01:57,873
+Pour l'angle fermé, une hypermétropie et un
+
+70
+00:01:57,829 --> 00:02:00,259
+angle étroit sont des facteurs favorisants.
+
+71
+00:02:00,510 --> 00:02:02,536
+Comment fait-on le diagnostic ?
+
+72
+00:02:03,362 --> 00:02:04,036
+Par un examen chez l'ophtalmologiste,
+
+73
+00:02:04,004 --> 00:02:04,753
+indolore, qui associe plusieurs mesures :
+
+74
+00:02:05,121 --> 00:02:07,542
+la tonométrie, qui mesure la pression de
+
+75
+00:02:07,499 --> 00:02:10,103
+l'œil, l'examen du fond d'œil et l'imagerie
+
+76
+00:02:10,088 --> 00:02:12,719
+du nerf optique, souvent par tomographie en
+
+77
+00:02:12,676 --> 00:02:14,870
+cohérence optique, le champ visuel,
+
+78
+00:02:14,845 --> 00:02:17,367
+qui cartographie la vision périphérique,
+
+79
+00:02:17,363 --> 00:02:18,448
+et, selon les cas,
+
+80
+00:02:18,412 --> 00:02:20,939
+l'examen de l'angle, appelé gonioscopie,
+
+81
+00:02:20,931 --> 00:02:22,862
+et la mesure de l'épaisseur de la
+
+82
+00:02:22,819 --> 00:02:23,335
+cornée.
+
+83
+00:02:23,954 --> 00:02:24,968
+C'est la combinaison de ces examens qui
+
+84
+00:02:24,922 --> 00:02:25,785
+permet le diagnostic et le suivi.
+
+85
+00:02:25,982 --> 00:02:29,275
+Quel est le traitement ?
+
+86
+00:02:30,053 --> 00:02:30,630
+On ne peut pas réparer le nerf
+
+87
+00:02:30,585 --> 00:02:30,855
+déjà abîmé :
+
+88
+00:02:31,132 --> 00:02:33,923
+l'objectif est de ralentir ou d'arrêter l'évolution,
+
+89
+00:02:33,909 --> 00:02:35,631
+en baissant la pression de l'œil.
+
+90
+00:02:36,100 --> 00:02:38,083
+Le plus souvent, on commence par des
+
+91
+00:02:38,042 --> 00:02:40,844
+collyres, des gouttes qui diminuent la production
+
+92
+00:02:40,826 --> 00:02:43,495
+d'humeur aqueuse ou facilitent son évacuation.
+
+93
+00:02:43,887 --> 00:02:44,731
+Si cela ne suffit pas,
+
+94
+00:02:44,690 --> 00:02:45,356
+ou selon les cas,
+
+95
+00:02:45,315 --> 00:02:46,646
+on propose un traitement au laser,
+
+96
+00:02:46,609 --> 00:02:48,070
+ou une chirurgie qui crée une nouvelle
+
+97
+00:02:48,038 --> 00:02:48,737
+voie de drainage.
+
+98
+00:02:48,992 --> 00:02:49,906
+Dans le glaucome aigu,
+
+99
+00:02:49,868 --> 00:02:50,916
+le traitement est urgent,
+
+100
+00:02:50,882 --> 00:02:52,937
+avec des médicaments pour faire baisser rapidement
+
+101
+00:02:52,910 --> 00:02:54,198
+la pression, puis un laser ou une
+
+102
+00:02:54,155 --> 00:02:55,887
+intervention pour prévenir les récidives.
+
+103
+00:02:56,439 --> 00:02:59,570
+Le plus important :
+
+104
+00:02:59,917 --> 00:03:01,937
+le traitement doit être suivi toute la
+
+105
+00:03:01,893 --> 00:03:04,123
+vie, et les gouttes prises régulièrement,
+
+106
+00:03:04,116 --> 00:03:06,176
+même si l'on ne ressent aucun symptôme.
+
+107
+00:03:06,571 --> 00:03:07,426
+Beaucoup de patients les arrêtent parce que
+
+108
+00:03:07,379 --> 00:03:07,777
+« ça ne fait pas mal »
+
+109
+00:03:07,728 --> 00:03:07,799
+:
+
+110
+00:03:08,032 --> 00:03:09,662
+c'est une erreur.
+
+111
+00:03:10,528 --> 00:03:11,136
+Retenez :
+
+112
+00:03:11,312 --> 00:03:13,633
+le glaucome est une atteinte irréversible du
+
+113
+00:03:13,589 --> 00:03:15,852
+nerf optique, le plus souvent silencieuse ;
+
+114
+00:03:15,805 --> 00:03:17,572
+la pression de l'œil est le facteur
+
+115
+00:03:17,543 --> 00:03:18,728
+que l'on sait traiter ;
+
+116
+00:03:18,681 --> 00:03:21,002
+un dépistage régulier est important après un
+
+117
+00:03:20,958 --> 00:03:22,488
+certain âge ou en cas de risque
+
+118
+00:03:22,456 --> 00:03:22,562
+;
+
+119
+00:03:22,515 --> 00:03:24,465
+un œil rouge et douloureux avec vision
+
+120
+00:03:24,433 --> 00:03:26,037
+floue et halos est une urgence ;
+
+121
+00:03:25,990 --> 00:03:27,928
+et le traitement doit être poursuivi,
+
+122
+00:03:27,908 --> 00:03:28,949
+même sans symptôme.
+
+123
+00:03:29,087 --> 00:03:29,892
+Quelle question avez-vous ?
+
+124
+00:03:30,419 --> 00:03:31,556
+Posez-la en commentaire.
+
+125
+00:03:32,381 --> 00:03:36,666
+Cette vidéo est éducative :
+
+126
+00:03:36,988 --> 00:03:37,443
+elle ne remplace pas une consultation ni
+
+127
+00:03:37,394 --> 00:03:37,606
+un avis médical.
+
+128
+00:03:37,824 --> 00:03:39,729
+Abonnez-vous, et à bientôt sur MedEssentiel.
+

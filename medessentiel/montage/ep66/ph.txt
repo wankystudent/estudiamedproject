@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=L'ostéoporose_est_une_maladie_du_squelette x04=Comment_l'os_fonctionne x05=Qui_est_concerné x06=Quels_sont_les_signes x07=Comment_pose-t-on_le_diagnostic x08=Quel_est_le_traitement x09=Des_médicaments_existent x10=Retenez_:_l'ostéoporose x11=Cette_vidéo_est_éducative

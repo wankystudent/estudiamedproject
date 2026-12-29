@@ -1,0 +1,13 @@
+{"ep":"64","nom":"BPCO","hook":["Une toux<br>qui dure,<br>un souffle court.","Ce n'est pas<div style=\"color:#13A8A8;margin-top:12px\">seulement l'âge.</div>"],"titre":"La <span style=\"color:#13A8A8\">BPCO</span>",
+"cartes":[
+{"ph":"La BPCO est une maladie chronique","chip":"DÉFINITION","titre":"Une obstruction des bronches","rows":[["Obstruction","non réversible","r"],["Bronchite","chronique","t"],["Emphysème","alvéoles détruites","o"]]},
+{"ph":"Quelle est la cause principale","chip":"CAUSES","titre":"Le tabac, pas seulement","rows":[["Tabac","1re cause","r"],["Fumées","bois, charbon, travail","o"],["Pollution","air, poussières","t"],["Rare","déficit alpha-1","g"]]},
+{"ph":"Que se passe-t-il dans le poumon","chip":"MÉCANISME","titre":"Dans le poumon","rows":[["Inflammation","chronique","o"],["Bronches","épaissies, mucus","t"],["Alvéoles","détruites, air piégé","r"]],"red":true},
+{"ph":"Quels sont les signes","chip":"SIGNES","titre":"Trois symptômes","rows":[["Toux","chronique","t"],["Crachats","habituels","o"],["Essoufflement","progressif","r"]]},
+{"ph":"Comment pose-t-on le diagnostic","chip":"DIAGNOSTIC","titre":"La spirométrie","rows":[["Test","souffle simple","t"],["Rapport","< 0,7 après bronchodilatateur","r"],["Plus","symptômes + exposition","o"]]},
+{"ph":"Et la différence avec l'asthme","chip":"ASTHME OU BPCO","titre":"Deux maladies différentes","rows":[["Asthme","variable, réversible","g"],["BPCO","persistante, progressive","r"],["Parfois","les deux ensemble","o"]]},
+{"ph":"Passons au traitement","chip":"TRAITEMENT","titre":"Ralentir la maladie","rows":[["Arrêt du tabac","le plus efficace","g"],["Inhalés","bronchodilatateurs","t"],["Réhabilitation","exercice encadré","t"],["Vaccins","grippe, pneumocoque, Covid","o"]]},
+{"ph":"Il faut aussi connaître les exacerbations","chip":"EXACERBATIONS","titre":"Aggravations brutales","rows":[["Signes","plus de toux, de souffle","o"],["Cause","souvent une infection","o"],["Risque","hospitalisation possible","r"]],"red":true},
+{"ph":"Consultez sans attendre","chip":"URGENCE","titre":"Signes de gravité","rows":[["Essoufflement","nettement aggravé","r"],["Lèvres","bleutées","r"],["Confusion","ou somnolence","r"]],"red":true}
+],
+"retenez_titre":"Cinq idées","retenez":[["maladie chronique, silencieuse","t"],["le tabac : 1re cause","r"],["toux + souffle : spirométrie","o"],["arrêter de fumer change tout","g"],["aggravation brutale : urgence","r"]],"ph_retenez":"Retenez_:_la_BPCO","sources":"GOLD ; OMS ; recommandations nationales"}

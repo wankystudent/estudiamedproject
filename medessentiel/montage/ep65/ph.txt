@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=La_dépression,_ou_épisode_dépressif x04=Comment_la_reconnaître x05=Que_se_passe-t-il_dans_le_cerveau x06=Face_à_une_suspicion x07=Comment_soigne-t-on x08=Les_mesures_de_vie x09=Comment_aider_un_proche x10=Si_vous_ou_l'un_de_vos_proches x11=Retenez_:_la_dépression x12=Cette_vidéo_est_éducative

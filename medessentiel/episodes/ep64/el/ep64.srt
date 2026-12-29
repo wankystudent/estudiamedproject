@@ -1,0 +1,564 @@
+1
+00:00:00,000 --> 00:00:00,938
+Vous toussez le matin,
+
+2
+00:00:00,902 --> 00:00:02,505
+vous êtes essoufflé dès que vous montez
+
+3
+00:00:02,469 --> 00:00:03,979
+un escalier, et vous pensez que c'est
+
+4
+00:00:03,941 --> 00:00:04,748
+simplement l'âge ?
+
+5
+00:00:05,151 --> 00:00:06,373
+Ce n'est peut-être pas l'âge :
+
+6
+00:00:06,526 --> 00:00:08,066
+c'est peut-être une maladie des bronches.
+
+7
+00:00:08,343 --> 00:00:11,104
+Bienvenue sur MedEssentiel :
+
+8
+00:00:11,471 --> 00:00:12,101
+la médecine, clairement expliquée.
+
+9
+00:00:12,354 --> 00:00:15,296
+Aujourd'hui :
+
+10
+00:00:16,128 --> 00:00:18,125
+la bronchopneumopathie chronique obstructive,
+
+11
+00:00:18,104 --> 00:00:18,471
+ou BPCO.
+
+12
+00:00:18,767 --> 00:00:20,089
+La BPCO est une maladie chronique des
+
+13
+00:00:20,045 --> 00:00:21,940
+poumons, caractérisée par une obstruction des voies
+
+14
+00:00:21,900 --> 00:00:23,700
+aériennes qui n'est pas complètement réversible.
+
+15
+00:00:23,905 --> 00:00:26,205
+Autrement dit, l'air a de plus en
+
+16
+00:00:26,163 --> 00:00:28,439
+plus de mal à sortir des poumons.
+
+17
+00:00:28,688 --> 00:00:30,135
+Elle regroupe deux types de lésions,
+
+18
+00:00:30,103 --> 00:00:31,791
+présentes à des degrés variables selon les
+
+19
+00:00:31,747 --> 00:00:32,252
+personnes :
+
+20
+00:00:32,711 --> 00:00:34,478
+l'atteinte des bronches, qu'on appelle la bronchite
+
+21
+00:00:34,446 --> 00:00:35,904
+chronique, et la destruction des alvéoles,
+
+22
+00:00:35,872 --> 00:00:36,823
+qu'on appelle l'emphysème.
+
+23
+00:00:37,658 --> 00:00:39,629
+Quelle est la cause principale ?
+
+24
+00:00:39,750 --> 00:00:40,161
+Le tabac, de loin.
+
+25
+00:00:40,599 --> 00:00:41,466
+Mais ce n'est pas la seule.
+
+26
+00:00:41,821 --> 00:00:44,117
+L'exposition prolongée à la fumée de bois
+
+27
+00:00:44,080 --> 00:00:46,319
+ou de charbon, utilisée pour cuisiner ou
+
+28
+00:00:46,275 --> 00:00:48,433
+se chauffer dans des pièces mal aérées,
+
+29
+00:00:48,406 --> 00:00:49,663
+la pollution de l'air,
+
+30
+00:00:49,632 --> 00:00:53,017
+et certaines poussières ou fumées professionnelles peuvent
+
+31
+00:00:52,989 --> 00:00:54,563
+aussi provoquer la maladie,
+
+32
+00:00:54,539 --> 00:00:56,638
+y compris chez des personnes qui n'ont
+
+33
+00:00:56,604 --> 00:00:57,348
+jamais fumé.
+
+34
+00:00:57,764 --> 00:00:59,829
+Plus rarement, une anomalie génétique,
+
+35
+00:00:59,809 --> 00:01:01,684
+le déficit en alpha-1 antitrypsine,
+
+36
+00:01:01,674 --> 00:01:04,102
+en est responsable, parfois chez des personnes
+
+37
+00:01:04,079 --> 00:01:04,529
+jeunes.
+
+38
+00:01:05,081 --> 00:01:08,196
+Que se passe-t-il dans le poumon ?
+
+39
+00:01:08,717 --> 00:01:12,865
+Les substances irritantes inhalées déclenchent une inflammation
+
+40
+00:01:12,859 --> 00:01:13,599
+chronique.
+
+41
+00:01:13,978 --> 00:01:15,433
+Les parois des bronches s'épaississent et produisent
+
+42
+00:01:15,398 --> 00:01:16,278
+trop de mucus, ce qui rétrécit le
+
+43
+00:01:16,231 --> 00:01:16,735
+passage de l'air.
+
+44
+00:01:16,901 --> 00:01:18,219
+Dans l'emphysème, les parois des alvéoles sont
+
+45
+00:01:18,175 --> 00:01:18,542
+détruites :
+
+46
+00:01:18,736 --> 00:01:20,641
+le poumon perd son élasticité,
+
+47
+00:01:20,631 --> 00:01:22,677
+l'air reste piégé à l'intérieur,
+
+48
+00:01:22,671 --> 00:01:26,109
+et les échanges d'oxygène deviennent moins efficaces.
+
+49
+00:01:26,963 --> 00:01:28,318
+Ces lésions s'installent lentement,
+
+50
+00:01:28,289 --> 00:01:29,236
+sur de nombreuses années.
+
+51
+00:01:29,479 --> 00:01:30,328
+Quels sont les signes ?
+
+52
+00:01:30,501 --> 00:01:31,590
+Trois symptômes dominent :
+
+53
+00:01:31,873 --> 00:01:33,345
+une toux chronique, des crachats habituels,
+
+54
+00:01:33,314 --> 00:01:34,405
+et un essoufflement progressif,
+
+55
+00:01:34,376 --> 00:01:35,250
+d'abord à l'effort, puis,
+
+56
+00:01:35,210 --> 00:01:36,077
+dans les formes avancées,
+
+57
+00:01:36,044 --> 00:01:36,538
+même au repos.
+
+58
+00:01:36,925 --> 00:01:40,605
+Beaucoup de patients s'adaptent sans s'en rendre
+
+59
+00:01:40,581 --> 00:01:41,236
+compte :
+
+60
+00:01:41,365 --> 00:01:42,883
+ils évitent les escaliers,
+
+61
+00:01:42,866 --> 00:01:45,623
+marchent moins vite, réduisent leurs activités.
+
+62
+00:01:46,454 --> 00:01:47,780
+C'est pourquoi la maladie est souvent diagnostiquée
+
+63
+00:01:47,748 --> 00:01:47,935
+tard.
+
+64
+00:01:48,517 --> 00:01:53,579
+Comment pose-t-on le diagnostic ?
+
+65
+00:01:53,713 --> 00:01:54,069
+Il repose sur la spirométrie,
+
+66
+00:01:54,026 --> 00:01:54,513
+un test respiratoire simple qui mesure le
+
+67
+00:01:54,465 --> 00:01:54,877
+volume d'air expiré et la vitesse à
+
+68
+00:01:54,828 --> 00:01:55,063
+laquelle il sort.
+
+69
+00:01:55,387 --> 00:01:58,497
+On parle d'obstruction lorsque le rapport entre
+
+70
+00:01:58,466 --> 00:02:01,343
+le volume expiré pendant la première seconde
+
+71
+00:02:01,320 --> 00:02:04,190
+et la capacité vitale forcée reste inférieur
+
+72
+00:02:04,173 --> 00:02:07,137
+à zéro virgule sept après administration d'un
+
+73
+00:02:07,102 --> 00:02:08,436
+bronchodilatateur.
+
+74
+00:02:08,969 --> 00:02:11,560
+La spirométrie sert aussi à évaluer la
+
+75
+00:02:11,518 --> 00:02:13,424
+sévérité de l'obstruction.
+
+76
+00:02:14,301 --> 00:02:15,069
+Le diagnostic associe ce résultat aux symptômes
+
+77
+00:02:15,027 --> 00:02:15,566
+et à une exposition à des facteurs
+
+78
+00:02:15,524 --> 00:02:15,727
+de risque.
+
+79
+00:02:16,227 --> 00:02:16,886
+Et la différence avec l'asthme ?
+
+80
+00:02:17,096 --> 00:02:19,024
+Dans l'asthme, l'obstruction est le plus souvent
+
+81
+00:02:18,990 --> 00:02:21,088
+variable et réversible, avec des crises entrecoupées
+
+82
+00:02:21,065 --> 00:02:22,174
+de périodes sans symptômes.
+
+83
+00:02:22,705 --> 00:02:24,770
+Dans la BPCO, elle est persistante et
+
+84
+00:02:24,726 --> 00:02:25,520
+progressive.
+
+85
+00:02:25,886 --> 00:02:28,157
+Les deux maladies peuvent toutefois coexister chez
+
+86
+00:02:28,118 --> 00:02:28,956
+une même personne.
+
+87
+00:02:29,762 --> 00:02:30,685
+Passons au traitement.
+
+88
+00:02:30,968 --> 00:02:32,970
+Le geste le plus efficace pour ralentir
+
+89
+00:02:32,944 --> 00:02:34,593
+la maladie est l'arrêt du tabac,
+
+90
+00:02:34,561 --> 00:02:35,138
+à tout âge.
+
+91
+00:02:35,581 --> 00:02:38,120
+Des aides existent :
+
+92
+00:02:38,285 --> 00:02:39,816
+substituts nicotiniques, certains médicaments,
+
+93
+00:02:39,787 --> 00:02:40,965
+accompagnement par un professionnel.
+
+94
+00:02:41,309 --> 00:02:43,604
+Les médicaments de base sont les bronchodilatateurs
+
+95
+00:02:43,600 --> 00:02:45,664
+inhalés, qui ouvrent les bronches et soulagent
+
+96
+00:02:45,636 --> 00:02:46,460
+l'essoufflement.
+
+97
+00:02:47,011 --> 00:02:48,686
+Leur choix dépend des symptômes et du
+
+98
+00:02:48,642 --> 00:02:49,807
+risque d'exacerbations.
+
+99
+00:02:50,223 --> 00:02:52,628
+Les corticoïdes inhalés sont réservés à certains
+
+100
+00:02:52,601 --> 00:02:55,338
+profils, notamment en cas d'exacerbations fréquentes.
+
+101
+00:02:55,741 --> 00:02:59,325
+La réhabilitation respiratoire, qui associe exercice physique
+
+102
+00:02:59,301 --> 00:03:02,801
+encadré, éducation thérapeutique et conseils nutritionnels,
+
+103
+00:03:02,797 --> 00:03:05,423
+améliore l'essoufflement et la qualité de vie.
+
+104
+00:03:05,773 --> 00:03:07,539
+Les vaccinations contre la grippe,
+
+105
+00:03:07,509 --> 00:03:09,898
+le pneumocoque et le Covid-19 sont recommandées
+
+106
+00:03:09,882 --> 00:03:12,496
+pour réduire le risque d'infections respiratoires.
+
+107
+00:03:12,888 --> 00:03:14,790
+Enfin, dans les formes sévères avec un
+
+108
+00:03:14,746 --> 00:03:16,871
+manque d'oxygène persistant dans le sang,
+
+109
+00:03:16,836 --> 00:03:19,138
+une oxygénothérapie de longue durée peut être
+
+110
+00:03:19,100 --> 00:03:19,646
+indiquée.
+
+111
+00:03:20,478 --> 00:03:22,439
+Il faut aussi connaître les exacerbations.
+
+112
+00:03:23,031 --> 00:03:25,569
+Ce sont des aggravations brutales :
+
+113
+00:03:25,766 --> 00:03:26,994
+plus d'essoufflement, plus de toux,
+
+114
+00:03:26,953 --> 00:03:28,444
+des crachats plus abondants ou plus colorés.
+
+115
+00:03:29,026 --> 00:03:31,025
+Elles sont souvent déclenchées par une infection
+
+116
+00:03:30,996 --> 00:03:31,626
+respiratoire.
+
+117
+00:03:31,987 --> 00:03:34,104
+Elles peuvent nécessiter un traitement rapide,
+
+118
+00:03:34,071 --> 00:03:36,404
+parfois une hospitalisation, et elles accélèrent le
+
+119
+00:03:36,359 --> 00:03:37,952
+déclin de la fonction respiratoire.
+
+120
+00:03:38,348 --> 00:03:40,157
+Consultez sans attendre si votre essoufflement s'aggrave
+
+121
+00:03:40,123 --> 00:03:41,578
+nettement, si vos lèvres deviennent bleutées,
+
+122
+00:03:41,544 --> 00:03:42,709
+ou si vous êtes confus ou anormalement
+
+123
+00:03:42,680 --> 00:03:43,083
+somnolent :
+
+124
+00:03:43,645 --> 00:03:47,403
+ce sont des signes de gravité.
+
+125
+00:03:48,281 --> 00:03:48,774
+Retenez :
+
+126
+00:03:48,827 --> 00:03:50,576
+la BPCO est une maladie chronique,
+
+127
+00:03:50,556 --> 00:03:52,153
+souvent silencieuse au début ;
+
+128
+00:03:52,106 --> 00:03:53,807
+le tabac en est la première cause,
+
+129
+00:03:53,775 --> 00:03:54,716
+mais pas la seule ;
+
+130
+00:03:54,669 --> 00:03:57,215
+une toux chronique avec essoufflement mérite une
+
+131
+00:03:57,173 --> 00:03:57,936
+spirométrie ;
+
+132
+00:03:57,889 --> 00:03:59,540
+arrêter de fumer est le geste qui
+
+133
+00:03:59,499 --> 00:04:00,977
+change le plus l'évolution ;
+
+134
+00:04:00,930 --> 00:04:03,534
+et un essoufflement qui s'aggrave brutalement est
+
+135
+00:04:03,493 --> 00:04:04,175
+une urgence.
+
+136
+00:04:04,468 --> 00:04:06,651
+Quelle question avez-vous ?
+
+137
+00:04:07,456 --> 00:04:08,898
+Posez-la en commentaire.
+
+138
+00:04:09,097 --> 00:04:11,797
+Cette vidéo est éducative :
+
+139
+00:04:11,921 --> 00:04:12,370
+elle ne remplace pas une consultation ni
+
+140
+00:04:12,321 --> 00:04:12,531
+un avis médical.
+
+141
+00:04:12,709 --> 00:04:14,638
+Abonnez-vous, et à bientôt sur MedEssentiel.
+

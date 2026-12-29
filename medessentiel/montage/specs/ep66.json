@@ -1,0 +1,11 @@
+{"ep":"66","nom":"Ostéoporose","hook":["Une simple chute,<br>et une fracture.","Des os<div style=\"color:#13A8A8;margin-top:12px\">devenus fragiles.</div>"],"titre":"L'<span style=\"color:#13A8A8\">ostéoporose</span>",
+"cartes":[
+{"ph":"L'ostéoporose est une maladie du squelette","chip":"DÉFINITION","titre":"Un os fragile","rows":[["Masse osseuse","diminuée","r"],["Structure","altérée","o"],["Fracture","pour un choc minime","r"],["Maladie","silencieuse","t"]],"red":true},
+{"ph":"Comment l'os fonctionne","chip":"REMODELAGE","titre":"L'os se renouvelle","rows":[["Ostéoclastes","détruisent l'os ancien","o"],["Ostéoblastes","fabriquent l'os nouveau","g"],["Ménopause","œstrogènes en baisse","r"]]},
+{"ph":"Qui est concerné","chip":"FACTEURS DE RISQUE","titre":"Qui est à risque","rows":[["Âge","ménopause","t"],["Antécédents","fracture, famille","o"],["Mode de vie","tabac, alcool, sédentarité","o"],["Corticoïdes","au long cours","r"]]},
+{"ph":"Quels sont les signes","chip":"SIGNES","titre":"Souvent aucun","rows":[["Avant","souvent aucun signe","t"],["Fractures","vertèbre, poignet, col du fémur","r"],["Dos","perte de taille, voûté","o"]]},
+{"ph":"Comment pose-t-on le diagnostic","chip":"DIAGNOSTIC","titre":"La densitométrie","rows":[["DXA","examen indolore","t"],["T-score","≤ −2,5","r"],["Ou","fracture de fragilité","o"],["FRAX","risque de fracture","t"]]},
+{"ph":"Quel est le traitement","chip":"MESURES DE BASE","titre":"Pour tous","rows":[["Calcium","+ vitamine D","t"],["Activité","avec mise en charge","g"],["Tabac, alcool","arrêt, réduction","r"],["Chutes","à prévenir","o"]]},
+{"ph":"Des médicaments existent","chip":"MÉDICAMENTS","titre":"Réduire le risque","rows":[["Bisphosphonates","alendronate, zolédronate","t"],["Dénosumab","ne pas arrêter brutalement","r"],["Formes sévères","médicaments anabolisants","o"]]}
+],
+"retenez_titre":"Cinq idées","retenez":[["silencieuse jusqu'à la fracture","r"],["ménopause, âge, tabac, alcool","o"],["la densitométrie la dépiste","t"],["calcium, vitamine D, activité","g"],["des traitements réduisent le risque","g"]],"ph_retenez":"Retenez_:_l'ostéoporose","sources":"OMS ; recommandations nationales"}

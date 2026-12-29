@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=Le_glaucome_est_une_maladie_du_nerf_optique x04=Quel_est_le_mécanisme x05=On_distingue_deux_grandes_formes x06=L'autre_forme_est_le_glaucome_aigu x07=Qui_est_à_risque x08=Comment_fait-on_le_diagnostic x09=Quel_est_le_traitement x10=Retenez_:_le_glaucome x11=Cette_vidéo_est_éducative

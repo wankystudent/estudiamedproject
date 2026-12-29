@@ -1,0 +1,12 @@
+{"ep":"65","nom":"Dépression","hook":["Fatigue,<br>tristesse,<br>plus envie de rien.","Ce n'est pas<div style=\"color:#13A8A8;margin-top:12px\">de la faiblesse.</div>"],"titre":"La <span style=\"color:#13A8A8\">dépression</span>",
+"cartes":[
+{"ph":"La dépression, ou épisode dépressif","chip":"DÉFINITION","titre":"Une vraie maladie","rows":[["Humeur","trouble durable","t"],["OMS","cause majeure d'incapacité","r"],["Pas","un manque de volonté","g"]]},
+{"ph":"Comment la reconnaître","chip":"CRITÈRES","titre":"Les repères","rows":[["≥ 5 signes","sur 9","t"],["≥ 2 semaines","presque tous les jours","o"],["Au moins 1","tristesse ou perte d'intérêt","r"]]},
+{"ph":"Que se passe-t-il dans le cerveau","chip":"CAUSES","titre":"Plusieurs facteurs","rows":[["Biologiques","circuits, neurotransmetteurs","t"],["Génétiques","terrain familial","o"],["Sociaux","deuil, stress, isolement","o"]]},
+{"ph":"Face à une suspicion","chip":"BILAN","titre":"Chercher d'autres causes","rows":[["Éliminer","thyroïde, anémie, alcool","t"],["Chercher","épisode d'exaltation","o"],["Évaluer","le risque suicidaire","r"]],"red":true},
+{"ph":"Comment soigne-t-on","chip":"TRAITEMENT","titre":"De bons traitements","rows":[["Léger à modéré","psychothérapie (TCC)","g"],["Modéré à sévère","+ antidépresseurs","t"],["Délai","plusieurs semaines","o"],["Arrêt","jamais brutal","r"]]},
+{"ph":"Les mesures de vie","chip":"AU QUOTIDIEN","titre":"Mesures de vie","rows":[["Sommeil","régulier","t"],["Activité","physique adaptée","g"],["Contacts","sociaux","t"],["Alcool","à limiter","r"]]},
+{"ph":"Comment aider un proche","chip":"AIDER UN PROCHE","titre":"Que dire, que faire","rows":[["Écouter","sans juger","g"],["Éviter","« secoue-toi »","r"],["Proposer","un professionnel de santé","t"]]},
+{"ph":"Si vous ou l'un de vos proches","chip":"URGENCE","titre":"Idées suicidaires","rows":[["Ne restez","pas seul","r"],["Appelez","les urgences","r"],["France","3114, 24 h/24","o"]],"red":true}
+],
+"retenez_titre":"Cinq idées","retenez":[["une maladie, pas une faiblesse","t"],["≥ 5 signes, ≥ 2 semaines","o"],["psychothérapie, médicaments, ou les deux","g"],["chercher d'autres causes","o"],["idées suicidaires : en parler","r"]],"ph_retenez":"Retenez_:_la_dépression","sources":"OMS ; critères DSM-5 ; recommandations nationales"}

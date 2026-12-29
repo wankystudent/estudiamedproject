@@ -1,0 +1,11 @@
+{"ep":"68","nom":"Glaucome","hook":["Une maladie<br>des yeux<br>silencieuse.","Il vole la vue<div style=\"color:#13A8A8;margin-top:12px\">sans faire mal.</div>"],"titre":"Le <span style=\"color:#13A8A8\">glaucome</span>",
+"cartes":[
+{"ph":"Le glaucome est une maladie du nerf optique","chip":"DÉFINITION","titre":"Le nerf optique s'abîme","rows":[["Nerf optique","atteint peu à peu","t"],["Lésions","irréversibles","r"],["Importance","cause de cécité irréversible","r"]],"red":true},
+{"ph":"Quel est le mécanisme","chip":"MÉCANISME","titre":"La pression de l'œil","rows":[["Humeur aqueuse","produite en continu","t"],["Drainage","insuffisant","o"],["Pression","↑ : nerf lésé","r"],["Aussi","glaucome à pression normale","o"]]},
+{"ph":"On distingue deux grandes formes","chip":"ANGLE OUVERT","titre":"Le plus fréquent","rows":[["Évolution","lente, sans douleur","o"],["Vision","périphérique d'abord","r"],["Centre","conservé longtemps","t"]]},
+{"ph":"L'autre forme est le glaucome aigu","chip":"URGENCE","titre":"Glaucome aigu","rows":[["Douleur","intense, œil rouge","r"],["Vision","floue, halos colorés","r"],["Signes","maux de tête, vomissements","o"],["Action","urgence ophtalmologique","r"]],"red":true},
+{"ph":"Qui est à risque","chip":"FACTEURS DE RISQUE","titre":"Qui est concerné","rows":[["Âge","antécédents familiaux","t"],["Œil","pression élevée, forte myopie","o"],["Santé","diabète, corticoïdes","o"],["Origine africaine","angle ouvert plus fréquent","r"]]},
+{"ph":"Comment fait-on le diagnostic","chip":"EXAMENS","titre":"Chez l'ophtalmologiste","rows":[["Tonométrie","pression de l'œil","t"],["Fond d'œil","+ imagerie du nerf","t"],["Champ visuel","vision périphérique","o"],["Gonioscopie","angle de l'œil","g"]]},
+{"ph":"Quel est le traitement","chip":"TRAITEMENT","titre":"Baisser la pression","rows":[["But","freiner l'évolution","g"],["Collyres","le plus souvent","t"],["Laser","ou chirurgie","t"],["Durée","toute la vie, même sans symptôme","r"]]}
+],
+"retenez_titre":"Cinq idées","retenez":[["atteinte irréversible du nerf optique","r"],["souvent silencieux","o"],["la pression : seul facteur traitable","t"],["œil rouge + halos : urgence","r"],["traitement à poursuivre","g"]],"ph_retenez":"Retenez_:_le_glaucome","sources":"OMS ; recommandations ophtalmologiques"}

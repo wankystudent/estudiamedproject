@@ -1,0 +1,512 @@
+1
+00:00:00,000 --> 00:00:00,767
+Fatigue constante, tristesse qui ne passe pas,
+
+2
+00:00:00,720 --> 00:00:01,058
+plus envie de rien :
+
+3
+00:00:01,222 --> 00:00:03,059
+et si ce n'était pas de la
+
+4
+00:00:03,018 --> 00:00:06,185
+faiblesse, mais une maladie qui se soigne
+
+5
+00:00:06,162 --> 00:00:06,297
+?
+
+6
+00:00:06,722 --> 00:00:09,627
+Bienvenue sur MedEssentiel :
+
+7
+00:00:10,098 --> 00:00:11,189
+la médecine, clairement expliquée.
+
+8
+00:00:11,978 --> 00:00:13,034
+Aujourd'hui :
+
+9
+00:00:13,191 --> 00:00:15,037
+la dépression.
+
+10
+00:00:15,318 --> 00:00:16,403
+La dépression, ou épisode dépressif caractérisé,
+
+11
+00:00:16,368 --> 00:00:17,284
+n'est pas une simple période de tristesse.
+
+12
+00:00:17,642 --> 00:00:19,493
+C'est un trouble de l'humeur qui dure,
+
+13
+00:00:19,458 --> 00:00:21,233
+qui retentit sur la vie quotidienne,
+
+14
+00:00:21,217 --> 00:00:23,122
+et qui est l'une des principales causes
+
+15
+00:00:23,089 --> 00:00:25,954
+d'incapacité dans le monde selon l'Organisation mondiale
+
+16
+00:00:25,927 --> 00:00:26,527
+de la santé.
+
+17
+00:00:26,913 --> 00:00:28,695
+Elle touche des personnes de tous âges
+
+18
+00:00:28,656 --> 00:00:29,555
+et de tous milieux,
+
+19
+00:00:29,527 --> 00:00:30,715
+et ce n'est ni un manque de
+
+20
+00:00:30,671 --> 00:00:32,273
+volonté ni un défaut de caractère.
+
+21
+00:00:33,129 --> 00:00:34,168
+Comment la reconnaître ?
+
+22
+00:00:34,512 --> 00:00:37,001
+Les critères les plus utilisés demandent la
+
+23
+00:00:36,958 --> 00:00:39,357
+présence, pendant au moins deux semaines,
+
+24
+00:00:39,337 --> 00:00:41,485
+d'au moins cinq symptômes parmi neuf,
+
+25
+00:00:41,452 --> 00:00:42,804
+presque tous les jours,
+
+26
+00:00:42,774 --> 00:00:44,777
+avec au moins l'un de deux symptômes
+
+27
+00:00:44,756 --> 00:00:45,530
+principaux :
+
+28
+00:00:45,680 --> 00:00:47,218
+une humeur triste, déprimée,
+
+29
+00:00:47,195 --> 00:00:49,041
+ou une perte d'intérêt et de plaisir
+
+30
+00:00:49,012 --> 00:00:50,850
+pour presque toutes les activités.
+
+31
+00:00:51,096 --> 00:00:52,839
+Les autres symptômes sont :
+
+32
+00:00:53,022 --> 00:00:54,922
+un changement de l'appétit ou du poids,
+
+33
+00:00:54,889 --> 00:00:56,104
+des troubles du sommeil,
+
+34
+00:00:56,076 --> 00:00:57,967
+soit insomnie, soit sommeil excessif,
+
+35
+00:00:57,943 --> 00:01:00,326
+une agitation ou au contraire un ralentissement,
+
+36
+00:01:00,318 --> 00:01:02,037
+une fatigue ou une perte d'énergie,
+
+37
+00:01:02,015 --> 00:01:04,455
+un sentiment de culpabilité ou de dévalorisation,
+
+38
+00:01:04,447 --> 00:01:06,847
+des difficultés de concentration ou de décision,
+
+39
+00:01:06,823 --> 00:01:08,380
+et des pensées de mort ou d'idées
+
+40
+00:01:08,350 --> 00:01:09,045
+suicidaires.
+
+41
+00:01:09,494 --> 00:01:12,517
+Ces symptômes doivent provoquer une souffrance importante
+
+42
+00:01:12,496 --> 00:01:13,523
+ou gêner le travail,
+
+43
+00:01:13,497 --> 00:01:14,930
+les études ou les relations.
+
+44
+00:01:15,788 --> 00:01:17,118
+Que se passe-t-il dans le cerveau ?
+
+45
+00:01:17,405 --> 00:01:19,271
+Les causes sont multiples et la recherche
+
+46
+00:01:19,245 --> 00:01:20,118
+progresse encore.
+
+47
+00:01:20,488 --> 00:01:22,366
+On parle d'un modèle où se combinent
+
+48
+00:01:22,344 --> 00:01:25,171
+des facteurs biologiques, avec des perturbations de
+
+49
+00:01:25,128 --> 00:01:28,379
+certains circuits cérébraux et de neurotransmetteurs comme
+
+50
+00:01:28,344 --> 00:01:30,903
+la sérotonine, la noradrénaline ou la dopamine,
+
+51
+00:01:30,881 --> 00:01:33,919
+des facteurs génétiques, et des facteurs psychologiques
+
+52
+00:01:33,912 --> 00:01:34,577
+et sociaux :
+
+53
+00:01:34,704 --> 00:01:36,707
+deuil, violences, isolement, précarité,
+
+54
+00:01:36,684 --> 00:01:37,535
+stress prolongé.
+
+55
+00:01:37,696 --> 00:01:38,562
+Aucun facteur ne suffit seul :
+
+56
+00:01:38,950 --> 00:01:40,414
+c'est leur association qui augmente le risque.
+
+57
+00:01:40,547 --> 00:01:43,132
+Face à une suspicion de dépression,
+
+58
+00:01:43,129 --> 00:01:46,928
+le médecin cherche aussi d'autres causes possibles
+
+59
+00:01:46,917 --> 00:01:47,957
+ou associées.
+
+60
+00:01:48,161 --> 00:01:49,826
+Une hypothyroïdie, une anémie,
+
+61
+00:01:49,797 --> 00:01:52,113
+certaines carences, certains médicaments,
+
+62
+00:01:52,099 --> 00:01:54,551
+la consommation d'alcool ou de drogues peuvent
+
+63
+00:01:54,522 --> 00:01:56,057
+donner un tableau semblable.
+
+64
+00:01:56,436 --> 00:01:59,491
+Il recherche également des antécédents d'épisodes d'exaltation,
+
+65
+00:01:59,476 --> 00:02:01,326
+car un trouble bipolaire change la prise
+
+66
+00:02:01,289 --> 00:02:01,800
+en charge.
+
+67
+00:02:02,320 --> 00:02:03,575
+Et surtout, il évalue le risque suicidaire,
+
+68
+00:02:03,543 --> 00:02:04,565
+en posant la question directement.
+
+69
+00:02:04,764 --> 00:02:07,584
+Parler du suicide avec quelqu'un ne donne
+
+70
+00:02:07,554 --> 00:02:09,593
+pas l'idée de passer à l'acte :
+
+71
+00:02:09,734 --> 00:02:11,309
+c'est au contraire une façon de protéger.
+
+72
+00:02:12,166 --> 00:02:13,024
+Comment soigne-t-on ?
+
+73
+00:02:13,196 --> 00:02:14,394
+Il existe de bons traitements.
+
+74
+00:02:14,641 --> 00:02:16,407
+Dans les formes légères à modérées,
+
+75
+00:02:16,383 --> 00:02:18,790
+la psychothérapie est un traitement de première
+
+76
+00:02:18,763 --> 00:02:22,103
+intention, notamment les thérapies cognitivo-comportementales.
+
+77
+00:02:22,549 --> 00:02:24,115
+Dans les formes modérées à sévères,
+
+78
+00:02:24,086 --> 00:02:26,553
+on associe souvent psychothérapie et antidépresseurs.
+
+79
+00:02:27,187 --> 00:02:29,222
+Les antidépresseurs ne créent pas de dépendance
+
+80
+00:02:29,197 --> 00:02:31,136
+au sens habituel, mais ils agissent lentement
+
+81
+00:02:31,108 --> 00:02:31,205
+:
+
+82
+00:02:31,399 --> 00:02:33,165
+il faut en général plusieurs semaines avant
+
+83
+00:02:33,126 --> 00:02:34,371
+de ressentir l'effet complet.
+
+84
+00:02:34,764 --> 00:02:36,633
+Il ne faut pas les arrêter brutalement
+
+85
+00:02:36,615 --> 00:02:37,682
+ni sans avis médical,
+
+86
+00:02:37,656 --> 00:02:39,666
+car cela peut provoquer des symptômes de
+
+87
+00:02:39,622 --> 00:02:41,326
+sevrage et favoriser une rechute.
+
+88
+00:02:41,764 --> 00:02:44,927
+Le traitement se poursuit en général plusieurs
+
+89
+00:02:44,912 --> 00:02:48,323
+mois après l'amélioration, pour limiter le risque
+
+90
+00:02:48,297 --> 00:02:49,103
+de rechute.
+
+91
+00:02:49,342 --> 00:02:51,598
+Dans les formes très sévères ou résistantes,
+
+92
+00:02:51,583 --> 00:02:54,670
+d'autres options existent, comme la stimulation magnétique
+
+93
+00:02:54,650 --> 00:02:58,468
+transcrânienne ou l'électroconvulsivothérapie, qui s'utilisent dans un
+
+94
+00:02:58,424 --> 00:02:59,386
+cadre spécialisé.
+
+95
+00:02:59,554 --> 00:03:01,667
+Les mesures de vie comptent aussi :
+
+96
+00:03:01,882 --> 00:03:03,441
+maintenir un rythme de sommeil régulier,
+
+97
+00:03:03,411 --> 00:03:04,623
+une activité physique adaptée,
+
+98
+00:03:04,591 --> 00:03:06,237
+des contacts sociaux, et limiter l'alcool.
+
+99
+00:03:07,087 --> 00:03:08,254
+Comment aider un proche ?
+
+100
+00:03:08,375 --> 00:03:10,534
+Écoutez sans juger, évitez les phrases comme
+
+101
+00:03:10,498 --> 00:03:11,710
+« secoue-toi » ou « tu n'as
+
+102
+00:03:11,671 --> 00:03:13,168
+pas de raisons d'être triste »,
+
+103
+00:03:13,124 --> 00:03:15,626
+proposez de l'accompagner chez un professionnel de
+
+104
+00:03:15,582 --> 00:03:17,514
+santé, et prenez au sérieux toute parole
+
+105
+00:03:17,481 --> 00:03:18,355
+évoquant la mort.
+
+106
+00:03:19,149 --> 00:03:20,842
+Si vous ou l'un de vos proches
+
+107
+00:03:20,816 --> 00:03:22,491
+avez des idées suicidaires,
+
+108
+00:03:22,483 --> 00:03:23,641
+ne restez pas seul :
+
+109
+00:03:23,694 --> 00:03:25,117
+contactez les services d'urgence de votre pays.
+
+110
+00:03:25,646 --> 00:03:28,078
+En France, le numéro national de prévention
+
+111
+00:03:28,061 --> 00:03:29,334
+du suicide est le 3114,
+
+112
+00:03:29,301 --> 00:03:30,701
+joignable à toute heure.
+
+113
+00:03:31,493 --> 00:03:31,841
+Retenez :
+
+114
+00:03:31,893 --> 00:03:33,483
+la dépression est une maladie,
+
+115
+00:03:33,457 --> 00:03:34,466
+pas une faiblesse ;
+
+116
+00:03:34,419 --> 00:03:36,734
+elle associe au moins cinq symptômes pendant
+
+117
+00:03:36,705 --> 00:03:37,955
+au moins deux semaines ;
+
+118
+00:03:37,908 --> 00:03:39,838
+elle se soigne par la psychothérapie,
+
+119
+00:03:39,833 --> 00:03:41,384
+les médicaments, ou les deux ;
+
+120
+00:03:41,337 --> 00:03:43,670
+il faut chercher d'autres causes médicales ;
+
+121
+00:03:43,623 --> 00:03:45,703
+et toute idée suicidaire doit être prise
+
+122
+00:03:45,668 --> 00:03:46,900
+au sérieux et en parler.
+
+123
+00:03:47,129 --> 00:03:48,060
+Quelle question avez-vous ?
+
+124
+00:03:48,278 --> 00:03:49,278
+Posez-la en commentaire.
+
+125
+00:03:50,086 --> 00:03:51,512
+Cette vidéo est éducative :
+
+126
+00:03:51,693 --> 00:03:54,086
+elle ne remplace pas une consultation ni
+
+127
+00:03:54,043 --> 00:03:55,032
+un avis médical.
+
+128
+00:03:55,294 --> 00:03:57,159
+Abonnez-vous, et à bientôt sur MedEssentiel.
+
