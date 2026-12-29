@@ -398,3 +398,4 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 - VID-069 Cirrhose : rendu OK (216,5 s), programmée FB 01/01 12:00Z (6b342f217f29b9b1c8fcff1c), YT 04/01 12:00Z (6b342f22078efc1c04b03f95).
 - VID-070 Fibrillation atriale : rendu OK (238,4 s), programmée FB 01/01 21:30Z (6b3433d11cdc4ae84716b670), YT 04/01 21:30Z (6b3433d2ce86eae2982ab6da).
 - VID-071 Parkinson : rendu OK (237,2 s), programmée FB 02/01 12:00Z (6b34380f928076087deef3dd), YT 05/01 12:00Z (6b34380f6951b9cfd0e3a5de).
+- VID-072 Hyperthyroïdie : rendu OK (222,4 s), programmée FB 02/01 21:30Z (6b343cbb3d4aa81d1da6b165), YT 05/01 21:30Z (6b343cbcf694446784a9fb1a).

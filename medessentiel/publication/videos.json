@@ -1642,14 +1642,14 @@
   "niveau_D4": "À valider : options thérapeutiques",
   "vitesse": 1.0,
   "plateformes": "FB+YT",
-  "date": "",
-  "heure_AST": "",
-  "scheduled_at_utc": "",
-  "lien": "",
-  "statut_production": "Rendu en cours",
-  "statut_miniature": "À créer",
-  "statut_fb": "Non programmée",
-  "statut_yt": "Non programmée"
+  "date": "2027-01-02",
+  "heure_AST": "17:30",
+  "scheduled_at_utc": "FB 2027-01-02T21:30Z / YT 2027-01-05T21:30Z",
+  "lien": "FB 6b343cbb3d4aa81d1da6b165 / YT 6b343cbcf694446784a9fb1a",
+  "statut_production": "Rendu OK",
+  "statut_miniature": "Créée",
+  "statut_fb": "Programmée",
+  "statut_yt": "Programmée"
  },
  {
   "vid": "VID-073",
