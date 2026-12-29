@@ -1492,14 +1492,14 @@
   "niveau_D4": "À valider : critères, durées de traitement, numéro national",
   "vitesse": 1.0,
   "plateformes": "FB+YT",
-  "date": "",
-  "heure_AST": "",
-  "scheduled_at_utc": "",
-  "lien": "",
-  "statut_production": "Rendu en cours",
-  "statut_miniature": "À créer",
-  "statut_fb": "Non programmée",
-  "statut_yt": "Non programmée"
+  "date": "2026-12-30",
+  "heure_AST": "17:30",
+  "scheduled_at_utc": "FB 2026-12-30T21:30Z / YT 2027-01-02T21:30Z",
+  "lien": "FB 6b3423257d7a043cd4e4d1d9 / YT 6b3423266ddc09b31caed8ab",
+  "statut_production": "Rendu OK",
+  "statut_miniature": "Créée",
+  "statut_fb": "Programmée",
+  "statut_yt": "Programmée"
  },
  {
   "vid": "VID-066",

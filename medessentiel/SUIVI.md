@@ -392,3 +392,4 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 - 29/12 — Lot de 3 scripts 3D (3D-01 brûlures, 3D-02 traumatisme crânien léger, 3D-03 entorse de cheville) : narration FR + plan de shots (episodes/3d/). D4 à valider : brûlures (refroidissement ~15–20 min, règle de la paume), règles de décision scanner crânien, règles d'Ottawa.
 - 29/12 — VID-079 « NFS en détail » : script (≈1 220 mots, ≈7 min) inspiré du sujet d'un Reel partagé par l'utilisateur (sujet seulement, contenu original ; corrections : basophiles ≠ simple allergie, neutrophiles ↑ pas seulement infection, neutropénie ethnique bénigne). D4 : valeurs de référence, seuils OMS anémie, seuils plaquettes.
 - VID-064 BPCO : rendu OK (254,6 s), programmée FB 30/12 12:00Z (6b341ebb4ab170bfebbef730), YT 02/01 12:00Z (6b341ebb33507634224db58a).
+- VID-065 Dépression : rendu OK (237,2 s), programmée FB 30/12 21:30Z (6b3423257d7a043cd4e4d1d9), YT 02/01 21:30Z (6b3423266ddc09b31caed8ab).
