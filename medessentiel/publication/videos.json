@@ -1567,14 +1567,14 @@
   "niveau_D4": "À valider : détails de prise en charge des complications",
   "vitesse": 1.0,
   "plateformes": "FB+YT",
-  "date": "",
-  "heure_AST": "",
-  "scheduled_at_utc": "",
-  "lien": "",
-  "statut_production": "Rendu en cours",
-  "statut_miniature": "À créer",
-  "statut_fb": "Non programmée",
-  "statut_yt": "Non programmée"
+  "date": "2027-01-01",
+  "heure_AST": "08:00",
+  "scheduled_at_utc": "FB 2027-01-01T12:00Z / YT 2027-01-04T12:00Z",
+  "lien": "FB 6b342f217f29b9b1c8fcff1c / YT 6b342f22078efc1c04b03f95",
+  "statut_production": "Rendu OK",
+  "statut_miniature": "Créée",
+  "statut_fb": "Programmée",
+  "statut_yt": "Programmée"
  },
  {
   "vid": "VID-070",
