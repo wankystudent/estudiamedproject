@@ -35,8 +35,8 @@ B) PLAN DE SHOTS (14 plans)
 N° | Plan | Décor (kit) | Personnages | Action / caméra | Début de phrase (synchro)
 01 | Hook | maison, cuisine (kizin) | PAUL | Casserole renversée, main sur la plaque ; plan serré sur la main rougie, caméra qui tremble | « Une casserole d'eau chaude renversée »
 02 | Intro | urgences, nuit (lopital) | DR MASSENAT | Plan buste face caméra, geste « explique » | « Bienvenue sur MedEssentiel »
-03 | Définition | urgences (lopital) | DR MASSENAT, SONIA | Plan large : la médecin désigne une planche des 3 degrés (cartes 2D en surimpression) | « Une brûlure est une lésion »
-04 | Évaluer : profondeur | urgences (lopital) | DR MASSENAT, PAUL | Plan taille : la médecin montre la main de Paul ; surimpression 1er / 2e / 3e degré | « Voyons d'abord comment on évalue »
+03 | Définition | urgences (lopital) | DR MASSENAT, SONIA | Plan large : le médecin désigne une planche des 3 degrés (cartes 2D en surimpression) | « Une brûlure est une lésion »
+04 | Évaluer : profondeur | urgences (lopital) | DR MASSENAT, PAUL | Plan taille : le médecin montre la main de Paul ; surimpression 1er / 2e / 3e degré | « Voyons d'abord comment on évalue »
 05 | Évaluer : étendue | urgences (lopital) | DR MASSENAT, PAUL | Gros plan : paume de la main posée sur le bras (règle de la paume = 1 %) | « Pour la mesurer rapidement »
 06 | Geste 1 : éloigner | cuisine (kizin) | PAUL, SONIA | Sonia éloigne Paul de la cuisinière, plan large | « Maintenant, les gestes »
 07 | Geste 2 : refroidir | cuisine (kizin) | PAUL, SONIA | Main de Paul sous l'eau courante ; compteur 15–20 min en surimpression | « Deuxième geste : refroidissez »
@@ -79,7 +79,7 @@ N° | Plan | Décor (kit) | Personnages | Action / caméra | Début de phrase (s
 01 | Hook | rue (lari) | PAUL | Paul à vélo trébuche, plan large puis chute ; plan serré sur son visage étourdi | « Une chute de vélo »
 02 | Intro | urgences, nuit (lopital) | DR MASSENAT | Plan buste face caméra | « Bienvenue sur MedEssentiel »
 03 | Définition | urgences (lopital) | DR MASSENAT | Plan taille ; schéma du cerveau dans le crâne (2D en surimpression) | « Un traumatisme crânien est un choc »
-04 | Signes de commotion | urgences (lopital) | PAUL, DR MASSENAT | Paul assis sur le lit, main sur le front ; la médecin l'interroge | « Quels signes après un choc »
+04 | Signes de commotion | urgences (lopital) | PAUL, DR MASSENAT | Paul assis sur le lit, main sur le front ; le médecin l'interroge | « Quels signes après un choc »
 05 | Signes d'alerte | urgences (lopital) | DR MASSENAT | Carte rouge en surimpression : 8 signes d'alerte | « Mais il existe des signes d'alerte »
 06 | Personnes à risque | urgences (lopital) | DR MASSENAT, PAUL | Plan large ; icônes : âgé, anticoagulant, enfant | « Certaines personnes sont plus à risque »
 07 | Examen | urgences (lopital) | DR MASSENAT, PAUL | Gros plan : lampe devant les pupilles, plan taille | « Que fait le médecin »
