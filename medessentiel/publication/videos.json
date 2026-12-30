@@ -1725,5 +1725,30 @@
   "statut_miniature": "Créée",
   "statut_fb": "Programmée",
   "statut_yt": "Programmée"
+ },
+ {
+  "vid": "VID-082",
+  "ep": 303,
+  "titre": "Entorse de cheville : faut-il une radio ? (version 3D)",
+  "specialite": "Traumatologie / Médecine du sport",
+  "categorie_yt": "Éducation",
+  "duree_s": 192,
+  "icone": "bone",
+  "miniature": "ENTORSE|de cheville",
+  "accroche": "Faut-il toujours une radio ?",
+  "description": "Entorse de cheville : ligaments, trois grades, signes, règles d’Ottawa pour décider d’une radiographie, protéger-froid-compression-surélévation, remobilisation précoce et prévention de la récidive. Vidéo éducative en 3D ; à valider par relecture médicale.",
+  "hashtags": "#Entorse #Cheville #MédecineDuSport #MedEssentiel",
+  "sources": "Informations générales d’orthopédie et de médecine du sport",
+  "niveau_D4": "À valider : critères d’Ottawa (formulation), durée du froid, orthèse",
+  "vitesse": 1.0,
+  "plateformes": "FB+YT",
+  "date": "",
+  "heure_AST": "",
+  "scheduled_at_utc": "",
+  "lien": "",
+  "statut_production": "Rendu en cours",
+  "statut_miniature": "À créer",
+  "statut_fb": "Non programmée",
+  "statut_yt": "Non programmée"
  }
 ]

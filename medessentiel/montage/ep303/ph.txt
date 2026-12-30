@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=Une_entorse_est_une_lésion x04=On_distingue_trois_grades x05=Quels_signes x06=Comment_faire_la_différence x07=Que_faire_dans_les_premières_heures x08=Des_antalgiques x09=Un_point_important x10=Consultez_rapidement x11=Pour_prévenir_une_récidive x12=Retenez x13=Cette_vidéo_est_éducative
