@@ -1675,5 +1675,30 @@
   "statut_miniature": "Créée",
   "statut_fb": "Programmée",
   "statut_yt": "Programmée"
+ },
+ {
+  "vid": "VID-080",
+  "ep": 301,
+  "titre": "Brûlures : les bons gestes (version 3D)",
+  "specialite": "Urgences / Premiers secours",
+  "categorie_yt": "Éducation",
+  "duree_s": 215,
+  "icone": "flame",
+  "miniature": "BRÛLURES|les bons gestes",
+  "accroche": "Eau tempérée, 20 minutes : le geste qui compte.",
+  "description": "Brûlures : évaluer la profondeur, l étendue et la localisation, puis les trois gestes (éloigner, refroidir, protéger), ce qu il ne faut pas faire et quand aller aux urgences. Vidéo éducative en 3D ; à valider par relecture médicale.",
+  "hashtags": "#Brûlure #PremiersSecours #Urgences #MedEssentiel",
+  "sources": "Informations générales de premiers secours",
+  "niveau_D4": "À valider : durée de refroidissement, conduite à tenir, doses habituelles de paracétamol",
+  "vitesse": 1.0,
+  "plateformes": "FB+YT",
+  "date": "",
+  "heure_AST": "",
+  "scheduled_at_utc": "",
+  "lien": "",
+  "statut_production": "Rendu en cours",
+  "statut_miniature": "À créer",
+  "statut_fb": "Non programmée",
+  "statut_yt": "Non programmée"
  }
 ]
