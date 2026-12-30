@@ -1692,13 +1692,13 @@
   "niveau_D4": "À valider : durée de refroidissement, conduite à tenir, doses habituelles de paracétamol",
   "vitesse": 1.0,
   "plateformes": "FB+YT",
-  "date": "",
-  "heure_AST": "",
-  "scheduled_at_utc": "",
-  "lien": "",
-  "statut_production": "Rendu en cours",
-  "statut_miniature": "À créer",
-  "statut_fb": "Non programmée",
-  "statut_yt": "Non programmée"
+  "date": "2027-01-03",
+  "heure_AST": "17:30",
+  "scheduled_at_utc": "FB 2027-01-03T21:30Z / YT 2027-01-06T21:30Z",
+  "lien": "FB 6b3489aae0aec6c5caa98d28 / YT 6b3489aa3ac6b0f38c9684a1",
+  "statut_production": "Rendu OK (hybride 3D+2D)",
+  "statut_miniature": "Créée",
+  "statut_fb": "Programmée",
+  "statut_yt": "Programmée"
  }
 ]

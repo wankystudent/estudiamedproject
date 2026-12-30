@@ -400,3 +400,4 @@ Statuts : à rédiger → à vérifier → prêt pour HeyGen → généré → c
 - VID-071 Parkinson : rendu OK (237,2 s), programmée FB 02/01 12:00Z (6b34380f928076087deef3dd), YT 05/01 12:00Z (6b34380f6951b9cfd0e3a5de).
 - VID-072 Hyperthyroïdie : rendu OK (222,4 s), programmée FB 02/01 21:30Z (6b343cbb3d4aa81d1da6b165), YT 05/01 21:30Z (6b343cbcf694446784a9fb1a).
 - VID-073 Polyarthrite : rendu OK (222,3 s), programmée FB 03/01 12:00Z (6b344085ec090e7a09df9f54), YT 06/01 12:00Z (6b344086e35f07b40e7c85ca). File 2D 064-073 terminée.
+- 30/12 — VID-080 / 3D-01 « Brûlures » (hybride : 5 plans 3D ≈ 27 s — Dr Massenat, Paul, Sonia — + cartes 2D + B-roll Pixabay, 215 s) : rendu OK, miniature créée, programmée FB 03/01 21:30Z / YT 06/01 21:30Z. D4 : durée de refroidissement, conduite à tenir, paracétamol « doses habituelles ». Fiche personnages non validée visuellement par l'utilisateur.
