@@ -1,6 +1,6 @@
 MEDESSENTIEL 3D — LOT DE 3 SCRIPTS (3D-01 à 3D-03)
 Format : voix off française (3 min minimum) + plan de shots pour le kit 3D.
-Personnages originaux : DR RIVIÈRE (urgentiste), MARC (patient), SOPHIE (infirmière). Décors du kit : lopital, kizin, chanm, lari.
+Personnages originaux : DR MASSENAT (urgentiste), PAUL (patient), SONIA (infirmière). Décors du kit : lopital, kizin, chanm, lari.
 Rendu 3D : sur l'ordinateur de l'utilisateur (GPU). Lancer après validation des fiches personnages.
 
 ======================================================================
@@ -33,20 +33,20 @@ Cette vidéo est éducative : elle ne remplace pas une consultation ni un avis m
 
 B) PLAN DE SHOTS (14 plans)
 N° | Plan | Décor (kit) | Personnages | Action / caméra | Début de phrase (synchro)
-01 | Hook | maison, cuisine (kizin) | MARC | Casserole renversée, main sur la plaque ; plan serré sur la main rougie, caméra qui tremble | « Une casserole d'eau chaude renversée »
-02 | Intro | urgences, nuit (lopital) | DR RIVIÈRE | Plan buste face caméra, geste « explique » | « Bienvenue sur MedEssentiel »
-03 | Définition | urgences (lopital) | DR RIVIÈRE, SOPHIE | Plan large : la médecin désigne une planche des 3 degrés (cartes 2D en surimpression) | « Une brûlure est une lésion »
-04 | Évaluer : profondeur | urgences (lopital) | DR RIVIÈRE, MARC | Plan taille : la médecin montre la main de Marc ; surimpression 1er / 2e / 3e degré | « Voyons d'abord comment on évalue »
-05 | Évaluer : étendue | urgences (lopital) | DR RIVIÈRE, MARC | Gros plan : paume de la main posée sur le bras (règle de la paume = 1 %) | « Pour la mesurer rapidement »
-06 | Geste 1 : éloigner | cuisine (kizin) | MARC, SOPHIE | Sophie éloigne Marc de la cuisinière, plan large | « Maintenant, les gestes »
-07 | Geste 2 : refroidir | cuisine (kizin) | MARC, SOPHIE | Main de Marc sous l'eau courante ; compteur 15–20 min en surimpression | « Deuxième geste : refroidissez »
-08 | À éviter | urgences (lopital) | DR RIVIÈRE | Plan buste, geste « stop » ; surimpression barrée : beurre, huile, dentifrice | « Ce qu'il ne faut surtout pas faire »
-09 | Geste 3 : couvrir | urgences (lopital) | SOPHIE, MARC | Sophie pose un pansement non adhésif, plan taille | « Troisième geste : protégez »
-10 | Quand aller aux urgences | urgences (lopital) | DR RIVIÈRE | Plan buste, liste de critères en surimpression (carte rouge) | « Quand faut-il aller aux urgences »
-11 | Brûlures chimique / électrique | urgences (lopital) | DR RIVIÈRE | Plan buste, deux cartes en surimpression : rincer / couper le courant | « Une brûlure chimique »
-12 | Prévenir | cuisine (kizin) | MARC | Marc tourne le manche de la casserole vers l'intérieur, plan taille | « Comment prévenir »
-13 | Retenez | urgences (lopital) | DR RIVIÈRE | Plan buste, 5 points en surimpression | « Retenez »
-14 | Fin | urgences (lopital) | DR RIVIÈRE | Plan buste, salut de la main, fondu au noir + disclaimer | « Cette vidéo est éducative »
+01 | Hook | maison, cuisine (kizin) | PAUL | Casserole renversée, main sur la plaque ; plan serré sur la main rougie, caméra qui tremble | « Une casserole d'eau chaude renversée »
+02 | Intro | urgences, nuit (lopital) | DR MASSENAT | Plan buste face caméra, geste « explique » | « Bienvenue sur MedEssentiel »
+03 | Définition | urgences (lopital) | DR MASSENAT, SONIA | Plan large : la médecin désigne une planche des 3 degrés (cartes 2D en surimpression) | « Une brûlure est une lésion »
+04 | Évaluer : profondeur | urgences (lopital) | DR MASSENAT, PAUL | Plan taille : la médecin montre la main de Paul ; surimpression 1er / 2e / 3e degré | « Voyons d'abord comment on évalue »
+05 | Évaluer : étendue | urgences (lopital) | DR MASSENAT, PAUL | Gros plan : paume de la main posée sur le bras (règle de la paume = 1 %) | « Pour la mesurer rapidement »
+06 | Geste 1 : éloigner | cuisine (kizin) | PAUL, SONIA | Sonia éloigne Paul de la cuisinière, plan large | « Maintenant, les gestes »
+07 | Geste 2 : refroidir | cuisine (kizin) | PAUL, SONIA | Main de Paul sous l'eau courante ; compteur 15–20 min en surimpression | « Deuxième geste : refroidissez »
+08 | À éviter | urgences (lopital) | DR MASSENAT | Plan buste, geste « stop » ; surimpression barrée : beurre, huile, dentifrice | « Ce qu'il ne faut surtout pas faire »
+09 | Geste 3 : couvrir | urgences (lopital) | SONIA, PAUL | Sonia pose un pansement non adhésif, plan taille | « Troisième geste : protégez »
+10 | Quand aller aux urgences | urgences (lopital) | DR MASSENAT | Plan buste, liste de critères en surimpression (carte rouge) | « Quand faut-il aller aux urgences »
+11 | Brûlures chimique / électrique | urgences (lopital) | DR MASSENAT | Plan buste, deux cartes en surimpression : rincer / couper le courant | « Une brûlure chimique »
+12 | Prévenir | cuisine (kizin) | PAUL | Paul tourne le manche de la casserole vers l'intérieur, plan taille | « Comment prévenir »
+13 | Retenez | urgences (lopital) | DR MASSENAT | Plan buste, 5 points en surimpression | « Retenez »
+14 | Fin | urgences (lopital) | DR MASSENAT | Plan buste, salut de la main, fondu au noir + disclaimer | « Cette vidéo est éducative »
 
 ======================================================================
 3D-02 — Traumatisme crânien : quand faut-il s'inquiéter ?
@@ -76,18 +76,18 @@ Cette vidéo est éducative : elle ne remplace pas une consultation ni un avis m
 
 B) PLAN DE SHOTS (12 plans)
 N° | Plan | Décor (kit) | Personnages | Action / caméra | Début de phrase (synchro)
-01 | Hook | rue (lari) | MARC | Marc à vélo trébuche, plan large puis chute ; plan serré sur son visage étourdi | « Une chute de vélo »
-02 | Intro | urgences, nuit (lopital) | DR RIVIÈRE | Plan buste face caméra | « Bienvenue sur MedEssentiel »
-03 | Définition | urgences (lopital) | DR RIVIÈRE | Plan taille ; schéma du cerveau dans le crâne (2D en surimpression) | « Un traumatisme crânien est un choc »
-04 | Signes de commotion | urgences (lopital) | MARC, DR RIVIÈRE | Marc assis sur le lit, main sur le front ; la médecin l'interroge | « Quels signes après un choc »
-05 | Signes d'alerte | urgences (lopital) | DR RIVIÈRE | Carte rouge en surimpression : 8 signes d'alerte | « Mais il existe des signes d'alerte »
-06 | Personnes à risque | urgences (lopital) | DR RIVIÈRE, MARC | Plan large ; icônes : âgé, anticoagulant, enfant | « Certaines personnes sont plus à risque »
-07 | Examen | urgences (lopital) | DR RIVIÈRE, MARC | Gros plan : lampe devant les pupilles, plan taille | « Que fait le médecin »
-08 | Surveillance à la maison | chambre (chanm) | MARC, SOPHIE | Marc au lit, Sophie assise près de lui, lampe allumée | « À la maison »
-09 | Reprise progressive | rue (lari) | MARC | Marc marche lentement puis casque posé sur le guidon | « Une reprise trop précoce »
-10 | Prévenir | rue (lari) | MARC | Marc met son casque, plan taille | « Pour prévenir »
-11 | Retenez | urgences (lopital) | DR RIVIÈRE | Plan buste, 4 points en surimpression | « Retenez »
-12 | Fin | urgences (lopital) | DR RIVIÈRE | Salut, fondu au noir + disclaimer | « Cette vidéo est éducative »
+01 | Hook | rue (lari) | PAUL | Paul à vélo trébuche, plan large puis chute ; plan serré sur son visage étourdi | « Une chute de vélo »
+02 | Intro | urgences, nuit (lopital) | DR MASSENAT | Plan buste face caméra | « Bienvenue sur MedEssentiel »
+03 | Définition | urgences (lopital) | DR MASSENAT | Plan taille ; schéma du cerveau dans le crâne (2D en surimpression) | « Un traumatisme crânien est un choc »
+04 | Signes de commotion | urgences (lopital) | PAUL, DR MASSENAT | Paul assis sur le lit, main sur le front ; la médecin l'interroge | « Quels signes après un choc »
+05 | Signes d'alerte | urgences (lopital) | DR MASSENAT | Carte rouge en surimpression : 8 signes d'alerte | « Mais il existe des signes d'alerte »
+06 | Personnes à risque | urgences (lopital) | DR MASSENAT, PAUL | Plan large ; icônes : âgé, anticoagulant, enfant | « Certaines personnes sont plus à risque »
+07 | Examen | urgences (lopital) | DR MASSENAT, PAUL | Gros plan : lampe devant les pupilles, plan taille | « Que fait le médecin »
+08 | Surveillance à la maison | chambre (chanm) | PAUL, SONIA | Paul au lit, Sonia assise près de lui, lampe allumée | « À la maison »
+09 | Reprise progressive | rue (lari) | PAUL | Paul marche lentement puis casque posé sur le guidon | « Une reprise trop précoce »
+10 | Prévenir | rue (lari) | PAUL | Paul met son casque, plan taille | « Pour prévenir »
+11 | Retenez | urgences (lopital) | DR MASSENAT | Plan buste, 4 points en surimpression | « Retenez »
+12 | Fin | urgences (lopital) | DR MASSENAT | Salut, fondu au noir + disclaimer | « Cette vidéo est éducative »
 
 ======================================================================
 3D-03 — Entorse de cheville : que faire, et quand faire une radio ?
@@ -119,15 +119,15 @@ Cette vidéo est éducative : elle ne remplace pas une consultation ni un avis m
 
 B) PLAN DE SHOTS (12 plans)
 N° | Plan | Décor (kit) | Personnages | Action / caméra | Début de phrase (synchro)
-01 | Hook | terrain / rue (lari) | MARC | Marc court, son pied se tord sur le sol irrégulier, plan serré sur la cheville | « Un pied qui se tord »
-02 | Intro | urgences (lopital) | DR RIVIÈRE | Plan buste face caméra | « Bienvenue sur MedEssentiel »
-03 | Définition | urgences (lopital) | DR RIVIÈRE | Schéma 2D des ligaments de la cheville en surimpression | « Une entorse est une lésion des ligaments »
-04 | 3 grades | urgences (lopital) | DR RIVIÈRE, MARC | Plan taille, 3 cartes grade 1/2/3 | « On distingue trois grades »
-05 | Signes | urgences (lopital) | MARC | Marc assis, cheville gonflée en gros plan | « Quels signes »
-06 | Règles d'Ottawa | urgences (lopital) | DR RIVIÈRE, MARC | La médecin palpe la cheville ; surimpression des points de pression | « Les règles d'Ottawa »
-07 | Premières heures | urgences (lopital) | SOPHIE, MARC | Sophie pose de la glace dans un linge puis une bande de compression | « Que faire dans les premières heures »
-08 | Remobiliser | urgences (lopital) | DR RIVIÈRE, MARC | Marc fait ses premiers pas avec une orthèse, plan large | « Il ne faut pas immobiliser longtemps »
-09 | Quand consulter | urgences (lopital) | DR RIVIÈRE | Carte rouge en surimpression | « Consultez rapidement »
-10 | Prévenir la récidive | rue (lari) | MARC | Marc fait un exercice d'équilibre, plan large | « Pour prévenir une récidive »
-11 | Retenez | urgences (lopital) | DR RIVIÈRE | Plan buste, 5 points | « Retenez »
-12 | Fin | urgences (lopital) | DR RIVIÈRE | Salut, fondu au noir + disclaimer | « Cette vidéo est éducative »
+01 | Hook | terrain / rue (lari) | PAUL | Paul court, son pied se tord sur le sol irrégulier, plan serré sur la cheville | « Un pied qui se tord »
+02 | Intro | urgences (lopital) | DR MASSENAT | Plan buste face caméra | « Bienvenue sur MedEssentiel »
+03 | Définition | urgences (lopital) | DR MASSENAT | Schéma 2D des ligaments de la cheville en surimpression | « Une entorse est une lésion des ligaments »
+04 | 3 grades | urgences (lopital) | DR MASSENAT, PAUL | Plan taille, 3 cartes grade 1/2/3 | « On distingue trois grades »
+05 | Signes | urgences (lopital) | PAUL | Paul assis, cheville gonflée en gros plan | « Quels signes »
+06 | Règles d'Ottawa | urgences (lopital) | DR MASSENAT, PAUL | La médecin palpe la cheville ; surimpression des points de pression | « Les règles d'Ottawa »
+07 | Premières heures | urgences (lopital) | SONIA, PAUL | Sonia pose de la glace dans un linge puis une bande de compression | « Que faire dans les premières heures »
+08 | Remobiliser | urgences (lopital) | DR MASSENAT, PAUL | Paul fait ses premiers pas avec une orthèse, plan large | « Il ne faut pas immobiliser longtemps »
+09 | Quand consulter | urgences (lopital) | DR MASSENAT | Carte rouge en surimpression | « Consultez rapidement »
+10 | Prévenir la récidive | rue (lari) | PAUL | Paul fait un exercice d'équilibre, plan large | « Pour prévenir une récidive »
+11 | Retenez | urgences (lopital) | DR MASSENAT | Plan buste, 5 points | « Retenez »
+12 | Fin | urgences (lopital) | DR MASSENAT | Salut, fondu au noir + disclaimer | « Cette vidéo est éducative »
