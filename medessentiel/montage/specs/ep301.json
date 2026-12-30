@@ -1,16 +1,306 @@
-{"ep":"301","nom":"Brûlures","hook":["Une casserole renversée,<br>une main brûlée.","Les premières minutes<div style=\"color:#13A8A8;margin-top:12px\">comptent énormément.</div>"],"titre":"Les <span style=\"color:#13A8A8\">brûlures</span>",
-"cartes":[
-{"ph":"Une brûlure est une lésion","chip":"DÉFINITION","titre":"Une lésion de la peau","rows":[["Causes","chaleur, chimique, électricité","o"],["À la maison","liquide chaud, flamme","r"],["Surtout","le jeune enfant","t"]]},
-{"ph":"Voyons d'abord comment","chip":"ÉVALUATION","titre":"Trois éléments","rows":[["Profondeur","les degrés","r"],["Étendue","la surface brûlée","o"],["Localisation","zones plus graves","t"]]},
-{"ph":"Au premier degré","chip":"PROFONDEUR","titre":"Trois degrés","rows":[["1er degré","rouge, douloureux, sans cloque","g"],["2e degré","cloques, douleur vive","o"],["3e degré","blanc, brun ou noirâtre","r"],["3e degré","souvent peu douloureux","r"]]},
-{"ph":"Ensuite l'étendue","chip":"ÉTENDUE ET LIEU","titre":"Surface et zones à risque","rows":[["Paume","de la personne brûlée ≈ 1 %","o"],["Zones graves","visage, mains, pieds","r"],["Aussi","organes génitaux, articulations","r"]]},
-{"ph":"Premier geste","chip":"1er GESTE","titre":"Éloigner, se protéger","rows":[["Éloigner","de la source de chaleur","t"],["Se protéger","vous aussi","t"],["Vêtements en feu","couverture, rouler au sol","r"]]},
-{"ph":"Deuxième geste","chip":"2e GESTE","titre":"Refroidir","rows":[["Eau","fraîche, tempérée","t"],["Durée","15 à 20 minutes","r"],["Jamais","eau glacée, glace","r"],["Retirer","vêtements, bijoux","o"]]},
-{"ph":"Troisième geste","chip":"3e GESTE","titre":"Protéger","rows":[["Couvrir","linge propre, pansement non adhésif","g"],["À défaut","film alimentaire propre","t"],["Sans serrer","","o"]]},
-{"ph":"Ce qu'il ne faut","chip":"À ÉVITER","titre":"Ne rien appliquer","rows":[["Rien dessus","beurre, huile, dentifrice","r"],["Aussi","toile d'araignée, produit traditionnel","r"],["Ne pas","percer les cloques, frotter","r"]],"red":true},
-{"ph":"Quand faut-il aller","chip":"URGENCES","titre":"Quand consulter vite","rows":[["Profonde","blanche ou noire","r"],["Étendue","plus grande que la paume","r"],["Zones","visage, mains, pieds, génitaux, articulation","o"],["Cause","produit chimique, électricité","o"],["Personnes","nourrisson, enfant, enceinte, âgée","t"]]},
-{"ph":"Appelez aussi les secours","chip":"SITUATIONS PARTICULIÈRES","titre":"Fumée, chimique, électrique","rows":[["Fumée inhalée","toux, voix rauque, suie","r"],["Chimique","rincer abondamment à l'eau","t"],["Électrique","couper le courant d'abord","r"]]},
-{"ph":"Pour la douleur","chip":"DOULEUR ET TÉTANOS","titre":"Pensez-y","rows":[["Douleur","paracétamol, doses habituelles","t"],["Tétanos","vérifier la vaccination","o"]]},
-{"ph":"Comment prévenir","chip":"PRÉVENTION","titre":"Éviter l'accident","rows":[["Casseroles","manches vers l'intérieur","t"],["Liquides chauds","hors de portée","r"],["Enfant","jamais seul près du feu","r"],["Bain","régler l'eau chaude","o"]]}
+{
+"ep": "301",
+"nom": "Brûlures",
+"hook": [
+"Une casserole renversée,<br>une main brûlée.",
+"Les premières minutes<div style=\"color:#13A8A8;margin-top:12px\">comptent énormément.</div>"
 ],
-"retenez_titre":"Cinq idées","retenez":[["éloigner de la source","t"],["refroidir ≈ 20 minutes, eau tempérée","t"],["couvrir proprement","g"],["ne rien appliquer d'autre","r"],["consulter si profonde, étendue ou à risque","o"]],"ph_retenez":"Retenez","sources":"Informations générales de premiers secours"}
+"titre": "Les <span style=\"color:#13A8A8\">brûlures</span>",
+"cartes": [
+{
+"ph": "Une brûlure est une lésion",
+"chip": "DÉFINITION",
+"titre": "Une lésion de la peau",
+"rows": [
+[
+"Causes",
+"chaleur, chimique, électricité",
+"o"
+],
+[
+"À la maison",
+"liquide chaud, flamme",
+"r"
+],
+[
+"Surtout",
+"le jeune enfant",
+"t"
+]
+]
+},
+{
+"ph": "Voyons d'abord comment",
+"chip": "ÉVALUATION",
+"titre": "Trois éléments",
+"rows": [
+[
+"Profondeur",
+"les degrés",
+"r"
+],
+[
+"Étendue",
+"la surface brûlée",
+"o"
+],
+[
+"Localisation",
+"zones plus graves",
+"t"
+]
+]
+},
+{
+"ph": "Au premier degré",
+"chip": "PROFONDEUR",
+"titre": "Trois degrés",
+"rows": [
+[
+"1er degré",
+"rouge, douloureux, sans cloque",
+"g"
+],
+[
+"2e degré",
+"cloques, douleur vive",
+"o"
+],
+[
+"3e degré",
+"blanc, brun ou noirâtre, souvent peu douloureux",
+"r"
+]
+]
+},
+{
+"ph": "Ensuite l'étendue",
+"chip": "ÉTENDUE ET LIEU",
+"titre": "Surface et zones à risque",
+"rows": [
+[
+"Paume",
+"de la personne brûlée ≈ 1 %",
+"o"
+],
+[
+"Zones graves",
+"visage, mains, pieds",
+"r"
+],
+[
+"Aussi",
+"organes génitaux, articulations",
+"r"
+]
+]
+},
+{
+"ph": "Premier geste",
+"chip": "1er GESTE",
+"titre": "Éloigner, se protéger",
+"rows": [
+[
+"Éloigner",
+"de la source de chaleur",
+"t"
+],
+[
+"Se protéger",
+"vous aussi",
+"t"
+],
+[
+"Vêtements en feu",
+"couverture, rouler au sol",
+"r"
+]
+]
+},
+{
+"ph": "Deuxième geste",
+"chip": "2e GESTE",
+"titre": "Refroidir",
+"rows": [
+[
+"Eau",
+"fraîche, tempérée",
+"t"
+],
+[
+"Durée",
+"15 à 20 minutes",
+"r"
+],
+[
+"Jamais",
+"eau glacée, glace",
+"r"
+],
+[
+"Retirer",
+"vêtements, bijoux",
+"o"
+]
+]
+},
+{
+"ph": "Troisième geste",
+"chip": "3e GESTE",
+"titre": "Protéger",
+"rows": [
+[
+"Couvrir",
+"linge propre, pansement non adhésif",
+"g"
+],
+[
+"À défaut",
+"film alimentaire propre, sans serrer",
+"t"
+]
+]
+},
+{
+"ph": "Ce qu'il ne faut",
+"chip": "À ÉVITER",
+"titre": "Ne rien appliquer",
+"rows": [
+[
+"Rien dessus",
+"beurre, huile, dentifrice",
+"r"
+],
+[
+"Aussi",
+"toile d'araignée, produit traditionnel",
+"r"
+],
+[
+"Ne pas",
+"percer les cloques, frotter",
+"r"
+]
+],
+"red": true
+},
+{
+"ph": "Quand faut-il aller",
+"chip": "URGENCES",
+"titre": "Quand consulter vite",
+"rows": [
+[
+"Profonde",
+"blanche ou noire",
+"r"
+],
+[
+"Étendue",
+"plus grande que la paume",
+"r"
+],
+[
+"Zones",
+"visage, mains, pieds, génitaux, articulation",
+"o"
+],
+[
+"Aussi",
+"chimique, électrique, âges à risque",
+"o"
+]
+]
+},
+{
+"ph": "Appelez aussi les secours",
+"chip": "CAS PARTICULIERS",
+"titre": "Fumée, chimique, électrique",
+"rows": [
+[
+"Fumée inhalée",
+"toux, voix rauque, suie",
+"r"
+],
+[
+"Chimique",
+"rincer abondamment à l'eau",
+"t"
+],
+[
+"Électrique",
+"couper le courant d'abord",
+"r"
+]
+]
+},
+{
+"ph": "Pour la douleur",
+"chip": "DOULEUR ET TÉTANOS",
+"titre": "Pensez-y",
+"rows": [
+[
+"Douleur",
+"paracétamol, doses habituelles",
+"t"
+],
+[
+"Tétanos",
+"vérifier la vaccination",
+"o"
+]
+]
+},
+{
+"ph": "Comment prévenir",
+"chip": "PRÉVENTION",
+"titre": "Éviter l'accident",
+"rows": [
+[
+"Casseroles",
+"manches vers l'intérieur",
+"t"
+],
+[
+"Liquides chauds",
+"hors de portée",
+"r"
+],
+[
+"Enfant",
+"jamais seul près du feu",
+"r"
+],
+[
+"Bain",
+"régler l'eau chaude",
+"o"
+]
+]
+}
+],
+"retenez_titre": "Cinq idées",
+"retenez": [
+[
+"éloigner de la source",
+"t"
+],
+[
+"refroidir ≈ 20 minutes, eau tempérée",
+"t"
+],
+[
+"couvrir proprement",
+"g"
+],
+[
+"ne rien appliquer d'autre",
+"r"
+],
+[
+"consulter si profonde, étendue ou à risque",
+"o"
+]
+],
+"ph_retenez": "Retenez",
+"sources": "Informations générales de premiers secours"
+}
