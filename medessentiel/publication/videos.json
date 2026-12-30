@@ -1717,13 +1717,13 @@
   "niveau_D4": "À valider : règles de décision du scanner, durée de surveillance, reprise du sport",
   "vitesse": 1.0,
   "plateformes": "FB+YT",
-  "date": "",
-  "heure_AST": "",
-  "scheduled_at_utc": "",
-  "lien": "",
-  "statut_production": "Rendu en cours",
-  "statut_miniature": "À créer",
-  "statut_fb": "Non programmée",
-  "statut_yt": "Non programmée"
+  "date": "2027-01-04",
+  "heure_AST": "08:00",
+  "scheduled_at_utc": "FB 2027-01-04T12:00Z / YT 2027-01-07T12:00Z",
+  "lien": "FB 6b349e5f7071541e9c7fe2db / YT 6b349e5fc0fd69765d61c323",
+  "statut_production": "Rendu OK (hybride 3D+2D)",
+  "statut_miniature": "Créée",
+  "statut_fb": "Programmée",
+  "statut_yt": "Programmée"
  }
 ]
