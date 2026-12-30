@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=Un_traumatisme_crânien_est_un_choc x04=Quels_signes_après_un_choc x05=Mais_il_existe_des_signes x06=Des_convulsions x07=Certaines_personnes_sont_plus x08=Chez_le_nourrisson x09=Toute_chute_de_haut x10=Que_fait_le_médecin x11=Si_tout_est_rassurant x12=Le_repos_est_conseillé x13=Pour_prévenir x14=Retenez x15=Cette_vidéo_est_éducative
