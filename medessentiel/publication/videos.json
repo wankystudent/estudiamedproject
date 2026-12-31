@@ -1771,12 +1771,14 @@
     "plateformes": "FB+YT",
     "date": "",
     "heure_AST": "",
-    "scheduled_at_utc": "",
-    "lien": "",
+    "scheduled_at_utc": "FB 2027-01-06T12:00Z / YT 2027-01-09T12:00Z",
+    "lien": "https://cdn.omnisocials.com/file/library-omnisocials/2a16f668-837f-445c-a8c4-a8c2e51c3e3b/library/1798740140575-jjtbtl_38b687f0-7994-4b6f-bd03-980816db462d.mp4",
     "statut_production": "Rendu en cours",
     "statut_miniature": "À créer",
     "statut_fb": "Non programmée",
-    "statut_yt": "Non programmée"
+    "statut_yt": "Non programmée",
+    "zernio_fb": "6b3698bcc2e59c4ec8c135df",
+    "zernio_yt": "6b3698be4fcb2b067cf43312"
   },
   {
     "vid": "VID-084",
