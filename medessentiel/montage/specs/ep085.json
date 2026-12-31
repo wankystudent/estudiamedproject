@@ -9,7 +9,7 @@
  "cartes": [
   {
    "ph": "Première situation",
-   "chip": "RÈGLES DOULOUREUSES",
+   "chip": "DYSMÉNORRHÉE",
    "titre": "Anti-inflammatoires",
    "rows": [
     [
@@ -45,8 +45,8 @@
      "r"
     ],
     [
-     "Cause possible",
-     "endométriose",
+     "Cause",
+     "endométriose possible",
      "o"
     ],
     [
@@ -59,7 +59,7 @@
   },
   {
    "ph": "Deuxième situation",
-   "chip": "NAUSÉES DE GROSSESSE",
+   "chip": "NAUSÉES",
    "titre": "D'abord des mesures simples",
    "rows": [
     [
@@ -109,7 +109,7 @@
   },
   {
    "ph": "Troisième situation",
-   "chip": "DIARRHÉE DE L'ENFANT",
+   "chip": "DIARRHÉE ENFANT",
    "titre": "Réhydrater",
    "rows": [
     [
@@ -123,7 +123,7 @@
      "g"
     ],
     [
-     "Alimentation",
+     "Aliments",
      "continuer, allaiter",
      "t"
     ],
@@ -150,7 +150,7 @@
      "r"
     ],
     [
-     "Déshydratation",
+     "Signes",
      "yeux enfoncés, urines rares",
      "r"
     ],
@@ -164,7 +164,7 @@
   },
   {
    "ph": "Quatrième situation",
-   "chip": "HTA DE LA GROSSESSE",
+   "chip": "HTA GROSSESSE",
    "titre": "Prééclampsie",
    "rows": [
     [
@@ -183,8 +183,8 @@
      "o"
     ],
     [
-     "Aspirine faible dose",
-     "prévention, sur avis médical",
+     "Aspirine",
+     "faible dose, prévention, sur avis médical",
      "t"
     ]
    ]

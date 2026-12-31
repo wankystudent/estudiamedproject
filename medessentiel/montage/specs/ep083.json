@@ -199,7 +199,7 @@
   },
   {
    "ph": "La doxycycline",
-   "chip": "TRAITEMENTS ASSOCIÉS",
+   "chip": "EN COMPLÉMENT",
    "titre": "En complément",
    "rows": [
     [
@@ -213,8 +213,8 @@
      "t"
     ],
     [
-     "Antihistaminiques",
-     "soulagent les démangeaisons",
+     "Démangeaisons",
+     "antihistaminiques",
      "t"
     ]
    ]

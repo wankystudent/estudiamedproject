@@ -36,7 +36,7 @@
   },
   {
    "ph": "Deuxième infection",
-   "chip": "MÉNINGITE BACTÉRIENNE",
+   "chip": "MÉNINGITE",
    "titre": "Chaque heure compte",
    "rows": [
     [
@@ -105,8 +105,8 @@
      "o"
     ],
     [
-     "Cotrimoxazole",
-     "prévention, pas un antirétroviral",
+     "Prévention",
+     "cotrimoxazole, pas un antirétroviral",
      "r"
     ]
    ]
@@ -117,17 +117,17 @@
    "titre": "Charge virale indétectable",
    "rows": [
     [
-     "Virus dans le sang",
-     "indétectable",
+     "Virus",
+     "indétectable dans le sang",
      "g"
     ],
     [
-     "Transmission sexuelle",
+     "Sexualité",
      "plus de transmission",
      "g"
     ],
     [
-     "Arrêt du traitement",
+     "Arrêt",
      "le virus remonte",
      "r"
     ]
@@ -185,7 +185,7 @@
   },
   {
    "ph": "Cinquième infection",
-   "chip": "VAGINOSE BACTÉRIENNE",
+   "chip": "VAGINOSE",
    "titre": "Déséquilibre de la flore",
    "rows": [
     [
