@@ -1,0 +1,248 @@
+{
+ "ep": "083",
+ "nom": "Maladies tropicales",
+ "hook": [
+  "Fièvre au retour de voyage,<br>crises douloureuses,<br>démangeaisons.",
+  "Cinq maladies,<div style=\"color:#13A8A8;margin-top:12px\">un traitement chacune</div>"
+ ],
+ "titre": "Maladies <span style=\"color:#13A8A8\">tropicales</span>",
+ "cartes": [
+  {
+   "ph": "Première maladie",
+   "chip": "PALUDISME GRAVE",
+   "titre": "Une urgence",
+   "rows": [
+    [
+     "Cause",
+     "infection du sang, moustique",
+     "t"
+    ],
+    [
+     "Gravité",
+     "cerveau, reins, poumons",
+     "r"
+    ],
+    [
+     "1re intention",
+     "artésunate intraveineux",
+     "g"
+    ],
+    [
+     "Alternative",
+     "quinine intraveineuse",
+     "o"
+    ]
+   ]
+  },
+  {
+   "ph": "Mais le traitement ne se limite pas",
+   "chip": "EN PLUS",
+   "titre": "Soutien et surveillance",
+   "rows": [
+    [
+     "Glycémie",
+     "à surveiller : hypoglycémie",
+     "r"
+    ],
+    [
+     "Glucose",
+     "si elle est basse",
+     "o"
+    ],
+    [
+     "Fièvre",
+     "paracétamol",
+     "t"
+    ],
+    [
+     "Relais",
+     "voie orale, selon les protocoles",
+     "t"
+    ]
+   ]
+  },
+  {
+   "ph": "Deuxième maladie",
+   "chip": "FIÈVRE JAUNE",
+   "titre": "Pas d'antiviral",
+   "rows": [
+    [
+     "Virus",
+     "transmis par des moustiques",
+     "t"
+    ],
+    [
+     "Antiviral",
+     "aucun médicament spécifique",
+     "r"
+    ],
+    [
+     "Traitement",
+     "de soutien, hydratation",
+     "g"
+    ],
+    [
+     "Prévention",
+     "vaccin très efficace",
+     "g"
+    ]
+   ]
+  },
+  {
+   "ph": "Troisième maladie",
+   "chip": "DRÉPANOCYTOSE",
+   "titre": "Plusieurs traitements",
+   "rows": [
+    [
+     "Hydroxyurée",
+     "moins de crises",
+     "g"
+    ],
+    [
+     "Acide folique",
+     "soutient les globules rouges",
+     "t"
+    ],
+    [
+     "Pénicilline",
+     "prévention chez le jeune enfant",
+     "o"
+    ],
+    [
+     "Suivi",
+     "vaccins, consultations régulières",
+     "t"
+    ]
+   ]
+  },
+  {
+   "ph": "Pendant une crise",
+   "chip": "CRISE DOULOUREUSE",
+   "titre": "Traiter sans attendre",
+   "rows": [
+    [
+     "Douleur",
+     "traitée tout de suite",
+     "r"
+    ],
+    [
+     "Antalgiques",
+     "du paracétamol aux plus puissants",
+     "o"
+    ],
+    [
+     "Morphine",
+     "sous surveillance médicale",
+     "r"
+    ],
+    [
+     "Hydratation",
+     "boire suffisamment",
+     "t"
+    ]
+   ]
+  },
+  {
+   "ph": "Quatrième maladie",
+   "chip": "BILHARZIOSE",
+   "titre": "Un médicament de référence",
+   "rows": [
+    [
+     "Origine",
+     "eau douce contaminée",
+     "t"
+    ],
+    [
+     "Référence",
+     "praziquantel",
+     "g"
+    ],
+    [
+     "Oxamniquine",
+     "aujourd'hui peu employée",
+     "o"
+    ],
+    [
+     "Prévention",
+     "eau propre",
+     "g"
+    ]
+   ]
+  },
+  {
+   "ph": "Cinquième maladie",
+   "chip": "ONCHOCERCOSE",
+   "titre": "La cécité des rivières",
+   "rows": [
+    [
+     "Transmission",
+     "mouche, rivières rapides",
+     "t"
+    ],
+    [
+     "Signes",
+     "démangeaisons, lésions, yeux",
+     "o"
+    ],
+    [
+     "Ivermectine",
+     "tue les larves",
+     "g"
+    ],
+    [
+     "Prudence",
+     "zones à Loa loa : avis médical",
+     "r"
+    ]
+   ],
+   "red": true
+  },
+  {
+   "ph": "La doxycycline",
+   "chip": "TRAITEMENTS ASSOCIÉS",
+   "titre": "En complément",
+   "rows": [
+    [
+     "Doxycycline",
+     "plusieurs semaines",
+     "t"
+    ],
+    [
+     "Effet",
+     "réduit la survie du parasite",
+     "t"
+    ],
+    [
+     "Antihistaminiques",
+     "soulagent les démangeaisons",
+     "t"
+    ]
+   ]
+  }
+ ],
+ "retenez_titre": "Cinq maladies",
+ "retenez": [
+  [
+   "paludisme grave : artésunate intraveineux, glycémie",
+   "t"
+  ],
+  [
+   "fièvre jaune : soutien et vaccin",
+   "g"
+  ],
+  [
+   "drépanocytose : hydroxyurée, acide folique, douleur",
+   "t"
+  ],
+  [
+   "bilharziose : praziquantel",
+   "g"
+  ],
+  [
+   "onchocercose : ivermectine, avec prudence",
+   "o"
+  ]
+ ],
+ "ph_retenez": "Que retenir",
+ "sources": "Informations générales d'infectiologie tropicale"
+}

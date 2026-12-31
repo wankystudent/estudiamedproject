@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=Première_situation x04=Si_la_douleur_est_très_forte x05=Deuxième_situation x06=Prévenez_rapidement_un_soignant x07=Troisième_situation x08=Consultez_en_urgence_si_l'enfant x09=Quatrième_situation x10=Les_signes_d'alerte_sont x11=Que retenir x12=Cette_vidéo_est_éducative

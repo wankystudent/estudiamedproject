@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=Première_maladie x04=Mais_le_traitement_ne_se_limite_pas x05=Deuxième_maladie x06=Troisième_maladie x07=Pendant_une_crise x08=Quatrième_maladie x09=Cinquième_maladie x10=La_doxycycline x11=Que retenir x12=Cette_vidéo_est_éducative

@@ -1,0 +1,239 @@
+{
+ "ep": "084",
+ "nom": "Cinq infections",
+ "hook": [
+  "Diarrhée aqueuse,<br>raideur de la nuque,<br>mal de gorge.",
+  "Cinq infections,<div style=\"color:#13A8A8;margin-top:12px\">cinq traitements</div>"
+ ],
+ "titre": "Cinq <span style=\"color:#13A8A8\">infections</span>",
+ "cartes": [
+  {
+   "ph": "Première infection",
+   "chip": "CHOLÉRA",
+   "titre": "Réhydrater d'abord",
+   "rows": [
+    [
+     "Danger",
+     "la déshydratation",
+     "r"
+    ],
+    [
+     "SRO",
+     "formes légères à modérées",
+     "t"
+    ],
+    [
+     "Perfusion",
+     "Ringer lactate si sévère",
+     "o"
+    ],
+    [
+     "Antibiotique",
+     "complément : doxycycline, azithromycine",
+     "g"
+    ]
+   ]
+  },
+  {
+   "ph": "Deuxième infection",
+   "chip": "MÉNINGITE BACTÉRIENNE",
+   "titre": "Chaque heure compte",
+   "rows": [
+    [
+     "Signes",
+     "fièvre, nuque raide, maux de tête",
+     "r"
+    ],
+    [
+     "Urgence",
+     "antibiotique intraveineux tout de suite",
+     "r"
+    ],
+    [
+     "Fréquents",
+     "ceftriaxone ou céfotaxime",
+     "t"
+    ],
+    [
+     "Selon le cas",
+     "ampicilline, vancomycine",
+     "o"
+    ]
+   ],
+   "red": true
+  },
+  {
+   "ph": "La dexaméthasone",
+   "chip": "CORTICOÏDE",
+   "titre": "Début de traitement",
+   "rows": [
+    [
+     "Dexaméthasone",
+     "dans certaines situations",
+     "o"
+    ],
+    [
+     "Objectif",
+     "réduire les séquelles",
+     "g"
+    ],
+    [
+     "Choix exact",
+     "âge, région, recommandations",
+     "t"
+    ]
+   ]
+  },
+  {
+   "ph": "Troisième infection",
+   "chip": "VIH",
+   "titre": "Traitement à vie",
+   "rows": [
+    [
+     "Traitement",
+     "antirétroviraux, chaque jour",
+     "t"
+    ],
+    [
+     "Référence OMS",
+     "ténofovir, lamivudine, dolutégravir",
+     "g"
+    ],
+    [
+     "Alternative",
+     "éfavirenz",
+     "o"
+    ],
+    [
+     "Cotrimoxazole",
+     "prévention, pas un antirétroviral",
+     "r"
+    ]
+   ]
+  },
+  {
+   "ph": "Quand le traitement est bien suivi",
+   "chip": "BIEN SUIVI",
+   "titre": "Charge virale indétectable",
+   "rows": [
+    [
+     "Virus dans le sang",
+     "indétectable",
+     "g"
+    ],
+    [
+     "Transmission sexuelle",
+     "plus de transmission",
+     "g"
+    ],
+    [
+     "Arrêt du traitement",
+     "le virus remonte",
+     "r"
+    ]
+   ]
+  },
+  {
+   "ph": "Quatrième infection",
+   "chip": "ANGINE",
+   "titre": "Rarement bactérienne",
+   "rows": [
+    [
+     "Cause fréquente",
+     "virus : pas d'antibiotique",
+     "t"
+    ],
+    [
+     "Streptocoque",
+     "test rapide",
+     "o"
+    ],
+    [
+     "Antibiotique",
+     "amoxicilline ou pénicilline V",
+     "g"
+    ],
+    [
+     "Allergie",
+     "azithromycine",
+     "o"
+    ]
+   ]
+  },
+  {
+   "ph": "Consultez si la douleur",
+   "chip": "CONSULTER",
+   "titre": "Signes d'alerte",
+   "rows": [
+    [
+     "Douleur",
+     "empêche d'avaler",
+     "r"
+    ],
+    [
+     "Fièvre",
+     "qui persiste",
+     "r"
+    ],
+    [
+     "Gorge",
+     "très gonflée",
+     "r"
+    ]
+   ],
+   "red": true
+  },
+  {
+   "ph": "Cinquième infection",
+   "chip": "VAGINOSE BACTÉRIENNE",
+   "titre": "Déséquilibre de la flore",
+   "rows": [
+    [
+     "Nature",
+     "pas une IST au sens strict",
+     "t"
+    ],
+    [
+     "Signes",
+     "pertes, odeur désagréable",
+     "o"
+    ],
+    [
+     "Traitement",
+     "métronidazole, tinidazole, secnidazole",
+     "g"
+    ],
+    [
+     "Alternative",
+     "clindamycine",
+     "t"
+    ]
+   ]
+  }
+ ],
+ "retenez_titre": "Cinq traitements",
+ "retenez": [
+  [
+   "choléra : réhydrater d'abord",
+   "t"
+  ],
+  [
+   "méningite : traiter tout de suite, par voie intraveineuse",
+   "r"
+  ],
+  [
+   "VIH : trois médicaments, chaque jour, à vie",
+   "g"
+  ],
+  [
+   "angine : antibiotique seulement si streptocoque",
+   "o"
+  ],
+  [
+   "vaginose : un nitro-imidazolé",
+   "t"
+  ]
+ ],
+ "ph_retenez": "Que retenir",
+ "sources": "Informations générales d'infectiologie"
+}

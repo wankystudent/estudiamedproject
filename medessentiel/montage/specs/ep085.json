@@ -1,0 +1,242 @@
+{
+ "ep": "085",
+ "nom": "Femme et enfant",
+ "hook": [
+  "Règles douloureuses,<br>nausées de grossesse,<br>diarrhée de l'enfant.",
+  "Quatre situations,<div style=\"color:#13A8A8;margin-top:12px\">quatre traitements</div>"
+ ],
+ "titre": "Santé de la <span style=\"color:#13A8A8\">femme</span> et de l’<span style=\"color:#13A8A8\">enfant</span>",
+ "cartes": [
+  {
+   "ph": "Première situation",
+   "chip": "RÈGLES DOULOUREUSES",
+   "titre": "Anti-inflammatoires",
+   "rows": [
+    [
+     "1re intention",
+     "anti-inflammatoires non stéroïdiens",
+     "g"
+    ],
+    [
+     "Exemples",
+     "ibuprofène, naproxène, acide méfénamique",
+     "t"
+    ],
+    [
+     "Quand",
+     "dès le début de la douleur",
+     "o"
+    ],
+    [
+     "Alternative",
+     "paracétamol",
+     "t"
+    ]
+   ]
+  },
+  {
+   "ph": "Si la douleur est très forte",
+   "chip": "ALERTE",
+   "titre": "Consulter",
+   "rows": [
+    [
+     "Douleur",
+     "très forte, qui ne cède pas",
+     "r"
+    ],
+    [
+     "Cause possible",
+     "endométriose",
+     "o"
+    ],
+    [
+     "Option",
+     "contraception hormonale, avis médical",
+     "t"
+    ]
+   ],
+   "red": true
+  },
+  {
+   "ph": "Deuxième situation",
+   "chip": "NAUSÉES DE GROSSESSE",
+   "titre": "D'abord des mesures simples",
+   "rows": [
+    [
+     "Mesures",
+     "repas fractionnés, petites gorgées",
+     "t"
+    ],
+    [
+     "Gingembre",
+     "peut aider",
+     "g"
+    ],
+    [
+     "1re intention",
+     "doxylamine et vitamine B6",
+     "g"
+    ],
+    [
+     "Autres",
+     "métoclopramide, méclozine, ondansétron",
+     "o"
+    ]
+   ]
+  },
+  {
+   "ph": "Prévenez rapidement un soignant",
+   "chip": "ALERTE",
+   "titre": "Forme sévère",
+   "rows": [
+    [
+     "Boire",
+     "plus possible",
+     "r"
+    ],
+    [
+     "Poids",
+     "perte de poids",
+     "r"
+    ],
+    [
+     "Vomissements",
+     "sans arrêt",
+     "r"
+    ]
+   ],
+   "red": true
+  },
+  {
+   "ph": "Troisième situation",
+   "chip": "DIARRHÉE DE L'ENFANT",
+   "titre": "Réhydrater",
+   "rows": [
+    [
+     "Principal",
+     "SRO, petites quantités",
+     "g"
+    ],
+    [
+     "Zinc",
+     "réduit durée et gravité",
+     "g"
+    ],
+    [
+     "Alimentation",
+     "continuer, allaiter",
+     "t"
+    ],
+    [
+     "Antibiotiques",
+     "pas systématiques",
+     "o"
+    ]
+   ]
+  },
+  {
+   "ph": "Consultez en urgence si l'enfant",
+   "chip": "ALERTE",
+   "titre": "Urgence",
+   "rows": [
+    [
+     "Enfant",
+     "très somnolent",
+     "r"
+    ],
+    [
+     "Boisson",
+     "refuse de boire",
+     "r"
+    ],
+    [
+     "Déshydratation",
+     "yeux enfoncés, urines rares",
+     "r"
+    ],
+    [
+     "Selles",
+     "sang",
+     "r"
+    ]
+   ],
+   "red": true
+  },
+  {
+   "ph": "Quatrième situation",
+   "chip": "HTA DE LA GROSSESSE",
+   "titre": "Prééclampsie",
+   "rows": [
+    [
+     "À éviter",
+     "inhibiteurs de l'enzyme de conversion",
+     "r"
+    ],
+    [
+     "Habituels",
+     "méthyldopa, labétalol, nifédipine",
+     "g"
+    ],
+    [
+     "Forme sévère",
+     "sulfate de magnésium",
+     "o"
+    ],
+    [
+     "Aspirine faible dose",
+     "prévention, sur avis médical",
+     "t"
+    ]
+   ]
+  },
+  {
+   "ph": "Les signes d'alerte sont",
+   "chip": "ALERTE",
+   "titre": "Consulter immédiatement",
+   "rows": [
+    [
+     "Tête",
+     "mal de tête intense",
+     "r"
+    ],
+    [
+     "Vue",
+     "troubles de la vue",
+     "r"
+    ],
+    [
+     "Ventre",
+     "douleur en haut",
+     "r"
+    ],
+    [
+     "Gonflement",
+     "brutal, visage et mains",
+     "r"
+    ]
+   ],
+   "red": true
+  }
+ ],
+ "retenez_titre": "Quatre idées",
+ "retenez": [
+  [
+   "règles douloureuses : anti-inflammatoire tôt",
+   "t"
+  ],
+  [
+   "nausées de grossesse : mesures simples, puis doxylamine et B6",
+   "g"
+  ],
+  [
+   "diarrhée de l'enfant : SRO et zinc",
+   "g"
+  ],
+  [
+   "HTA de grossesse : méthyldopa, labétalol ou nifédipine",
+   "o"
+  ]
+ ],
+ "ph_retenez": "Que retenir",
+ "sources": "Informations générales de gynécologie, de pédiatrie et d'obstétrique"
+}

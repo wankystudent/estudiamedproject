@@ -1,0 +1,1 @@
+x01=x x02=Bienvenue_sur_MedEssentiel x03=Première_infection x04=Deuxième_infection x05=La_dexaméthasone x06=Troisième_infection x07=Quand_le_traitement_est_bien_suivi x08=Quatrième_infection x09=Consultez_si_la_douleur x10=Cinquième_infection x11=Que retenir x12=Cette_vidéo_est_éducative
